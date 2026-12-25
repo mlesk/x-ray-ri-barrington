@@ -1,0 +1,71 @@
+{
+ "date": "2025-12-02",
+ "decisions": [
+  {
+   "id": "d-2025-12-02-watson",
+   "date": "2025-12-02",
+   "body": "planning-board",
+   "title": "Approve 12 cottages and six house lots at 25 Watson Avenue",
+   "kind": "zoning",
+   "topic": "housing",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "r-phipps",
+     "vote": "yes"
+    },
+    {
+     "person": "b-rua",
+     "vote": "yes"
+    },
+    {
+     "person": "r-simms",
+     "vote": "yes"
+    },
+    {
+     "person": "h-kilmartin",
+     "vote": "yes"
+    },
+    {
+     "person": "d-caito",
+     "vote": "yes"
+    },
+    {
+     "person": "p-costa",
+     "vote": "yes"
+    },
+    {
+     "person": "l-bacher",
+     "vote": "no"
+    }
+   ],
+   "tally": {
+    "yes": 6,
+    "no": 1
+   },
+   "project": "p-watson",
+   "plain": "Five of the cottages are affordable. The town owns the land, a former monastery.",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-12-02",
+     "page": 10,
+     "quote": "moved to approve the permit for 25 Watson, including the required findings and staff stipulations 7 through 14, as well as the previously agreed-upon conditions with staff formalizing the written decision. Motion passed. (6,1)"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-planning-board-2025-12-02",
+   "body": "planning-board",
+   "date": "2025-12-02",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-12-02"
+    }
+   ]
+  }
+ ]
+}

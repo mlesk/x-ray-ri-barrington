@@ -1,0 +1,372 @@
+{
+ "date": "2025-11-03",
+ "decisions": [
+  {
+   "id": "d-2025-11-03-c166",
+   "date": "2025-11-03",
+   "body": "council",
+   "title": "Decline to join an appeal in contract litigation",
+   "plain": "Announced after a closed session.",
+   "kind": "other",
+   "topic": "contracts",
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-11-03",
+     "quote": "Motion by President Cloutier and seconded by Councilwoman Jancosek to disclose decision in Open Session which is to decline participation in the appeal to continue contract litigation . The motion passed in favor 4-0-0-0, President Cloutier, Councilwoman Cassar , Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-11-03-c177",
+   "date": "2025-11-03",
+   "body": "council",
+   "title": "Update the employee 457 retirement plan",
+   "kind": "other",
+   "topic": "contracts",
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-11-03",
+     "quote": "Motion: by President Cloutier and seconded by Councilwoman Jancosek t o authorize an amendment to the current 457 Plan document to ensure compliance with Secure 2.0 Act of 2022 provisions prior to the January 1, 2026, deadline. : The motion passed in favor 4-0-0-0, President Cloutier, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-11-03-c178",
+   "date": "2025-11-03",
+   "body": "council",
+   "title": "Seek a state grant to rebuild Kid's Kove Playground",
+   "plain": "Near the Library and Senior Center.",
+   "kind": "other",
+   "topic": "parks",
+   "project": "p-kids-kove",
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-11-03",
+     "quote": "Motion 1: by President Cloutier and seconded by Councilwoman Jancosek to approve the submittal of a RIDEM Outdoor Recreation Grant Program Large Grant application for the r eplacement of equipment and redesign of Kid’s Kove Playground with additional multigenerational features in the vicinity of the Library and Senior Center. The motion passed in favor 4-0-0-0, President Cloutier, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-11-03-c179",
+   "date": "2025-11-03",
+   "body": "council",
+   "title": "Seek a state grant for the Police Cove Park splash pad",
+   "kind": "other",
+   "topic": "parks",
+   "project": "p-police-cove",
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-11-03",
+     "quote": "Motion 2: by President Cloutier and seconded by councilwoman Cassar to approve the submittal of RIDEM Outdoor Recreation Grant Program Small Grant application for the expansion of the splash pad and other improvements at Police Cove Park. The motion passed in favor 4-0-0-0, President Cloutier, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-11-03-c180",
+   "date": "2025-11-03",
+   "body": "council",
+   "title": "Hire two leads for a mental health training grant",
+   "plain": "$30,047 a year each, from a federal grant.",
+   "kind": "contract",
+   "topic": "community",
+   "amount": 60094,
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-11-03",
+     "quote": "Motion: by President Cloutier and seconded by Councilwoman Cassar to authorize contracting"
+    },
+    {
+     "id": "minutes-council-2025-11-03",
+     "quote": "The motion passed in favor 4-0-0-0, President Cloutier, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-11-03-c181",
+   "date": "2025-11-03",
+   "body": "council",
+   "title": "Pay for more engineering on the Police Cove seawall",
+   "plain": "GZA; $13,000 comes from the climate reserve.",
+   "kind": "contract",
+   "topic": "water",
+   "amount": 60500,
+   "project": "p-police-cove",
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-11-03",
+     "quote": "Motion : by President Cloutier and seconded by Councilwoman Jancosek to accept the proposal from GZA to provide additional engineering services for the Police Cove Park seawall repair project in the amount of $60,500, as presented, and to approve $13,000 in climate mitigation capital reserve funds for this purpose . The motion passed in favor 4-0-0-0, President Cloutier, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-11-03-c182",
+   "date": "2025-11-03",
+   "body": "council",
+   "title": "Adopt stop sign changes (Ordinance 2025-11)",
+   "kind": "ordinance",
+   "topic": "roads",
+   "file": "Ordinance 2025-11",
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-11-03",
+     "quote": "Motion : by President Cloutier and seconded by Councilwoman Cassar t o approve Ordinance 2025-11 amending Chapter 179 Vehicles and Traffic, Article II. – Stop Intersections § 179-3 Stop intersections designated, as presented. The motion passed in favor 4-0-0-0, President Cloutier, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-11-03-c1025",
+   "date": "2025-11-03",
+   "body": "council",
+   "title": "Buy a Senior Center bus",
+   "kind": "contract",
+   "topic": "community",
+   "amount": 128963,
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-11-03",
+     "quote": "Motion : : by President Cloutier and seconded by Councilwoman Cassar to accept the quote in the amount of $128,963 from Anderson Motors for a new 2026 Microbird 9-passenger + 2 WC-Ford Transit dual rear wheel bus for the Senior Center. The motion passed in favor 4-0-0-0, President Cloutier, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2025-11-03",
+   "body": "council",
+   "date": "2025-11-03",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2025-11-03"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-kids-kove",
+   "name": "Kid's Kove playground",
+   "kind": "park",
+   "status": "proposed",
+   "plain": "A rebuild of the playground near the Library, if the state grant comes through.",
+   "address": "281 County Road",
+   "lat": 41.7407,
+   "lon": -71.30722,
+   "approx": true,
+   "nextStep": "State grant decision",
+   "sources": [
+    {
+     "id": "minutes-council-2025-11-03"
+    }
+   ]
+  },
+  {
+   "id": "p-police-cove",
+   "name": "Police Cove Park splash pad and seawall",
+   "kind": "park",
+   "status": "proposed",
+   "plain": "A splash pad that needs a state grant, and engineering for the seawall.",
+   "address": "Police Cove Park",
+   "lat": 41.73709,
+   "lon": -71.29782,
+   "nextStep": "State grant decision",
+   "sources": [
+    {
+     "id": "minutes-council-2025-11-03"
+    }
+   ]
+  }
+ ]
+}

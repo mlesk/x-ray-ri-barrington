@@ -1,0 +1,16 @@
+{
+ "date": "2026-04-07",
+ "meetings": [
+  {
+   "id": "m-planning-board-2026-04-07",
+   "body": "planning-board",
+   "date": "2026-04-07",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-04-07"
+    }
+   ]
+  }
+ ]
+}

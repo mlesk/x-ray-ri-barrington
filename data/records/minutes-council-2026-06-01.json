@@ -1,0 +1,324 @@
+{
+ "date": "2026-06-01",
+ "decisions": [
+  {
+   "id": "d-2026-06-01-c287",
+   "date": "2026-06-01",
+   "body": "council",
+   "title": "Allow a portable sauna at Town Beach",
+   "kind": "contract",
+   "topic": "parks",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "no"
+    }
+   ],
+   "tally": {
+    "yes": 4,
+    "no": 1
+   },
+   "sources": [
+    {
+     "id": "minutes-council-2026-06-01",
+     "quote": "Motion: by President Cloutier and seconded by councilwoman Jancosek to authorize the Town to contract with Sauna Kuhl to operate a portable sauna at Town Beach, subject to final review by the Solicitor and the completion of all required paperwork, fees, provision of insurance, etc. The motion passed in favor 4-1-0-0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-06-01-c288",
+   "date": "2026-06-01",
+   "body": "council",
+   "title": "Set the blind tax credit at $750",
+   "kind": "ordinance",
+   "topic": "taxes",
+   "file": "Ordinance 2026-4",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-06-01",
+     "quote": "Motion : by President Cloutier and seconded by councilwoman Jancosek to approve Ordinance 2026-4 amending Chapter 169 – Taxation, as presented . The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-06-01-c289",
+   "date": "2026-06-01",
+   "body": "council",
+   "title": "Waive local permit fees for the school project",
+   "plain": "The town is repaid its actual costs for reviews and inspections. The fees could have topped $1 million.",
+   "kind": "other",
+   "topic": "schools",
+   "project": "p-schools",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-06-01",
+     "quote": "Motion : by President Cloutier and seconded by Councilwoman Cassar to approve the School Committee’s request to waive local fees related to the $250 million school construction project, with the condition that the Town shall be reimbursed for all costs incurred to complete required plan reviews and inspections through project completion."
+    },
+    {
+     "id": "minutes-council-2026-06-01",
+     "quote": "The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-06-01-c291",
+   "date": "2026-06-01",
+   "body": "council",
+   "title": "Furnish the Bay Spring Community Center",
+   "kind": "contract",
+   "topic": "community",
+   "project": "p-bscc",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-06-01",
+     "quote": "Motion 1: by President Cloutier and seconded by councilman O’Neill to approve the quote for the purchase, delivery and installation of furniture for the Bay Spring Community Center from OEI Division of Krueger International, totaling $16,613.60, as presented. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-06-01-c292",
+   "date": "2026-06-01",
+   "body": "council",
+   "title": "Buy IT and A/V gear for the Bay Spring Community Center",
+   "kind": "contract",
+   "topic": "community",
+   "amount": 47739.91,
+   "project": "p-bscc",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-06-01",
+     "quote": "Motion 2: by President Cloutier and seconded by councilwoman Jancosek to approve the quotes for IT and A/V equipment for the Bay Spring Community Center submitted by CDW totaling $47,739.91, and by Dell totaling $6,139.53, as presented. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-06-01-c1028",
+   "date": "2026-06-01",
+   "body": "council",
+   "title": "Raise veterans tax credits (Ordinance 2026-3)",
+   "kind": "ordinance",
+   "topic": "taxes",
+   "file": "Ordinance 2026-3",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-06-01",
+     "quote": "Motion: President Cloutier and seconded by councilman O’Neill to approve Ordinance 2026-3 Amending Chapter 169 Taxation, Article VII – Military Service-Related Exemptions (Veterans and Totally Disabled Veterans), as presented. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-06-01-c1029",
+   "date": "2026-06-01",
+   "body": "council",
+   "title": "Adopt a native trees and plants ordinance",
+   "kind": "ordinance",
+   "topic": "environment",
+   "file": "Ordinance 2026-5",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-06-01",
+     "quote": "Motion : President Cloutier and seconded by Vice President Berard To approve Ordinance 2026-5 adding Chapter 146 – Native Trees and Plants, as presented. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2026-06-01",
+   "body": "council",
+   "date": "2026-06-01",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2026-06-01"
+    }
+   ]
+  }
+ ]
+}

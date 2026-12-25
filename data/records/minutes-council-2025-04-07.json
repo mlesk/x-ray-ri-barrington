@@ -1,0 +1,822 @@
+{
+ "date": "2025-04-07",
+ "decisions": [
+  {
+   "id": "d-2025-04-07-c43",
+   "date": "2025-04-07",
+   "body": "council",
+   "title": "Add a stop sign at Bowden and King Philip avenues",
+   "kind": "ordinance",
+   "topic": "roads",
+   "file": "Ordinance 2025-3",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-04-07",
+     "quote": "Motion : by President Cloutier and seconded by Vice President Berard to adopt Ordinance 2025-3, An Ordinance Amendment to Chapter 179 Vehicles and Traffic, §179-3 Stop Intersections Designated at the corner of Bowden Avenue and King Philip Avenue (Northeast). The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-04-07-c44",
+   "date": "2025-04-07",
+   "body": "council",
+   "title": "Accept the 2024 audit",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-04-07",
+     "quote": "Motion by President Cloutier and seconded by Vice President Berard to receive and accept the Comprehensive Annual Financial Report for Fiscal Year 2024, as presented. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-04-07-c45",
+   "date": "2025-04-07",
+   "body": "council",
+   "title": "Adopt the Complete Streets plan",
+   "plain": "A plan for making streets safer for walking and cycling, by Fuss & O'Neill.",
+   "kind": "resolution",
+   "topic": "roads",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-04-07",
+     "quote": "Motion by President Cloutier and seconded by Vice President Berard to receive and adopt the Complete Streets Implementation Plan by Fuss & O’Neill. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-04-07-c46",
+   "date": "2025-04-07",
+   "body": "council",
+   "title": "Hold a special meeting on speed cameras and speed limits",
+   "kind": "other",
+   "topic": "roads",
+   "project": "p-speed-cameras",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-04-07",
+     "quote": "Motion by President Cloutier and seconded by Councilwoman Cassar to discuss speed cameras, speed limits, and other measures to improve bicycle and pedestrian safety with a meeting for Tuesday, June 10, 2025 at 6:00pm. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-04-07-c47",
+   "date": "2025-04-07",
+   "body": "council",
+   "title": "Declare Barrington a sanctuary town for transgender and LGBTQ people",
+   "kind": "resolution",
+   "topic": "community",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-04-07",
+     "quote": "Motion by President Cloutier and seconded by Councilwoman Jancosek to approve the Resolution Declaring the Town of Barrington, RI, a Sanctuary Town for Transgender People, and All Members of the LGBTQIA2S+: Lesbian, gay, bisexual, transgender, queer, intersex, asexual, and Two Spirit Community and Their Allies. T he motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-04-07-c48",
+   "date": "2025-04-07",
+   "body": "council",
+   "title": "Ask the state to restore general revenue sharing",
+   "kind": "resolution",
+   "topic": "budget",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-04-07",
+     "quote": "Motion : by Councilwoman Cassar and seconded by Vice President Berard to approve the Resolution on Restoration of General Revenue Sharing. T he motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-04-07-c49",
+   "date": "2025-04-07",
+   "body": "council",
+   "title": "Raise the seasonal beach pass from $30 to $40",
+   "plain": "Took effect immediately.",
+   "kind": "resolution",
+   "topic": "parks",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-04-07",
+     "quote": "Motion by Councilwoman Jancosek and seconded by President Cloutier to approve the Resolution a mending Chapter A225: Seasonal Beach Parking Pass, increasing the fee from $30 to $40, effective immediately. T he motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-04-07-c51",
+   "date": "2025-04-07",
+   "body": "council",
+   "title": "Back the League of Cities and Towns' 2025 agenda",
+   "kind": "resolution",
+   "topic": "community",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-04-07",
+     "quote": "Motion by President Cloutier and seconded by Councilwoman Jancosek to approve the Resolution in s upport of the 2025 Legislative Priorities of the Rhode Island League of Cities and Towns. T he motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-04-07-c52",
+   "date": "2025-04-07",
+   "body": "council",
+   "title": "Allow up to $13.5 million in bonds and notes",
+   "plain": "Early borrowing for the school building project; the town issued $13.5 million of short-term notes in May 2025.",
+   "kind": "resolution",
+   "topic": "schools",
+   "amount": 13500000,
+   "project": "p-schools",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-04-07",
+     "quote": "Motion by President Cloutier and seconded by Vice President Berard to approve the Resolution of the Town Council approving the issuance of up to $13,500,000 bonds and notes, as presented. T he motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-04-07-c53",
+   "date": "2025-04-07",
+   "body": "council",
+   "title": "Award the Bay Spring Community Center renovation",
+   "plain": "E.W. Burman won at $1,221,000 plus a $35,000 cushion. The authorization later rose to $1,396,000.",
+   "kind": "contract",
+   "topic": "community",
+   "amount": 1221000,
+   "project": "p-bscc",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-04-07",
+     "quote": "Motion by President Cloutier and seconded by Councilwoman Cassar to accept the bid from the low bidder, E.W. Berman, Inc., of Warwick, to include all alternates, for the Bay Spring Community Center renovation project at a cost of $1,221,000, to include an additional $35,000 contingency with funding from the Bay Spring Community Center Capital Reserve."
+    },
+    {
+     "id": "minutes-council-2025-04-07",
+     "quote": "T he motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-04-07-c54",
+   "date": "2025-04-07",
+   "body": "council",
+   "title": "Replace the Public Safety Building energy system",
+   "plain": "Vision Energy Solutions.",
+   "kind": "contract",
+   "topic": "safety",
+   "amount": 295922,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-04-07",
+     "quote": "Motion by President Cloutier and seconded by Councilwoman Jancosek to accept the quote from Vision Energy Solutions of Providence totaling $295,922 for a new energy management system at the Public Safety Building, and to approve using funds from the Public Safety Building capital reserve account for this purpose. T he motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-04-07-c55",
+   "date": "2025-04-07",
+   "body": "council",
+   "title": "Survey 25 Watson Avenue for archaeology",
+   "kind": "contract",
+   "topic": "housing",
+   "amount": 10823,
+   "project": "p-watson",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-04-07",
+     "quote": "Motion by President Cloutier and seconded by Councilman O’Neill to accept the quote from The Public Archaeology Laboratory of Pawtucket in the amount of $10,823, for Phase 1 archaeological survey services at the 25 Watson Avenue site. T he motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-04-07-c56",
+   "date": "2025-04-07",
+   "body": "council",
+   "title": "Award the Bowden Avenue stormwater retrofit",
+   "plain": "Lucena Bros., plus a 10% cushion.",
+   "kind": "contract",
+   "topic": "water",
+   "amount": 121500,
+   "project": "p-bowden",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-04-07",
+     "quote": "Motion by President Cloutier and seconded by Councilwoman Cassar to award the Bowden Avenue Retrofit Project to Lucena Bros., Inc., of Woonsocket at a cost of $121,500, to include an additional 10% contingency, as presented. T he motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-04-07-c57",
+   "date": "2025-04-07",
+   "body": "council",
+   "title": "Match a grant for curbside composting",
+   "plain": "$13,000 of town money for a two-year pilot.",
+   "kind": "budget",
+   "topic": "environment",
+   "amount": 13000,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-04-07",
+     "quote": "Motion by President Cloutier and seconded by Councilman O’Neill to approve $7,000 from the Climate Mitigation Capital Reserve account and $6,000 from the Council Contingency account to cover the Town’s cash match for grant funding that would pilot a curbside composting program in Barrington over two years. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-04-07-c58",
+   "date": "2025-04-07",
+   "body": "council",
+   "title": "Replace the Harrington 2 backstop and fence at Haines Park",
+   "kind": "contract",
+   "topic": "parks",
+   "amount": 124310,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-04-07",
+     "quote": "Motion by Vice President Berard and seconded by Councilwoman Cassar to approve the quote from Johnson Landscaping of Pawtucket to replace the backstop and fence at the Harrington 2 field at Haines Park at a cost of $124,310 and to instruct the Town Manager to explore the additional scope of dugout covers. T he motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-04-07-c59",
+   "date": "2025-04-07",
+   "body": "council",
+   "title": "Set up a field access working group",
+   "kind": "other",
+   "topic": "parks",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-04-07",
+     "quote": "Motion by President Cloutier and seconded by Vice President Berard to direct the Town Manager to establish a field access working group with the parameters that he sees fit and to report back to the Council. Discussion ensued regarding inviting the school committee."
+    },
+    {
+     "id": "minutes-council-2025-04-07",
+     "quote": "T he motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-04-07-c60",
+   "date": "2025-04-07",
+   "body": "council",
+   "title": "Amend the policy on unassigned fund balance",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-04-07",
+     "quote": "Motion 1 by Councilwoman Cassar and seconded by President Cloutier to amend the Unassigned Fund Balance Policy as follows: T he motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-04-07-c62",
+   "date": "2025-04-07",
+   "body": "council",
+   "title": "Ratify the public works union contract",
+   "kind": "contract",
+   "topic": "contracts",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-04-07",
+     "quote": "Motion by President Cloutier and seconded by Councilwoman Cassar to ratify the Collective Bargaining Agreement with the Barrington Public Works union, United Steelworkers, AFL-CIO-CLC, Local 14845, as presented. T he motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2025-04-07",
+   "body": "council",
+   "date": "2025-04-07",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2025-04-07"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-bowden",
+   "name": "Bowden Avenue stormwater retrofit",
+   "kind": "utility",
+   "status": "approved",
+   "plain": "Drainage work paid in part by a state resilience grant.",
+   "address": "Bowden Avenue",
+   "lat": 41.74977,
+   "lon": -71.31248,
+   "approx": true,
+   "size": "$121,500",
+   "applicant": "Town of Barrington",
+   "sources": [
+    {
+     "id": "minutes-council-2025-04-07"
+    }
+   ]
+  }
+ ]
+}

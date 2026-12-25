@@ -1,0 +1,164 @@
+{
+ "date": "2026-03-02",
+ "decisions": [
+  {
+   "id": "d-2026-03-02-c223",
+   "date": "2026-03-02",
+   "body": "council",
+   "title": "Approve the council's FY2027 municipal budget",
+   "plain": "Went to the Committee on Appropriations, then to voters on May 27.",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-03-02",
+     "quote": "Motion by President Cloutier and seconded by Councilwoman Jancosek to approve the fiscal year 2026-2027 municipal operating budget, operating and capital budgets as amended . The motion passed unanimously 4-0-0-0, in favor, President Cloutier, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-03-02-c224",
+   "date": "2026-03-02",
+   "body": "council",
+   "title": "Ask to exceed the state's 4% property tax cap",
+   "plain": "The request rests on the jump in debt payments, mostly for the schools.",
+   "kind": "budget",
+   "topic": "taxes",
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-council-2026-03-02",
+     "quote": "Motion : by President Cloutier and seconded by Councilwoman Cassar to authorize the town manager to submit a request to exceed the property tax cap to the Rhode Island division of municipal finance based on debt service increase for fiscal year 2027 . Roll Call Vote on Motion: Councilwoman Jancosek- Aye: Councilwoman Cassar-Aye; Councilman O’Neill- Aye and President Cloutier- Aye. The motion passes 4-0-0-0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-03-02-c225",
+   "date": "2026-03-02",
+   "body": "council",
+   "title": "Allow up to $120 million in school bonds and notes",
+   "plain": "The next stage of borrowing for the $250 million school project voters approved in 2024.",
+   "kind": "resolution",
+   "topic": "schools",
+   "amount": 120000000,
+   "project": "p-schools",
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-03-02",
+     "quote": "Motion : by President Cloutier and seconded by Councilwoman Cassar to approve the resolution of the town council approving the issuance of not to exceed $120 million bonds and notes for the construction, improvement, renovation, alteration, furnishing and equipping of the public schools and school facilities in the town and all expenses incident there to including, but not"
+    },
+    {
+     "id": "minutes-council-2026-03-02",
+     "quote": "The motion passed unanimously 4-0-0-0, in favor, President Cloutier, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-03-02-c226",
+   "date": "2026-03-02",
+   "body": "council",
+   "title": "Allow up to $5 million for athletic fields and a culvert",
+   "plain": "For the fields and the Annawamscutt Brook culvert.",
+   "kind": "resolution",
+   "topic": "parks",
+   "amount": 5000000,
+   "project": "p-fields",
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-03-02",
+     "quote": "Motion : by President Cloutier and seconded by Councilman O’Neill to approve the resolution of the town council approving the issuance of general obligation bonds and or notes in an amount not to exceed $5 million to finance the athletic fields project and the Annawamscutt Brook Colvert Project and all other costs incidental or related thereto. The motion passed unanimously 4-0-0-0, in favor, President Cloutier, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2026-03-02",
+   "body": "council",
+   "date": "2026-03-02",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2026-03-02"
+    }
+   ]
+  }
+ ]
+}

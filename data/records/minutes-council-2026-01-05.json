@@ -1,0 +1,338 @@
+{
+ "date": "2026-01-05",
+ "decisions": [
+  {
+   "id": "d-2026-01-05-c201",
+   "date": "2026-01-05",
+   "body": "council",
+   "title": "Give $15,000 to the Haines Park dog park",
+   "kind": "budget",
+   "topic": "parks",
+   "amount": 15000,
+   "project": "p-dog-park",
+   "outcome": "passed",
+   "tally": {
+    "yes": 3,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-01-05",
+     "quote": "Motion : by President Cloutier and seconded by Councilwoman Cassar t o approve the following, subject to State approval of a permanent second dog park at Haines Park near Cove Haven Marina, (1) requesting the State to dedicate and name the proposed second dog park in honor of Christine Conrad Lane and (2) approving $15,000 from the Parks and Trails capital reserve toward dog"
+    },
+    {
+     "id": "minutes-council-2026-01-05",
+     "quote": "The motion passed in favor 3-0-0-0, President Cloutier, Councilwoman Cassar, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-01-05-c203",
+   "date": "2026-01-05",
+   "body": "council",
+   "title": "Extend the community electricity program contract",
+   "kind": "resolution",
+   "topic": "environment",
+   "outcome": "passed",
+   "tally": {
+    "yes": 3,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-01-05",
+     "quote": "Motion : by Councilwoman Cassar and seconded by Councilman O’Neill t o approve the Resolution authorizing the Town Manager to execute an extension of the Electricity Supply Agreement to provide electricity supply for Barrington’s community electricity program, pursuant to Solicitor review and approval. The motion passed in favor 3-0-0-0, President Cloutier, Councilwoman Cassar, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-01-05-c204",
+   "date": "2026-01-05",
+   "body": "council",
+   "title": "Ask the state to allow higher dog fines",
+   "kind": "resolution",
+   "topic": "parks",
+   "outcome": "passed",
+   "tally": {
+    "yes": 3,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-01-05",
+     "quote": "Motion 1 : by President Cloutier and seconded by Kerri O’Neill to approve the Resolution petitioning the Rhode Island General Assembly to enact legislation during the 2026 session of the General Assembly allowing the Town of Barrington to increase the maximum fines for violation of dog ordinances, as presented . The motion passed in favor 3-0-0-0, President Cloutier, Councilwoman Cassar, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-01-05-c205",
+   "date": "2026-01-05",
+   "body": "council",
+   "title": "Ask the state to allow a $7 dog license fee",
+   "kind": "resolution",
+   "topic": "parks",
+   "outcome": "passed",
+   "tally": {
+    "yes": 3,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-01-05",
+     "quote": "Motion 2 : by Councilman O’Neill and seconded by councilwoman Cassar to approve the Resolution petitioning the Rhode Island General Assembly to enact legislation during the 2026 session of the General Assembly allowing the Town of Barrington to charge a fee of seven dollars ($7.00) for a dog license, as presented. The motion passed in favor 3-0-0-0, President Cloutier, Councilwoman Cassar, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-01-05-c206",
+   "date": "2026-01-05",
+   "body": "council",
+   "title": "Change the mooring fees",
+   "plain": "Failed with only three members present. A corrected version passed 5-0 a month later.",
+   "kind": "resolution",
+   "topic": "water",
+   "outcome": "failed",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "no"
+    }
+   ],
+   "tally": {
+    "yes": 2,
+    "no": 1
+   },
+   "note": "The minutes record this 2-1 vote as a failure. Only three of the five members voted.",
+   "sources": [
+    {
+     "id": "minutes-council-2026-01-05",
+     "quote": "Motion: by President Cloutier and seconded by Councilwoman Cassar to approve amending Chapter A225 Fee and Fine Schedule, as presented for the Harbor Commission to amend the mooring fees . . The motion FAILS 2-1-0-0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-01-05-c207",
+   "date": "2026-01-05",
+   "body": "council",
+   "title": "Add $50,000 more cushion to the Bay Spring Community Center",
+   "kind": "contract",
+   "topic": "community",
+   "amount": 50000,
+   "project": "p-bscc",
+   "outcome": "passed",
+   "tally": {
+    "yes": 3,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-01-05",
+     "quote": "Motion: by President Cloutier and seconded by Councilwoman Cassar to approve the Town’s request for an additional $50,000 in contingency funds for the Bay Spring Community Learning Center project, as presented The motion passed in favor 3-0-0-0, President Cloutier, Councilwoman Cassar, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-01-05-c208",
+   "date": "2026-01-05",
+   "body": "council",
+   "title": "Buy a dump truck with plow",
+   "kind": "contract",
+   "topic": "contracts",
+   "amount": 97384,
+   "outcome": "passed",
+   "tally": {
+    "yes": 3,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-01-05",
+     "quote": "Motion 1: by President Cloutier and seconded by Councilwoman Cassar to accept the bid for a new 2026 Ford F450 Dump Truck plow from Gervais Ford of Ayer, MA, for $97,384, which includes a credit of $4,511 for the trade-in of a 2006 GMC dump truck. The motion passed in favor 3-0-0-0, President Cloutier, Councilwoman Cassar, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-01-05-c209",
+   "date": "2026-01-05",
+   "body": "council",
+   "title": "Buy a utility truck with plow",
+   "kind": "contract",
+   "topic": "contracts",
+   "amount": 87771,
+   "outcome": "passed",
+   "tally": {
+    "yes": 3,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-01-05",
+     "quote": "Motion 2: by President Cloutier and seconded by Councilman O’Neill to accept the bid from Gervais Ford of Ayer, MA, for a new 2026 Ford F450 Utility Truck with plow for $87,771, which includes a credit of $6,507.00 for the trade in of a 2011 Chevy Silverado 3500 Utility Truck. The motion passed in favor 3-0-0-0, President Cloutier, Councilwoman Cassar, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-01-05-c210",
+   "date": "2026-01-05",
+   "body": "council",
+   "title": "Buy an electric van for the Senior Center",
+   "plain": "From the Masiello Estate gift.",
+   "kind": "contract",
+   "topic": "community",
+   "amount": 65738,
+   "outcome": "passed",
+   "tally": {
+    "yes": 3,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-01-05",
+     "quote": "Motion: by President Cloutier and seconded by Councilman O’Neill to accept the bid for 2025 Volkswagen ID Buzz van from Scott Volkswagen of East Providence in the amount of $65,738 and approve the use of Masiello Estate funds for this purchase. The motion passed in favor 3-0-0-0, President Cloutier, Councilwoman Cassar, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2026-01-05",
+   "body": "council",
+   "date": "2026-01-05",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2026-01-05"
+    }
+   ]
+  }
+ ]
+}

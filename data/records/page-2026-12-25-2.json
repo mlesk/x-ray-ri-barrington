@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-25",
+ "projects": [
+  {
+   "id": "p-watson",
+   "name": "25 Watson Avenue cottages",
+   "kind": "housing",
+   "status": "approved",
+   "plain": "Twelve cottages, five of them affordable, plus six house lots and public open space on the former Carmelite monastery land. The town bought the site and is selling part of it for $1. No waiting list has opened yet.",
+   "address": "25 Watson Avenue",
+   "lat": 41.727398,
+   "lon": -71.319,
+   "size": "12 cottages, 6 house lots",
+   "applicant": "FJS Associates",
+   "nextStep": "The town will announce how to apply for a cottage",
+   "sources": [
+    {
+     "id": "page-2026-12-25-2",
+     "page": 1,
+     "quote": "The Town has NOT begun the process of filling the pocket neighborhood units and that a waiting list has not been established yet"
+    },
+    {
+     "id": "minutes-planning-board-2025-12-02"
+    }
+   ]
+  }
+ ]
+}

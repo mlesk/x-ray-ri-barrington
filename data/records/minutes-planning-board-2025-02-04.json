@@ -1,0 +1,37 @@
+{
+ "date": "2025-02-04",
+ "decisions": [
+  {
+   "id": "d-2025-02-04-60-bay-spring",
+   "date": "2025-02-04",
+   "body": "planning-board",
+   "title": "Advise against rezoning 60 Bay Spring Avenue",
+   "kind": "zoning",
+   "topic": "zoning",
+   "outcome": "not recommended",
+   "voteType": "voice",
+   "project": "p-60-bay-spring",
+   "plain": "The board told the council a residential zone would discourage business there. It passed unanimously.",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-02-04",
+     "page": 3,
+     "quote": "moved to recommend disapproval of the proposed rezoning of the parcel at 60 Bay Spring"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-planning-board-2025-02-04",
+   "body": "planning-board",
+   "date": "2025-02-04",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-02-04"
+    }
+   ]
+  }
+ ]
+}

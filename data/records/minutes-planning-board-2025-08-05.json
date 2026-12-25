@@ -1,0 +1,16 @@
+{
+ "date": "2025-08-05",
+ "meetings": [
+  {
+   "id": "m-planning-board-2025-08-05",
+   "body": "planning-board",
+   "date": "2025-08-05",
+   "status": "cancelled",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-08-05"
+    }
+   ]
+  }
+ ]
+}

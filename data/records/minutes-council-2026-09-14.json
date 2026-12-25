@@ -1,0 +1,176 @@
+{
+ "date": "2026-09-14",
+ "decisions": [
+  {
+   "id": "d-2026-09-14-c326",
+   "date": "2026-09-14",
+   "body": "council",
+   "title": "Name the Nockum Hill Historic Site",
+   "kind": "resolution",
+   "topic": "history",
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-council-2026-09-14",
+     "quote": "Motion : by Councilwoman Jancosek To approve the Resolution designating Lot 3A on Assessor’s Plat 37 as the Nockum Hill Historic Site, as presented. Second : President Cloutiér Vote : Motion passed 4-0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-09-14-c328",
+   "date": "2026-09-14",
+   "body": "council",
+   "title": "Buy a police pursuit vehicle",
+   "kind": "contract",
+   "topic": "safety",
+   "amount": 47664,
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-council-2026-09-14",
+     "quote": "Motion 1: by President Cloutiér To approve the purchase of a 2027 Chevrolet Blazer Police Pursuit Vehicle from Colonial Municipal Group of Plymouth, MA, at a cost of $47,664. Second : Councilwoman Jancosek Vote : Motion passed 4-0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-09-14-c329",
+   "date": "2026-09-14",
+   "body": "council",
+   "title": "Fit out the new police pursuit vehicle",
+   "kind": "contract",
+   "topic": "safety",
+   "amount": 11778.9,
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-council-2026-09-14",
+     "quote": "Motion 2: by President Cloutiér To approve the purchase of emergency equipment and vehicle upfitting from Island Tech Services of Warren, RI, at a cost of $11,778.90, as presented. Second : Councilwoman Jancosek Vote : Motion passed 4-0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-09-14-c330",
+   "date": "2026-09-14",
+   "body": "council",
+   "title": "Ask the state for better Styrofoam recycling",
+   "kind": "resolution",
+   "topic": "environment",
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-council-2026-09-14",
+     "quote": "Motion : by President Cloutiér To approve the Resolution Urging the Rhode Island General Assembly and Rhode Island Resource Recovery Corporation to Examine and Improve Options for Styrofoam Recycling, as amended. Second : Councilwoman Cassar Vote : Motion passed 4-0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-09-14-c331",
+   "date": "2026-09-14",
+   "body": "council",
+   "title": "Add a second police officer in the schools",
+   "plain": "Failed. The council president said it could move forward \"in a different manner\".",
+   "kind": "contract",
+   "topic": "schools",
+   "outcome": "failed",
+   "voteType": "unknown",
+   "note": "The minutes say only \"motion failed 4-0\". They do not say how each member voted.",
+   "sources": [
+    {
+     "id": "minutes-council-2026-09-14",
+     "quote": "Motion : by President Cloutiér to approve the police department’s memorandum of understanding (MOU) for a second school resource officer at Barrington Schools and community engagement officer. Second : Councilwoman Jancosek Vote : motion failed 4-0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-09-14-c332",
+   "date": "2026-09-14",
+   "body": "council",
+   "title": "Move ahead with up to two public art projects",
+   "kind": "other",
+   "topic": "community",
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-council-2026-09-14",
+     "quote": "Motion : by Councilwoman Cassar to direct the Town to work with the DEI Committee on the location, final design and logistics to complete up to two projects as part of the Committee’s public art initiative. Second : Councilwoman Jancosek Vote : Motion passed 4-0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-09-14-c333",
+   "date": "2026-09-14",
+   "body": "council",
+   "title": "Keep studying security cameras at town fields",
+   "kind": "other",
+   "topic": "parks",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "no"
+    }
+   ],
+   "tally": {
+    "yes": 3,
+    "no": 1
+   },
+   "sources": [
+    {
+     "id": "minutes-council-2026-09-14",
+     "quote": "Motion : by Councilman O’Neill to ask Town Manager to continue evaluating the Parks and Recreation Commission request to install security cameras at town fields and also look into other security measures such as security alarms, and to look into the cost-effectiveness of such systems against the cost of future vandalism and damage. Second : Councilwoman Cassar Vote : Motion passed 3-1"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2026-09-14",
+   "body": "council",
+   "date": "2026-09-14",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2026-09-14"
+    }
+   ]
+  }
+ ]
+}

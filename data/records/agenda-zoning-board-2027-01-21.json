@@ -1,0 +1,41 @@
+{
+ "date": "2027-01-21",
+ "meetings": [
+  {
+   "id": "m-zoning-board-2027-01-21",
+   "body": "zoning-board",
+   "date": "2027-01-21",
+   "status": "upcoming",
+   "time": "7:00 pm",
+   "place": "Council Chamber, Town Hall, 283 County Road",
+   "items": [
+    "Multimedia teaching studio at 232 Waseca Avenue, Unit 1"
+   ],
+   "comment": "Letters are due the Thursday before, January 14; the two town pages give different times, noon and 4 pm, so aim for noon",
+   "sources": [
+    {
+     "id": "agenda-zoning-board-2027-01-21"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-232-waseca",
+   "name": "232 Waseca Avenue media studio",
+   "kind": "commercial",
+   "status": "under review",
+   "plain": "Classes, workshops and camps in digital media.",
+   "address": "232 Waseca Avenue, Unit 1",
+   "lat": 41.737804,
+   "lon": -71.309555,
+   "nextStep": "Zoning Board hearing",
+   "nextDate": "2027-01-21",
+   "sources": [
+    {
+     "id": "agenda-zoning-board-2027-01-21"
+    }
+   ]
+  }
+ ]
+}

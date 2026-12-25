@@ -1,0 +1,104 @@
+{
+ "date": "2025-11-20",
+ "decisions": [
+  {
+   "id": "d-2025-11-20-z28-leslie-avenue",
+   "date": "2025-11-20",
+   "body": "zoning-board",
+   "title": "Refuse a carport in the front yard at 28 Leslie Avenue",
+   "kind": "zoning",
+   "topic": "zoning",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "t-kraig",
+     "vote": "yes"
+    },
+    {
+     "person": "l-meyer",
+     "vote": "yes"
+    },
+    {
+     "person": "c-pomeranz",
+     "vote": "yes"
+    },
+    {
+     "person": "k-pringle",
+     "vote": "yes"
+    },
+    {
+     "person": "d-rizzolo",
+     "vote": "yes"
+    }
+   ],
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "sources": [
+    {
+     "id": "minutes-zoning-board-2025-11-20",
+     "page": 5,
+     "quote": "Mr. Meyer moved to deny the dimensional relief for 28 Leslie Avenue. Mr. Rizzolo seconded the motion, and it carried (5-0)."
+    }
+   ]
+  },
+  {
+   "id": "d-2025-11-20-z960-county-road",
+   "date": "2025-11-20",
+   "body": "zoning-board",
+   "title": "Allow a rebuilt deck at 960 County Road",
+   "kind": "zoning",
+   "topic": "zoning",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "t-kraig",
+     "vote": "yes"
+    },
+    {
+     "person": "l-meyer",
+     "vote": "yes"
+    },
+    {
+     "person": "c-pomeranz",
+     "vote": "yes"
+    },
+    {
+     "person": "d-rizzolo",
+     "vote": "yes"
+    },
+    {
+     "person": "s-alexander",
+     "vote": "yes"
+    }
+   ],
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "sources": [
+    {
+     "id": "minutes-zoning-board-2025-11-20",
+     "page": 8,
+     "quote": "Mr. Rizzolo moved to approve the dimensional variance for 960 County Road. Ms. Pomeranz seconded the motion, and it carried (5-0)."
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-zoning-board-2025-11-20",
+   "body": "zoning-board",
+   "date": "2025-11-20",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-zoning-board-2025-11-20"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "date": "2026-12-25",
+ "bodies": [
+  {
+   "id": "planning-board",
+   "name": "Planning Board",
+   "kind": "appointed",
+   "power": "final",
+   "decides": [
+    "subdivisions",
+    "large projects",
+    "comprehensive permits",
+    "advice on zoning"
+   ],
+   "role": "Has the final town vote on subdivisions and on projects like Belton Court. On zoning changes and the Comprehensive Plan it only advises the council.",
+   "sources": [
+    {
+     "id": "page-2026-12-25-5"
+    }
+   ],
+   "seats": 7,
+   "meets": "First Tuesday, 7 pm",
+   "reportsTo": "council"
+  }
+ ],
+ "people": [
+  {
+   "id": "r-phipps",
+   "name": "Roni Phipps",
+   "aliases": [],
+   "seats": [
+    {
+     "body": "planning-board",
+     "role": "Chair"
+    }
+   ],
+   "sources": [
+    {
+     "id": "page-2026-12-25-5"
+    }
+   ]
+  },
+  {
+   "id": "b-rua",
+   "name": "Brian Rua",
+   "aliases": [],
+   "seats": [
+    {
+     "body": "planning-board",
+     "role": "Vice Chair"
+    }
+   ],
+   "sources": [
+    {
+     "id": "page-2026-12-25-5"
+    }
+   ]
+  },
+  {
+   "id": "l-bacher",
+   "name": "Lawrence Bacher",
+   "aliases": [],
+   "seats": [
+    {
+     "body": "planning-board",
+     "role": "Member"
+    }
+   ],
+   "sources": [
+    {
+     "id": "page-2026-12-25-5"
+    }
+   ]
+  },
+  {
+   "id": "d-caito",
+   "name": "Douglas Caito",
+   "aliases": [],
+   "seats": [
+    {
+     "body": "planning-board",
+     "role": "Member"
+    }
+   ],
+   "sources": [
+    {
+     "id": "page-2026-12-25-5"
+    }
+   ]
+  },
+  {
+   "id": "p-costa",
+   "name": "Peter Costa",
+   "aliases": [],
+   "seats": [
+    {
+     "body": "planning-board",
+     "role": "Member"
+    }
+   ],
+   "sources": [
+    {
+     "id": "page-2026-12-25-5"
+    }
+   ]
+  },
+  {
+   "id": "h-kilmartin",
+   "name": "Heather Kilmartin",
+   "aliases": [],
+   "seats": [
+    {
+     "body": "planning-board",
+     "role": "Member"
+    }
+   ],
+   "sources": [
+    {
+     "id": "page-2026-12-25-5"
+    }
+   ]
+  },
+  {
+   "id": "r-simms",
+   "name": "Richard Simms",
+   "aliases": [],
+   "seats": [
+    {
+     "body": "planning-board",
+     "role": "Secretary"
+    }
+   ],
+   "sources": [
+    {
+     "id": "page-2026-12-25-5"
+    }
+   ]
+  },
+  {
+   "id": "c-oneal",
+   "name": "Connor O'Neal",
+   "aliases": [],
+   "seats": [
+    {
+     "body": "planning-board",
+     "role": "First alternate"
+    }
+   ],
+   "sources": [
+    {
+     "id": "page-2026-12-25-5"
+    }
+   ]
+  },
+  {
+   "id": "e-hermann",
+   "name": "Elizabeth Hermann",
+   "aliases": [],
+   "seats": [
+    {
+     "body": "planning-board",
+     "role": "Second alternate"
+    }
+   ],
+   "sources": [
+    {
+     "id": "page-2026-12-25-5"
+    }
+   ]
+  }
+ ]
+}

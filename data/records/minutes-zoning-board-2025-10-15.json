@@ -1,0 +1,19 @@
+{
+ "date": "2025-10-15",
+ "meetings": [
+  {
+   "id": "m-zoning-board-2025-10-15",
+   "body": "zoning-board",
+   "date": "2025-10-15",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-zoning-board-2025-10-15"
+    }
+   ],
+   "items": [
+    "Notice only, no votes"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "date": "2026-04-08",
+ "meetings": [
+  {
+   "id": "m-coa-2026-04-08",
+   "body": "coa",
+   "date": "2026-04-08",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-coa-2026-04-08"
+    }
+   ]
+  }
+ ]
+}

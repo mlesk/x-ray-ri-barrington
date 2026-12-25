@@ -1,0 +1,109 @@
+{
+ "date": "2025-01-16",
+ "decisions": [
+  {
+   "id": "d-2025-01-16-z53-shore-drive",
+   "date": "2025-01-16",
+   "body": "zoning-board",
+   "title": "Allow new porches at 53 Shore Drive",
+   "kind": "zoning",
+   "topic": "zoning",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "t-kraig",
+     "vote": "yes"
+    },
+    {
+     "person": "l-meyer",
+     "vote": "yes"
+    },
+    {
+     "person": "k-pringle",
+     "vote": "yes"
+    },
+    {
+     "person": "c-pomeranz",
+     "vote": "yes"
+    },
+    {
+     "person": "d-rizzolo",
+     "vote": "yes"
+    }
+   ],
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "sources": [
+    {
+     "id": "minutes-zoning-board-2025-01-16-2",
+     "page": 5,
+     "quote": "Mr. Rizzolo motioned to approve the application with the following conditions: ➢ The new front porch remains an open porch and does not get enclosed with screens, storm panels, or some other enclosing material. ➢ What is built substantially conforms with the drawings included as part of the variance application. Ms. Pringle seconded the motion. The motion was carried 5-0."
+    }
+   ]
+  },
+  {
+   "id": "d-2025-01-16-z43-woodbine-avenue",
+   "date": "2025-01-16",
+   "body": "zoning-board",
+   "title": "Allow a garage, breezeway and porch at 43 Woodbine Avenue",
+   "kind": "zoning",
+   "topic": "zoning",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "t-kraig",
+     "vote": "yes"
+    },
+    {
+     "person": "l-meyer",
+     "vote": "yes"
+    },
+    {
+     "person": "k-pringle",
+     "vote": "yes"
+    },
+    {
+     "person": "s-renaud",
+     "vote": "yes"
+    },
+    {
+     "person": "d-rizzolo",
+     "vote": "yes"
+    }
+   ],
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "sources": [
+    {
+     "id": "minutes-zoning-board-2025-01-16-2",
+     "page": 6,
+     "quote": "Mr. Meyer moved to approve the application. Ms. Pringle seconded the motion and it carried (5-0)."
+    }
+   ]
+  }
+ ],
+ "people": [
+  {
+   "id": "s-renaud",
+   "name": "Suzanne Renaud",
+   "aliases": [],
+   "seats": [
+    {
+     "body": "zoning-board",
+     "role": "Served in January 2025"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-zoning-board-2025-01-16-2"
+    }
+   ]
+  }
+ ]
+}

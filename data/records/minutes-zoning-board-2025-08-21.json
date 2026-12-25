@@ -1,0 +1,126 @@
+{
+ "date": "2025-08-21",
+ "decisions": [
+  {
+   "id": "d-2025-08-21-z42-orchard-avenue",
+   "date": "2025-08-21",
+   "body": "zoning-board",
+   "title": "Refuse extra height for an accessory apartment at 42 Orchard Avenue",
+   "kind": "zoning",
+   "topic": "housing",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "t-kraig",
+     "vote": "yes"
+    },
+    {
+     "person": "l-meyer",
+     "vote": "yes"
+    },
+    {
+     "person": "d-rizzolo",
+     "vote": "yes"
+    },
+    {
+     "person": "k-pringle",
+     "vote": "yes"
+    },
+    {
+     "person": "s-alexander",
+     "vote": "yes"
+    }
+   ],
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "plain": "The builder wanted 25.11 feet where 18 is the limit.",
+   "project": "p-42-orchard",
+   "sources": [
+    {
+     "id": "minutes-zoning-board-2025-08-21",
+     "page": 6,
+     "quote": "Mr. Rizzolo moved to deny the application at 42 Orchard Avenue. Mr. Meyer seconded the motion, and it carried (5-0)."
+    }
+   ]
+  },
+  {
+   "id": "d-2025-08-21-z57-bluff-road",
+   "date": "2025-08-21",
+   "body": "zoning-board",
+   "title": "Allow an outbuilding to be rebuilt at 57 Bluff Road",
+   "kind": "zoning",
+   "topic": "zoning",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "t-kraig",
+     "vote": "yes"
+    },
+    {
+     "person": "l-meyer",
+     "vote": "yes"
+    },
+    {
+     "person": "s-alexander",
+     "vote": "yes"
+    },
+    {
+     "person": "k-pringle",
+     "vote": "yes"
+    },
+    {
+     "person": "a-slomkowski",
+     "vote": "yes"
+    }
+   ],
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "sources": [
+    {
+     "id": "minutes-zoning-board-2025-08-21",
+     "page": 8,
+     "quote": "Mr. Meyer moved to approve the application for 57 Bluff Road. Ms. Pringle seconded the motion, and it carried (5-0)."
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-zoning-board-2025-08-21",
+   "body": "zoning-board",
+   "date": "2025-08-21",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-zoning-board-2025-08-21"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-42-orchard",
+   "name": "42 Orchard Avenue accessory apartment height",
+   "kind": "housing",
+   "status": "denied",
+   "plain": "The accessory apartment had approval. The request to go above the 18 foot height limit was refused.",
+   "address": "42 Orchard Avenue",
+   "lat": 41.744385,
+   "lon": -71.291801,
+   "sources": [
+    {
+     "id": "minutes-zoning-board-2025-08-21"
+    },
+    {
+     "id": "minutes-zoning-board-2025-06-12"
+    }
+   ]
+  }
+ ]
+}

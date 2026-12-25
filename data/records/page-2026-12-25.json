@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-25",
+ "meetings": [
+  {
+   "id": "m-planning-board-2027-01-12",
+   "body": "planning-board",
+   "date": "2027-01-12",
+   "status": "upcoming",
+   "time": "7:00 pm",
+   "place": "Middle School auditorium, 261 Middle Highway",
+   "items": [
+    "Belton Court Village hearing continues, with a revised plan filed December 2"
+   ],
+   "comment": "To be in the packet, comments are due by noon on Tuesday, January 5: email gelliot@barrington.ri.gov and drop 13 printed copies at the Planning office in Town Hall",
+   "sources": [
+    {
+     "id": "page-2026-12-25"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-belton",
+   "name": "Belton Court Village",
+   "kind": "housing",
+   "status": "under review",
+   "plain": "Apartments, townhomes and houses on the former Zion Bible College campus, with a quarter of the homes affordable. The July 2026 concept cut the plan from 344 to about 280 homes and to three stories. The Planning Board decides; the council has no role.",
+   "address": "33 Middle Highway",
+   "lat": 41.76023,
+   "lon": -71.33248,
+   "size": "About 280 homes on 39 acres",
+   "applicant": "ShineHarmony Holdings",
+   "nextStep": "Hearing continues at the Middle School",
+   "nextDate": "2027-01-12",
+   "sources": [
+    {
+     "id": "page-2026-12-25",
+     "page": 1,
+     "quote": "Continuation of Preliminary Plan Review for the Comprehensive Permit of Belton Court - Public Hearing - January 12, 2027 Planning Board Meeting at the Auditorium, Barrington Middle School"
+    },
+    {
+     "id": "minutes-planning-board-2026-07-28",
+     "page": 6,
+     "quote": "the proposal had been reduced from approximately 344 dwelling units to approximately 280 units"
+    },
+    {
+     "id": "minutes-council-2026-02-02",
+     "quote": "state law grants the Planning Board full authority over the application and that the Town Council has no role in its review"
+    }
+   ]
+  }
+ ]
+}

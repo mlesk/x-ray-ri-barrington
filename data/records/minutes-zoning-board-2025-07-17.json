@@ -1,0 +1,57 @@
+{
+ "date": "2025-07-17",
+ "decisions": [
+  {
+   "id": "d-2025-07-17-z196-promenade-street",
+   "date": "2025-07-17",
+   "body": "zoning-board",
+   "title": "Allow new front steps at 196 Promenade Street",
+   "kind": "zoning",
+   "topic": "zoning",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "t-kraig",
+     "vote": "yes"
+    },
+    {
+     "person": "c-pomeranz",
+     "vote": "yes"
+    },
+    {
+     "person": "d-rizzolo",
+     "vote": "yes"
+    },
+    {
+     "person": "k-pringle",
+     "vote": "yes"
+    }
+   ],
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "sources": [
+    {
+     "id": "minutes-zoning-board-2025-07-17",
+     "page": 3,
+     "quote": "Mr. Rizzolo moved to approve the application requesting permission to demolish and rebuild pre-existing, non-conforming front steps and add a roof above the landing, with the condition that it does not cross the town line. Ms. Pringle seconded the motion, and it carried (4-0)."
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-zoning-board-2025-07-17",
+   "body": "zoning-board",
+   "date": "2025-07-17",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-zoning-board-2025-07-17"
+    }
+   ]
+  }
+ ]
+}

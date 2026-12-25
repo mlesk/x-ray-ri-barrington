@@ -1,0 +1,172 @@
+{
+ "date": "2025-12-01",
+ "decisions": [
+  {
+   "id": "d-2025-12-01-c189",
+   "date": "2025-12-01",
+   "body": "council",
+   "title": "Back a Sowams National Heritage Area",
+   "kind": "resolution",
+   "topic": "history",
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-12-01",
+     "quote": "Motion : by President Cloutier and seconded by Councilwoman Jancosek To approve the Resolution endorsing the designation of Sowams as a National Heritage Area. The motion passed in favor 4-0-0-0, President Cloutier, Vice President Berard, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-12-01-c191",
+   "date": "2025-12-01",
+   "body": "council",
+   "title": "Hire a designer for the Veterans Park connector",
+   "kind": "contract",
+   "topic": "parks",
+   "amount": 7500,
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-12-01",
+     "quote": "Motion : by President Cloutier and seconded by Vice President Berard To accept the proposal from Kevin Alverson Landscape Architecture for design services for the Veterans Park Connector Project, and to authorize up to $7,500 from the Parks and Trails Capital Reserve for this purpose. The motion passed in favor 4-0-0-0, President Cloutier, Vice President Berard, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-12-01-c192",
+   "date": "2025-12-01",
+   "body": "council",
+   "title": "Revise the Parks and Recreation Commission bylaws",
+   "kind": "other",
+   "topic": "parks",
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-12-01",
+     "quote": "Motion : by President Cloutier and seconded by Councilman O’Neill To approve the proposed revisions to the Park and Recreation Commission bylaws [as presented / as amended by Assistant Town Solicitor Amy Goins ] . The motion passed in favor 4-0-0-0, President Cloutier, Vice President Berard, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-12-01-c1026",
+   "date": "2025-12-01",
+   "body": "council",
+   "title": "Give $5,500 to the January 2026 Soul Force event",
+   "kind": "budget",
+   "topic": "community",
+   "amount": 5500,
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-12-01",
+     "quote": "Proposed Motion : To approve $4,000 from Council Contingency to support the January 2026 Soul Force event. Ø Motion: as amended by Vice President Berard and seconded by Councilwoman Jancosek to approve $5,500 from Council Contingency to support the January 2026 Soul Force event . The motion passed in favor 4-0-0-0, President Cloutier, Vice President Berard, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2025-12-01",
+   "body": "council",
+   "date": "2025-12-01",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2025-12-01"
+    }
+   ]
+  }
+ ]
+}

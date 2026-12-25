@@ -1,0 +1,460 @@
+{
+ "date": "2026-07-27",
+ "decisions": [
+  {
+   "id": "d-2026-07-27-c305",
+   "date": "2026-07-27",
+   "body": "council",
+   "title": "Pay for an opioid and naloxone awareness campaign",
+   "kind": "contract",
+   "topic": "safety",
+   "amount": 25250,
+   "outcome": "passed",
+   "tally": {
+    "yes": 3,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-07-27",
+     "quote": "Motion by: President Cloutier and seconded by councilman O’Neill to approve the Bay Team’s request to engage Lamar Companies, 360 Warren Avenue, East Providence, to conduct an opioid and naloxone awareness media campaign, at a cost not to exceed $25,250. The motion passed in favor 3-0-0-0, President Cloutier, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-07-27-c306",
+   "date": "2026-07-27",
+   "body": "council",
+   "title": "Buy more furniture for the Bay Spring Community Center",
+   "kind": "contract",
+   "topic": "community",
+   "amount": 18217.86,
+   "project": "p-bscc",
+   "outcome": "passed",
+   "tally": {
+    "yes": 3,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-07-27",
+     "quote": "Motion: by President Cloutier and seconded by councilwoman Jancosek to approve the quote from WB Mason in the amount of $18,217.86 for the purchase of furniture for the Bay Spring Community Center, as presented. The motion passed in favor 3-0-0-0, President Cloutiér , Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-07-27-c307",
+   "date": "2026-07-27",
+   "body": "council",
+   "title": "Pay for concept plans for Chianese field",
+   "kind": "contract",
+   "topic": "parks",
+   "amount": 4830,
+   "project": "p-fields",
+   "outcome": "passed",
+   "tally": {
+    "yes": 3,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-07-27",
+     "quote": "Motion: by President Cloutiér and seconded by councilman O’Neill to authorize $4,830 from the Field Bond for the further development of conceptual plans and cost estimates for field upgrades and related improvements at Chianese, as presented. The motion passed in favor 3-0-0-0, President Cloutiér , Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-07-27-c308",
+   "date": "2026-07-27",
+   "body": "council",
+   "title": "Approve Hartford Paving work",
+   "kind": "contract",
+   "topic": "roads",
+   "amount": 83365,
+   "outcome": "passed",
+   "tally": {
+    "yes": 3,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-07-27",
+     "quote": "Motion 1: by President Cloutiér and seconded by councilwoman Jancosek To approve Hartford Paving Corporation to execute the proposed work for $83,365, as presented. The motion passed in favor 3-0-0-0, President Cloutiér , Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-07-27-c309",
+   "date": "2026-07-27",
+   "body": "council",
+   "title": "Buy a hybrid police vehicle",
+   "kind": "contract",
+   "topic": "safety",
+   "amount": 44705.9,
+   "outcome": "passed",
+   "tally": {
+    "yes": 3,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-07-27",
+     "quote": "Motion: by President Cloutiér and seconded by councilwoman Jancosek To approve the purchase of one 2026 Ford Hybrid Explorer Police Interceptors from Tasca Ford, Berlin, CT – as a frontline vehicle for $ 44,705.90 as amended. The motion passed in favor 3-0-0-0, President Cloutiér , Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-07-27-c310",
+   "date": "2026-07-27",
+   "body": "council",
+   "title": "Fit out the new police vehicle",
+   "kind": "contract",
+   "topic": "safety",
+   "amount": 21219,
+   "outcome": "passed",
+   "tally": {
+    "yes": 3,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-07-27",
+     "quote": "Motion 2: by President Cloutiér and seconded by councilwoman Jancosek to approve the purchase of after-market equipment from Island Tech Services, Ronkonkoma, New York for $21,219, as presented. The motion passed in favor 3-0-0-0, President Cloutiér , Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-07-27-c311",
+   "date": "2026-07-27",
+   "body": "council",
+   "title": "Ask the state to look at the recycling system",
+   "kind": "other",
+   "topic": "environment",
+   "outcome": "passed",
+   "tally": {
+    "yes": 3,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-07-27",
+     "quote": "Motion : by Councilman O’Neil to ask the Town Manager and Town Solicitor to work on a resolution directed towards our state legislature to encourage legislation to allow an examination of our current waste stream, as well as avenues to improve our recycling system and measure its effectiveness."
+    },
+    {
+     "id": "minutes-council-2026-07-27",
+     "quote": "The motion passed in favor 3-0-0-0, President Cloutiér , Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-07-27-c312",
+   "date": "2026-07-27",
+   "body": "council",
+   "title": "Rework the FY2027 budget after voters' cuts",
+   "plain": "Moved money between lines while keeping the full $253,049 that voters cut.",
+   "kind": "budget",
+   "topic": "budget",
+   "amount": 253049,
+   "outcome": "passed",
+   "tally": {
+    "yes": 3,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-07-27",
+     "quote": "Motion: by Councilwoman Jancosek and seconded by councilman O’Neill to approve the Town Manager’s recommended amendments to the approved FY2027 budget, as presented. The motion passed in favor 3-0-0-0, President Cloutiér , Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-07-27-c313",
+   "date": "2026-07-27",
+   "body": "council",
+   "title": "Match a state transportation grant, up to $200,000",
+   "plain": "From bicycle and pedestrian money.",
+   "kind": "budget",
+   "topic": "roads",
+   "amount": 200000,
+   "project": "p-sidewalks",
+   "outcome": "passed",
+   "tally": {
+    "yes": 3,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-07-27",
+     "quote": "Motion: by President Cloutiér and seconded by councilman O’Neill to authorize the Town to sign the Subrecipient Agreement with RIDOT and to authorize the local cash match expenditure in an amount not to exceed $200,000 utilizing Town funds allocated for bicycle and pedestrian facility projects, as presented. The motion passed in favor 3-0-0-0, President Cloutiér , Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-07-27-c314",
+   "date": "2026-07-27",
+   "body": "council",
+   "title": "Put four budget-referendum changes on the November ballot",
+   "plain": "300 signatures per petition, clearer vote rules, one question per voter, and bottom-line changes only. In November voters passed the first two and rejected the last two.",
+   "kind": "resolution",
+   "topic": "budget",
+   "outcome": "passed",
+   "tally": {
+    "yes": 3,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "note": "The minutes set out the four questions. Matching them to the November results is by their order on the ballot.",
+   "sources": [
+    {
+     "id": "minutes-council-2026-07-27",
+     "quote": "Motion : by President Cloutiér and seconded by councilman O’Neill to approve the attached resolution of the Barrington Town Council in support of amendments to the Barrington Town Charter as amended. The motion passed in favor 3-0-0-0, President Cloutiér , Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-07-27-c315",
+   "date": "2026-07-27",
+   "body": "council",
+   "title": "Study security cameras and toilets at town parks",
+   "kind": "other",
+   "topic": "parks",
+   "outcome": "passed",
+   "tally": {
+    "yes": 3,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-07-27",
+     "quote": "Motion: by President Cloutiér and seconded by councilwoman Jancosek to direct the town manager to do some research on security cameras and the installation of port a johns at Police Cove Park, as well as security cameras, not surveillance cameras, at Hanes, Chianese, Sherwood, and Vets, and provide recommendation by our October meeting."
+    },
+    {
+     "id": "minutes-council-2026-07-27",
+     "quote": "The motion passed in favor 3-0-0-0, President Cloutiér , Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2026-07-27",
+   "body": "council",
+   "date": "2026-07-27",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2026-07-27"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-bscc",
+   "name": "Bay Spring Community Center renovation",
+   "kind": "community",
+   "status": "under construction",
+   "plain": "A gut renovation that grew after termite damage was found. The construction limit went from $1,221,000 to $1,396,000.",
+   "address": "170 Narragansett Avenue",
+   "lat": 41.748493,
+   "lon": -71.349518,
+   "size": "Up to $1,396,000",
+   "sources": [
+    {
+     "id": "minutes-council-2026-07-27"
+    },
+    {
+     "id": "minutes-council-2026-06-16"
+    },
+    {
+     "id": "minutes-council-2025-04-07"
+    }
+   ]
+  },
+  {
+   "id": "p-fields",
+   "name": "Chianese field and other athletic fields",
+   "kind": "park",
+   "status": "proposed",
+   "plain": "Up to $5 million is authorized for fields and a culvert. Layouts for Chianese field are being studied.",
+   "address": "Chianese Field and others",
+   "lat": 41.74081,
+   "lon": -71.31388,
+   "approx": true,
+   "size": "Up to $5 million",
+   "nextStep": "Concept plans",
+   "sources": [
+    {
+     "id": "minutes-council-2026-07-27"
+    },
+    {
+     "id": "minutes-council-2026-03-02"
+    }
+   ]
+  }
+ ]
+}

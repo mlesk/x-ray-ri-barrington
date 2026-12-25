@@ -1,0 +1,61 @@
+{
+ "date": "2025-11-04",
+ "decisions": [
+  {
+   "id": "d-2025-11-04-66-county-written",
+   "date": "2025-11-04",
+   "body": "planning-board",
+   "title": "Approve the written denial for 66 County Road",
+   "kind": "zoning",
+   "topic": "housing",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "project": "p-66-county",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-11-04",
+     "page": 3,
+     "quote": "moved to approve the written decision reflecting the motion passed on October 7. Motion carried (5/0)"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-planning-board-2025-11-04",
+   "body": "planning-board",
+   "date": "2025-11-04",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-11-04"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-66-county",
+   "name": "66 County Road lot split",
+   "kind": "housing",
+   "status": "denied",
+   "plain": "A plan to split one lot in two and add a house.",
+   "address": "66 County Road",
+   "lat": 41.73682,
+   "lon": -71.293144,
+   "size": "1 added house",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-11-04"
+    },
+    {
+     "id": "minutes-planning-board-2025-10-07"
+    }
+   ]
+  }
+ ]
+}

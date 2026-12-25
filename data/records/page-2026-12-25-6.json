@@ -1,0 +1,155 @@
+{
+ "date": "2026-12-25",
+ "bodies": [
+  {
+   "id": "zoning-board",
+   "name": "Zoning Board of Review",
+   "kind": "appointed",
+   "power": "final",
+   "decides": [
+    "variances",
+    "special use permits",
+    "appeals"
+   ],
+   "role": "Decides requests to bend a zoning rule for one property, such as a porch near a lot line or a new use in a building.",
+   "sources": [
+    {
+     "id": "page-2026-12-25-6"
+    }
+   ],
+   "seats": 5,
+   "meets": "Third Thursday, 7 pm",
+   "reportsTo": "council"
+  }
+ ],
+ "people": [
+  {
+   "id": "t-kraig",
+   "name": "Thomas Kraig",
+   "aliases": [],
+   "seats": [
+    {
+     "body": "zoning-board",
+     "role": "Chair"
+    }
+   ],
+   "sources": [
+    {
+     "id": "page-2026-12-25-6"
+    }
+   ]
+  },
+  {
+   "id": "d-rizzolo",
+   "name": "David Rizzolo",
+   "aliases": [],
+   "seats": [
+    {
+     "body": "zoning-board",
+     "role": "Vice Chair"
+    }
+   ],
+   "sources": [
+    {
+     "id": "page-2026-12-25-6"
+    }
+   ]
+  },
+  {
+   "id": "l-meyer",
+   "name": "Ladd Meyer",
+   "aliases": [],
+   "seats": [
+    {
+     "body": "zoning-board",
+     "role": "Member"
+    }
+   ],
+   "sources": [
+    {
+     "id": "page-2026-12-25-6"
+    }
+   ]
+  },
+  {
+   "id": "c-pomeranz",
+   "name": "Cara Pomeranz",
+   "aliases": [],
+   "seats": [
+    {
+     "body": "zoning-board",
+     "role": "Member"
+    }
+   ],
+   "sources": [
+    {
+     "id": "page-2026-12-25-6"
+    }
+   ]
+  },
+  {
+   "id": "k-pringle",
+   "name": "Karen Pringle",
+   "aliases": [],
+   "seats": [
+    {
+     "body": "zoning-board",
+     "role": "Member"
+    }
+   ],
+   "sources": [
+    {
+     "id": "page-2026-12-25-6"
+    }
+   ]
+  },
+  {
+   "id": "s-alexander",
+   "name": "Spencer Alexander",
+   "aliases": [],
+   "seats": [
+    {
+     "body": "zoning-board",
+     "role": "Alternate"
+    }
+   ],
+   "sources": [
+    {
+     "id": "page-2026-12-25-6"
+    }
+   ]
+  },
+  {
+   "id": "a-slomkowski",
+   "name": "Andrea Slomkowski",
+   "aliases": [],
+   "seats": [
+    {
+     "body": "zoning-board",
+     "role": "Alternate"
+    }
+   ],
+   "sources": [
+    {
+     "id": "page-2026-12-25-6"
+    }
+   ]
+  },
+  {
+   "id": "h-wilson",
+   "name": "Holden Wilson",
+   "aliases": [],
+   "seats": [
+    {
+     "body": "zoning-board",
+     "role": "Alternate"
+    }
+   ],
+   "sources": [
+    {
+     "id": "page-2026-12-25-6"
+    }
+   ]
+  }
+ ]
+}

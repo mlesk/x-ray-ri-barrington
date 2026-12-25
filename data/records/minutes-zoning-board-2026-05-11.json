@@ -1,0 +1,19 @@
+{
+ "date": "2026-05-11",
+ "meetings": [
+  {
+   "id": "m-zoning-board-2026-05-11",
+   "body": "zoning-board",
+   "date": "2026-05-11",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-zoning-board-2026-05-11"
+    }
+   ],
+   "items": [
+    "Notice only, no votes"
+   ]
+  }
+ ]
+}

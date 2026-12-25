@@ -1,0 +1,104 @@
+{
+ "date": "2026-06-18",
+ "decisions": [
+  {
+   "id": "d-2026-06-18-z18-stacy-street",
+   "date": "2026-06-18",
+   "body": "zoning-board",
+   "title": "Allow a larger deck at 18 Stacy Street",
+   "kind": "zoning",
+   "topic": "zoning",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "t-kraig",
+     "vote": "yes"
+    },
+    {
+     "person": "k-pringle",
+     "vote": "yes"
+    },
+    {
+     "person": "l-meyer",
+     "vote": "yes"
+    },
+    {
+     "person": "s-alexander",
+     "vote": "yes"
+    },
+    {
+     "person": "c-pomeranz",
+     "vote": "yes"
+    }
+   ],
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "sources": [
+    {
+     "id": "minutes-zoning-board-2026-06-18",
+     "page": 2,
+     "quote": "Mr. Meyer moved to approve the dimensional variance for application #4206, 18 Stacy Street. Ms. Pringle seconded the motion, and it carried (5-0)."
+    }
+   ]
+  },
+  {
+   "id": "d-2026-06-18-z482-washington-road",
+   "date": "2026-06-18",
+   "body": "zoning-board",
+   "title": "Allow a house and carriage house to be joined at 482 Washington Road",
+   "kind": "zoning",
+   "topic": "zoning",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "t-kraig",
+     "vote": "yes"
+    },
+    {
+     "person": "k-pringle",
+     "vote": "yes"
+    },
+    {
+     "person": "l-meyer",
+     "vote": "yes"
+    },
+    {
+     "person": "d-rizzolo",
+     "vote": "yes"
+    },
+    {
+     "person": "c-pomeranz",
+     "vote": "yes"
+    }
+   ],
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "sources": [
+    {
+     "id": "minutes-zoning-board-2026-06-18",
+     "page": 4,
+     "quote": "Ms. Pomeranz moved to approve the dimensional variance for application #4207, 482 Washington Road. Mr. Rizzolo seconded the motion, and it carried (5-0)."
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-zoning-board-2026-06-18",
+   "body": "zoning-board",
+   "date": "2026-06-18",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-zoning-board-2026-06-18"
+    }
+   ]
+  }
+ ]
+}

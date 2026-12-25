@@ -1,0 +1,54 @@
+{
+ "date": "2026-10-06",
+ "decisions": [
+  {
+   "id": "d-2026-10-06-belton",
+   "date": "2026-10-06",
+   "body": "planning-board",
+   "title": "Continue the Belton Court hearing to December 1",
+   "kind": "procedural",
+   "topic": "housing",
+   "outcome": "tabled",
+   "voteType": "unknown",
+   "project": "p-belton",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-10-06",
+     "page": 4,
+     "quote": "moved to continue the Public Hearing of Belton Court Village Comprehensive Permit Preliminary Plan Application to the December 01, 2026 Planning Board meeting"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-planning-board-2026-10-06",
+   "body": "planning-board",
+   "date": "2026-10-06",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-10-06"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-401-new-meadow",
+   "name": "401 New Meadow Road lot split",
+   "kind": "housing",
+   "status": "proposed",
+   "plain": "An early talk about splitting one lot in two. It will need relief from the lot rules.",
+   "address": "401 New Meadow Road",
+   "lat": 41.761108,
+   "lon": -71.299133,
+   "nextStep": "A formal application",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-10-06"
+    }
+   ]
+  }
+ ]
+}

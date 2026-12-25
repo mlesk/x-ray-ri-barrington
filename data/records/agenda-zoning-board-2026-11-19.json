@@ -1,0 +1,37 @@
+{
+ "date": "2026-11-19",
+ "meetings": [
+  {
+   "id": "m-zoning-board-2026-11-19",
+   "body": "zoning-board",
+   "date": "2026-11-19",
+   "status": "held",
+   "sources": [
+    {
+     "id": "agenda-zoning-board-2026-11-19"
+    }
+   ],
+   "items": [
+    "Minutes not posted yet; agenda only"
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-2-old-river",
+   "name": "2 Old River Road addition",
+   "kind": "housing",
+   "status": "under review",
+   "plain": "A second-story addition within the current footprint. It was on the Zoning Board agenda, but the result is not posted yet.",
+   "address": "2 Old River Road",
+   "lat": 41.758156,
+   "lon": -71.326591,
+   "nextStep": "Look for the November 19 minutes",
+   "sources": [
+    {
+     "id": "agenda-zoning-board-2026-11-19"
+    }
+   ]
+  }
+ ]
+}

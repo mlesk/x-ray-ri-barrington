@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-25",
+ "bodies": [
+  {
+   "id": "trc",
+   "name": "Technical Review Committee",
+   "kind": "appointed",
+   "power": "advisory",
+   "decides": [
+    "technical advice on plans"
+   ],
+   "role": "Checks plans before they reach the Planning Board.",
+   "sources": [
+    {
+     "id": "page-2026-12-25-8"
+    }
+   ],
+   "meets": "As needed",
+   "reportsTo": "planning-board"
+  }
+ ]
+}

@@ -1,0 +1,327 @@
+{
+ "date": "2026-11-02",
+ "decisions": [
+  {
+   "id": "d-2026-11-02-c353",
+   "date": "2026-11-02",
+   "body": "council",
+   "title": "Keep talking about the Princes Hill bike trails",
+   "plain": "The town removed the jumps over liability. An update is due at the January 4, 2027 meeting.",
+   "kind": "other",
+   "topic": "parks",
+   "project": "p-princes-hill",
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-council-2026-11-02",
+     "page": 4,
+     "quote": "Motion: by President Cloutier to direct the Town Manager to continue discussions regarding the Princes Hill Pond Mountain Biking Trail, and to involve local community members as well as the DPW and Police. Assistant Town Solicitor Goins suggested reframing the motion as a referral rather than a directive because the matter was not listed on the agenda."
+    },
+    {
+     "id": "minutes-council-2026-11-02",
+     "page": 2,
+     "quote": "Motion Passed 4-0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-11-02-c361",
+   "date": "2026-11-02",
+   "body": "council",
+   "title": "Sign an access agreement with the Bristol County Water Authority",
+   "kind": "contract",
+   "topic": "water",
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-council-2026-11-02",
+     "page": 7,
+     "quote": "Motion: by President Cloutiér to authorize the Town to execute a license and access agreement with Bristol County Water Authority, as presented Second: Councilwoman Cassar Vote: motion passed 4-0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-11-02-c362",
+   "date": "2026-11-02",
+   "body": "council",
+   "title": "Buy two pickup trucks with plows",
+   "kind": "contract",
+   "topic": "contracts",
+   "amount": 151328,
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-council-2026-11-02",
+     "quote": "Motion: by Council President Cloutiér to approve the purchase of two (2) four-wheel drive pickup trucks with snowplows from Paul Masse Chevrolet of East Providence for the total bid price of $151,328, which includes a trade-in credit of $16,500, as presented. Second: Councilwoman Jancosek Vote: motion passed 4-0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-11-02-c363",
+   "date": "2026-11-02",
+   "body": "council",
+   "title": "Buy two commercial mowers",
+   "kind": "contract",
+   "topic": "contracts",
+   "amount": 35610.74,
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-council-2026-11-02",
+     "page": 8,
+     "quote": "Motion: by President Cloutiér to approve the purchase of two (2) rear wheel drive commercial zero-turn mowers from Norfolk Power Equipment of Burrillville for the total bid price of $35,610.74, which includes a trade-in credit of $6,500, as presented. Second: Councilwoman Cassar Vote: motion passed 4-0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-11-02-c364",
+   "date": "2026-11-02",
+   "body": "council",
+   "title": "Buy a Kubota tractor",
+   "kind": "contract",
+   "topic": "contracts",
+   "amount": 59870.69,
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-council-2026-11-02",
+     "page": 8,
+     "quote": "Motion: by President Cloutiér To the purchase of one (1) four-wheel drive commercial Kubota Tractor from Norfolk Power Equipment of Burrillville for the bid amount of $59,870.69, as presented. Second: Councilman O’Neill Vote: motion passed 4-0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-11-02-c365",
+   "date": "2026-11-02",
+   "body": "council",
+   "title": "Award fencing for the Christine Conrad Lane dog park",
+   "kind": "contract",
+   "topic": "parks",
+   "amount": 51696,
+   "project": "p-dog-park",
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-council-2026-11-02",
+     "page": 8,
+     "quote": "Motion: by President Cloutiér to approve the bid form United Fence Construction for $51,696 as presented. Second: Councilwoman Cassar Vote: motion passed 4-0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-11-02-c366",
+   "date": "2026-11-02",
+   "body": "council",
+   "title": "Seek stronger data privacy in the speed camera contract",
+   "plain": "Covers resale of the company and notice of data sharing. Cameras wait until the terms are settled.",
+   "kind": "contract",
+   "topic": "safety",
+   "project": "p-speed-cameras",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    },
+    {
+     "person": "b-cloutier",
+     "vote": "no"
+    }
+   ],
+   "tally": {
+    "yes": 3,
+    "no": 1
+   },
+   "sources": [
+    {
+     "id": "minutes-council-2026-11-02",
+     "page": 10,
+     "quote": "Motion: by Councilwoman Jancosek to direct the Town Manager and Solicitor to engage with Altumint to amend the contract language to include updated language regarding the potential future sale of the company and that all data will not be sold with it. Also include additional protections for data privacy requiring additional notifications for data sharing. Second: Councilwoman Cassar Vote: motion passed 3-1"
+    }
+   ]
+  }
+ ],
+ "bodies": [
+  {
+   "id": "town-manager",
+   "name": "Town Manager and staff",
+   "kind": "staff",
+   "power": "administrative",
+   "decides": [
+    "day-to-day running of the town",
+    "bids for the council"
+   ],
+   "role": "Phil Hervey is Town Manager. Staff prepare most items the council votes on, and the building official issues permits.",
+   "sources": [
+    {
+     "id": "minutes-council-2026-11-02"
+    }
+   ],
+   "reportsTo": "council"
+  }
+ ],
+ "people": [
+  {
+   "id": "b-cloutier",
+   "name": "Braxton Cloutier",
+   "aliases": [
+    "President Cloutier",
+    "Cloutiér"
+   ],
+   "seats": [
+    {
+     "body": "council",
+     "role": "President until December 7, 2026"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-11-02"
+    }
+   ]
+  },
+  {
+   "id": "p-hervey",
+   "name": "Phil Hervey",
+   "aliases": [],
+   "seats": [
+    {
+     "body": "town-manager",
+     "role": "Town Manager"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-11-02"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2026-11-02",
+   "body": "council",
+   "date": "2026-11-02",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2026-11-02"
+    }
+   ]
+  },
+  {
+   "id": "m-council-2027-01-04",
+   "body": "council",
+   "date": "2027-01-04",
+   "status": "upcoming",
+   "time": "6:30 pm",
+   "place": "Council Chambers, Town Hall, 283 County Road",
+   "items": [
+    "Update on the Princes Hill bike trails",
+    "Update to the tree ordinance",
+    "Beach day pass price and resident stickers",
+    "Liquor license rules (introduction)"
+   ],
+   "comment": "Listed in the November minutes. The full agenda was not posted as of December 25",
+   "sources": [
+    {
+     "id": "minutes-council-2026-11-02"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-dog-park",
+   "name": "Christine Conrad Lane dog park at Haines Park",
+   "kind": "park",
+   "status": "approved",
+   "plain": "The temporary dog park is becoming permanent, with a new fence.",
+   "address": "Haines Memorial State Park",
+   "lat": 41.75154,
+   "lon": -71.34517,
+   "approx": true,
+   "size": "$51,696 fence",
+   "nextStep": "An agreement with the Friends group on upkeep",
+   "sources": [
+    {
+     "id": "minutes-council-2026-11-02"
+    },
+    {
+     "id": "minutes-council-2025-09-08"
+    }
+   ]
+  },
+  {
+   "id": "p-princes-hill",
+   "name": "Princes Hill bike trails",
+   "kind": "park",
+   "status": "under review",
+   "plain": "Young riders built jumps on town land. The town took them down over liability, and riders asked for a safe way to bring them back.",
+   "nextStep": "Update at the council meeting",
+   "nextDate": "2027-01-04",
+   "sources": [
+    {
+     "id": "minutes-council-2026-11-02"
+    }
+   ]
+  },
+  {
+   "id": "p-speed-cameras",
+   "name": "School zone speed cameras",
+   "kind": "road",
+   "status": "proposed",
+   "plain": "Cameras run by Altumint in school zones. The council asked for stronger data privacy terms first.",
+   "address": "School zones",
+   "nextStep": "New contract terms",
+   "applicant": "Altumint",
+   "sources": [
+    {
+     "id": "minutes-council-2026-11-02"
+    },
+    {
+     "id": "minutes-council-2026-03-09"
+    }
+   ]
+  }
+ ]
+}

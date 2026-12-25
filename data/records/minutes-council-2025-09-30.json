@@ -1,0 +1,36 @@
+{
+ "date": "2025-09-30",
+ "bodies": [
+  {
+   "id": "school-committee",
+   "name": "School Committee",
+   "kind": "elected",
+   "power": "final",
+   "decides": [
+    "school budget request",
+    "school building project"
+   ],
+   "role": "Runs the schools and asks for the school budget. Its own meetings are not in this X-ray.",
+   "sources": [
+    {
+     "id": "minutes-council-2025-09-30"
+    }
+   ],
+   "seats": 5,
+   "reportsTo": "voters"
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2025-09-30",
+   "body": "council",
+   "date": "2025-09-30",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2025-09-30"
+    }
+   ]
+  }
+ ]
+}

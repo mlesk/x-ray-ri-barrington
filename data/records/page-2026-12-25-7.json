@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-25",
+ "bodies": [
+  {
+   "id": "coa",
+   "name": "Committee on Appropriations",
+   "kind": "elected",
+   "power": "advisory",
+   "decides": [
+    "budget recommendation"
+   ],
+   "role": "Reviews the town and school requests and writes the budget that goes to voters.",
+   "sources": [
+    {
+     "id": "page-2026-12-25-7"
+    }
+   ],
+   "seats": 5,
+   "meets": "January to May, 7 pm",
+   "reportsTo": "voters"
+  }
+ ],
+ "people": [
+  {
+   "id": "c-rosengard",
+   "name": "Cynthia Rosengard",
+   "aliases": [],
+   "seats": [
+    {
+     "body": "coa",
+     "role": "Chair"
+    }
+   ],
+   "sources": [
+    {
+     "id": "page-2026-12-25-7"
+    }
+   ]
+  },
+  {
+   "id": "j-stafford",
+   "name": "John Stafford",
+   "aliases": [],
+   "seats": [
+    {
+     "body": "coa",
+     "role": "Vice Chair"
+    }
+   ],
+   "sources": [
+    {
+     "id": "page-2026-12-25-7"
+    }
+   ]
+  },
+  {
+   "id": "d-lauria",
+   "name": "David Lauria",
+   "aliases": [],
+   "seats": [
+    {
+     "body": "coa",
+     "role": "Member"
+    }
+   ],
+   "sources": [
+    {
+     "id": "page-2026-12-25-7"
+    }
+   ]
+  },
+  {
+   "id": "l-daft",
+   "name": "Lisa Daft",
+   "aliases": [],
+   "seats": [
+    {
+     "body": "coa",
+     "role": "Member"
+    }
+   ],
+   "sources": [
+    {
+     "id": "page-2026-12-25-7"
+    }
+   ]
+  }
+ ]
+}

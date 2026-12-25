@@ -1,0 +1,57 @@
+{
+ "date": "2026-01-22",
+ "decisions": [
+  {
+   "id": "d-2026-01-22-c212",
+   "date": "2026-01-22",
+   "body": "council",
+   "title": "Ask the state to name the dog park for Christine Conrad Lane",
+   "kind": "resolution",
+   "topic": "parks",
+   "project": "p-dog-park",
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-01-22",
+     "quote": "Motion by President Cloutier and seconded by councilwoman Jancosek to approve the Resolution to Request the Rhode Island General Assembly to enact legislation naming the dog park at Haines Memorial State Park in Honor of Christine Conrad Lane. The motion passed in favor 4-0-0-0, President Cloutier, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2026-01-22",
+   "body": "council",
+   "date": "2026-01-22",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2026-01-22"
+    }
+   ]
+  }
+ ]
+}

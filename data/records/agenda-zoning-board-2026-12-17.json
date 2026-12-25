@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-17",
+ "meetings": [
+  {
+   "id": "m-zoning-board-2026-12-17",
+   "body": "zoning-board",
+   "date": "2026-12-17",
+   "status": "held",
+   "sources": [
+    {
+     "id": "agenda-zoning-board-2026-12-17"
+    }
+   ],
+   "items": [
+    "Minutes not posted yet; agenda only"
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-72-bay",
+   "name": "72 Bay Road addition",
+   "kind": "housing",
+   "status": "under review",
+   "plain": "An addition and garage that go over the lot coverage limit. It was on the Zoning Board agenda, but the result is not posted yet.",
+   "address": "72 Bay Road",
+   "lat": 41.723919,
+   "lon": -71.309143,
+   "nextStep": "Look for the December 17 minutes",
+   "sources": [
+    {
+     "id": "agenda-zoning-board-2026-12-17"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "date": "2025-03-04",
+ "meetings": [
+  {
+   "id": "m-planning-board-2025-03-04",
+   "body": "planning-board",
+   "date": "2025-03-04",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-03-04"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "date": "2026-04-28",
+ "decisions": [
+  {
+   "id": "d-2026-04-28-belton",
+   "date": "2026-04-28",
+   "body": "planning-board",
+   "title": "Continue the Belton Court hearing to May 5",
+   "kind": "procedural",
+   "topic": "housing",
+   "outcome": "tabled",
+   "voteType": "unknown",
+   "project": "p-belton",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-04-28",
+     "page": 13,
+     "quote": "moved to continue the Public Hearing of Belton Court Village Comprehensive Permit Preliminary Plan Application to the May 05, 2026 Planning Board meeting"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-planning-board-2026-04-28",
+   "body": "planning-board",
+   "date": "2026-04-28",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-04-28"
+    }
+   ]
+  }
+ ]
+}

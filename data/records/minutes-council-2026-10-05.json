@@ -1,0 +1,192 @@
+{
+ "date": "2026-10-05",
+ "decisions": [
+  {
+   "id": "d-2026-10-05-c344",
+   "date": "2026-10-05",
+   "body": "council",
+   "title": "Drop the plan for lights at the Middle School fields",
+   "plain": "A vote to kill the idea, which failed. The proposal went back to the Parks and Recreation Commission.",
+   "kind": "other",
+   "topic": "parks",
+   "project": "p-ms-lights",
+   "outcome": "failed",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    },
+    {
+     "person": "b-cloutier",
+     "vote": "no"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "no"
+    }
+   ],
+   "tally": {
+    "yes": 1,
+    "no": 2
+   },
+   "sources": [
+    {
+     "id": "minutes-council-2026-10-05",
+     "quote": "Motion: by Councilman O’Neill to direct the Parks and Recreation Commission to not move forward with this proposal for lights at the Barrington Middle School fields. Second : Councilwoman Cassar Vote: Motion Fails 1-2"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-10-05-c345",
+   "date": "2026-10-05",
+   "body": "council",
+   "title": "Adopt the 2026 Comprehensive Plan (first vote)",
+   "plain": "Two in favor was not enough: it needed a majority of the full council, and only three members were there.",
+   "kind": "resolution",
+   "topic": "zoning",
+   "project": "p-comp-plan",
+   "outcome": "failed",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "no"
+    }
+   ],
+   "tally": {
+    "yes": 2,
+    "no": 1
+   },
+   "note": "Passing it takes a majority of the full five-member council, so 2-1 was not enough. Councilor Jancosek was absent.",
+   "sources": [
+    {
+     "id": "minutes-council-2026-10-05",
+     "quote": "Motion: by President Cloutier to approve the 2026 Comprehensive Plan, subject to final non-substantive edits for formatting based on the Planning Board’s recommendation. Second : Councilwoman Cassar Vote: Motion Failed 2-1"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-10-05-c346",
+   "date": "2026-10-05",
+   "body": "council",
+   "title": "Continue the Comprehensive Plan hearing to October 19",
+   "kind": "other",
+   "topic": "zoning",
+   "project": "p-comp-plan",
+   "outcome": "passed",
+   "tally": {
+    "yes": 3,
+    "no": 0
+   },
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-council-2026-10-05",
+     "quote": "Motion: by President Cloutier to continue the public hearing of 2026 Comprehensive Plan to a special meeting to be held on Monday, October 19, 2026, at 7PM Second: Councilwoman Cassar Vote: Motion passed 3-0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-10-05-c347",
+   "date": "2026-10-05",
+   "body": "council",
+   "title": "Extend the motor bike ban to e-bikes and e-scooters",
+   "plain": "Covers town parks, parking lots and sidewalks.",
+   "kind": "ordinance",
+   "topic": "safety",
+   "file": "Ordinance 2026-6",
+   "outcome": "passed",
+   "tally": {
+    "yes": 3,
+    "no": 0
+   },
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-council-2026-10-05",
+     "quote": "Motion: by President Cloutiér to approve Ordinance #2026-6 , as presented . Second : Councilwoman Cassar Vote: Motion passed 3-0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-10-05-c348",
+   "date": "2026-10-05",
+   "body": "council",
+   "title": "Update the non-union pay scale",
+   "kind": "ordinance",
+   "topic": "contracts",
+   "file": "Ordinance 2026-7",
+   "outcome": "passed",
+   "tally": {
+    "yes": 3,
+    "no": 0
+   },
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-council-2026-10-05",
+     "quote": "Motion: by President Cloutiér to approve Ordinance #2026-7 as presented Second : Councilman O’Neil Vote: Motion passed 3-0"
+    }
+   ]
+  }
+ ],
+ "bodies": [
+  {
+   "id": "parks-rec",
+   "name": "Parks and Recreation Commission",
+   "kind": "appointed",
+   "power": "advisory",
+   "decides": [
+    "advice on parks and fields"
+   ],
+   "role": "Advises the council on fields, parks and beach rules. Its own minutes are not in this X-ray.",
+   "sources": [
+    {
+     "id": "minutes-council-2026-10-05"
+    }
+   ],
+   "reportsTo": "council"
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2026-10-05",
+   "body": "council",
+   "date": "2026-10-05",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2026-10-05"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-ms-lights",
+   "name": "Middle School field lights",
+   "kind": "park",
+   "status": "proposed",
+   "plain": "A proposal for lights at the fields. The council neither backed it nor killed it.",
+   "address": "261 Middle Highway",
+   "lat": 41.745789,
+   "lon": -71.332153,
+   "nextStep": "More talks with the Parks and Recreation Commission",
+   "sources": [
+    {
+     "id": "minutes-council-2026-10-05",
+     "quote": "they could not support an outright rejection of the proposal and agreed that additional dialogue is needed"
+    }
+   ]
+  }
+ ]
+}

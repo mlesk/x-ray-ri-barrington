@@ -1,0 +1,201 @@
+{
+ "date": "2026-02-02",
+ "decisions": [
+  {
+   "id": "d-2026-02-02-c219",
+   "date": "2026-02-02",
+   "body": "council",
+   "title": "Back state bills on invasive and native plants",
+   "kind": "resolution",
+   "topic": "environment",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-02-02",
+     "quote": "Motion: by Councilman O’Neill and seconded by Councilwoman Cassar to approve the Resolution, as presented, with the addition of support to Senate Bill S2352, supporting House Bill 7071, the RI Invasive Plant Management Act of 2026, and House Bill 7074 and S2425, which requires the RI Department of Transportation to plant pollinator friendly native species along State roads"
+    },
+    {
+     "id": "minutes-council-2026-02-02",
+     "quote": "The motion passed in favor 5-0-0-0, The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-02-02-c220",
+   "date": "2026-02-02",
+   "body": "council",
+   "title": "Change mooring fees from January 1, 2027",
+   "plain": "Holders who already paid get a credit or refund.",
+   "kind": "resolution",
+   "topic": "water",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-02-02",
+     "quote": "Motion: by President Cloutier and seconded by councilwoman Cassar to approve the Resolution amending mooring fees in Chapter A225 Fee and Fine Schedule with an effective date of January 1, 2027, and to instruct town staff to notify mooring holders who have already paid the fee of the corrected fee schedule and offer either a credit towards their 2027 fees or a refund if so"
+    },
+    {
+     "id": "minutes-council-2026-02-02",
+     "quote": "The motion passed in favor 5-0-0-0, The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-02-02-c221",
+   "date": "2026-02-02",
+   "body": "council",
+   "title": "Charge EV drivers for staying after charging",
+   "plain": "40 cents, starting 15 minutes after charging stops, at Town Hall.",
+   "kind": "resolution",
+   "topic": "environment",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-02-02",
+     "quote": "Motion: by Councilwoman Jancosek and seconded by President Cloutier to approve the Resolution amending electric vehicle charging station fees in Chapter A225 Fee and Fine Schedule, as amended to the forty cents starting fifteen (15) minutes after charging stops at the town hall chargers. The motion passed in favor 5-0-0-0, The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-02-02-parks-alternate",
+   "date": "2026-02-02",
+   "body": "council",
+   "title": "Appoint a Parks and Recreation alternate, with one abstention",
+   "kind": "appointment",
+   "topic": "appointments",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "abstain"
+    }
+   ],
+   "tally": {
+    "yes": 4,
+    "no": 0,
+    "abstain": 1
+   },
+   "sources": [
+    {
+     "id": "minutes-council-2026-02-02",
+     "quote": "Motion : by Councilwoman Cassar and seconded by Councilman O’Neill to appoint Aaron Aguiar , to the Parks and Recreation Committee as a Second Alternate with expiration date of December 31, 2028."
+    },
+    {
+     "id": "minutes-council-2026-02-02",
+     "quote": "The motion passed in favor 4-0-0-1"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2026-02-02",
+   "body": "council",
+   "date": "2026-02-02",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2026-02-02"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "date": "2026-06-02",
+ "decisions": [
+  {
+   "id": "d-2026-06-02-173r-maple",
+   "date": "2026-06-02",
+   "body": "planning-board",
+   "title": "Advise against dropping the accessible kitchen at 173R Maple Avenue",
+   "kind": "zoning",
+   "topic": "housing",
+   "outcome": "not recommended",
+   "voteType": "unknown",
+   "project": "p-173r-maple",
+   "plain": "The builder wanted an affordable, accessible unit to count as affordable only. The building official decides what the code requires.",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-06-02",
+     "page": 8,
+     "quote": "moved to recommend denial of the requested amendment and to recommend that the approved plans remain unchanged"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-06-02-belton",
+   "date": "2026-06-02",
+   "body": "planning-board",
+   "title": "Continue the Belton Court hearing to July 28",
+   "kind": "procedural",
+   "topic": "housing",
+   "outcome": "tabled",
+   "voteType": "unknown",
+   "project": "p-belton",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-06-02",
+     "page": 12,
+     "quote": "moved to continue the Public Hearing of Belton Court Village Comprehensive Permit Preliminary Plan Application to the July 28, 2026 Planning Board meeting"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-planning-board-2026-06-02",
+   "body": "planning-board",
+   "date": "2026-06-02",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-06-02"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-173r-maple",
+   "name": "173R Maple Avenue accessible unit",
+   "kind": "housing",
+   "status": "approved",
+   "plain": "Affordable housing already built. The builder asked to drop the full accessibility rule for the kitchen, and the Planning Board advised against it.",
+   "address": "173R Maple Avenue",
+   "lat": 41.739529,
+   "lon": -71.313721,
+   "approx": true,
+   "nextStep": "The building official rules on what the code requires",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-06-02"
+    }
+   ]
+  }
+ ]
+}

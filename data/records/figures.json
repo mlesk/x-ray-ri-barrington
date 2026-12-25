@@ -1,0 +1,4949 @@
+{
+ "date": "2026-12-24",
+ "source": "figures",
+ "series": [
+  {
+   "id": "s-budget-total",
+   "name": "Whole town budget",
+   "topic": "budget",
+   "unit": "money",
+   "plain": "Amounts the voters adopted at each yearly town meeting, not adjusted for inflation. Years are fiscal years, which end on June 30.",
+   "chart": "columns",
+   "total": true,
+   "points": [
+    {
+     "year": "2001",
+     "value": 40270614,
+     "sources": [
+      "ftm-2000"
+     ],
+     "note": "The lines in the minutes add to about $90,600 less than the printed total. The printed total is used."
+    },
+    {
+     "year": "2002",
+     "value": 43329022,
+     "sources": [
+      "ftm-2001"
+     ]
+    },
+    {
+     "year": "2003",
+     "value": 45153165,
+     "sources": [
+      "ftm-2002"
+     ]
+    },
+    {
+     "year": "2004",
+     "value": 47293775,
+     "sources": [
+      "ftm-2003"
+     ]
+    },
+    {
+     "year": "2005",
+     "value": 49111030,
+     "sources": [
+      "ftm-2004"
+     ]
+    },
+    {
+     "year": "2006",
+     "value": 52385470,
+     "sources": [
+      "ftm-2005"
+     ],
+     "note": "Counted from the lines, with the town clerk's handwritten correction of May 2006. The minutes printed $51,792,943. The meeting also added $400,000 for schools, and the minutes don't say if the school line includes it.",
+     "derived": true
+    },
+    {
+     "year": "2007",
+     "value": 54863347,
+     "sources": [
+      "ftm-2006"
+     ]
+    },
+    {
+     "year": "2008",
+     "value": 55979488,
+     "sources": [
+      "ftm-2007"
+     ],
+     "note": "The total as adopted by the meeting."
+    },
+    {
+     "year": "2009",
+     "value": 58344200,
+     "sources": [
+      "ftm-2008"
+     ]
+    },
+    {
+     "year": "2010",
+     "value": 60447315,
+     "sources": [
+      "ftm-2009"
+     ],
+     "note": "The sum of the department lines. The minutes print a lower total for this year and don't explain the gap.",
+     "derived": true
+    },
+    {
+     "year": "2011",
+     "value": 60347269,
+     "sources": [
+      "ftm-2010"
+     ],
+     "note": "The sum of the department lines. The minutes print a lower total for this year and don't explain the gap.",
+     "derived": true
+    },
+    {
+     "year": "2012",
+     "value": 61493528,
+     "sources": [
+      "ftm-2011"
+     ],
+     "note": "The sum of the department lines. The minutes print a lower total for this year and don't explain the gap.",
+     "derived": true
+    },
+    {
+     "year": "2013",
+     "value": 61925728,
+     "sources": [
+      "ftm-2012"
+     ],
+     "note": "The sum of the department lines. The minutes print a lower total for this year and don't explain the gap.",
+     "derived": true
+    },
+    {
+     "year": "2014",
+     "value": 63570532,
+     "sources": [
+      "ftm-2013"
+     ],
+     "note": "The sum of the department lines. The minutes print a lower total for this year and don't explain the gap.",
+     "derived": true
+    },
+    {
+     "year": "2015",
+     "value": 64642721,
+     "sources": [
+      "ftm-2014"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 65922728,
+     "sources": [
+      "ftm-2015"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 66970073,
+     "sources": [
+      "ftm-2016"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 71881443,
+     "sources": [
+      "ftm-2017"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 74253931,
+     "sources": [
+      "ftm-2018"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 76633547,
+     "sources": [
+      "ftm-2019"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 82973361,
+     "sources": [
+      "ftm-2020"
+     ],
+     "note": "Includes $200,000 the voters added for public works, benefits and the library."
+    },
+    {
+     "year": "2022",
+     "value": 83738521,
+     "sources": [
+      "ftm-2021"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 87518273,
+     "sources": [
+      "ftm-2022"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 91348929,
+     "sources": [
+      "ftm-2023"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 95844395,
+     "sources": [
+      "ftm-2024"
+     ]
+    },
+    {
+     "year": "2026",
+     "value": 98504917,
+     "sources": [
+      "minutes-ftm-2025-05-28"
+     ]
+    },
+    {
+     "year": "2027",
+     "value": 106533393,
+     "sources": [
+      "budget-2026-06-22"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "budget-2026-06-22"
+    }
+   ]
+  },
+  {
+   "id": "s-budget-schools",
+   "name": "Schools",
+   "topic": "budget",
+   "unit": "money",
+   "plain": "The amount for running the schools.",
+   "chart": "columns",
+   "group": true,
+   "also": "schools",
+   "title": "School budget the voters adopted",
+   "points": [
+    {
+     "year": "2001",
+     "value": 25607945,
+     "sources": [
+      "ftm-2000"
+     ]
+    },
+    {
+     "year": "2002",
+     "value": 28444716,
+     "sources": [
+      "ftm-2001"
+     ]
+    },
+    {
+     "year": "2003",
+     "value": 29686083,
+     "sources": [
+      "ftm-2002"
+     ]
+    },
+    {
+     "year": "2004",
+     "value": 31387224,
+     "sources": [
+      "ftm-2003"
+     ]
+    },
+    {
+     "year": "2005",
+     "value": 33110383,
+     "sources": [
+      "ftm-2004"
+     ]
+    },
+    {
+     "year": "2006",
+     "value": 35708165,
+     "sources": [
+      "ftm-2005"
+     ],
+     "note": "As listed in the minutes. The meeting also added $400,000, and the minutes don't say if this line includes it."
+    },
+    {
+     "year": "2007",
+     "value": 36802985,
+     "sources": [
+      "ftm-2006"
+     ]
+    },
+    {
+     "year": "2008",
+     "value": 38601107,
+     "sources": [
+      "ftm-2007"
+     ]
+    },
+    {
+     "year": "2009",
+     "value": 40653507,
+     "sources": [
+      "ftm-2008"
+     ]
+    },
+    {
+     "year": "2010",
+     "value": 42402083,
+     "sources": [
+      "ftm-2009"
+     ]
+    },
+    {
+     "year": "2011",
+     "value": 42131339,
+     "sources": [
+      "ftm-2010"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 43379304,
+     "sources": [
+      "ftm-2011"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 44568464,
+     "sources": [
+      "ftm-2012"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 45612464,
+     "sources": [
+      "ftm-2013"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 46375465,
+     "sources": [
+      "ftm-2014"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 47443789,
+     "sources": [
+      "ftm-2015"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 47966398,
+     "sources": [
+      "ftm-2016"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 49168846,
+     "sources": [
+      "ftm-2017"
+     ],
+     "note": "Includes $402,448 the voters added at the meeting."
+    },
+    {
+     "year": "2019",
+     "value": 50628214,
+     "sources": [
+      "ftm-2018"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 52457348,
+     "sources": [
+      "ftm-2019"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 54460526,
+     "sources": [
+      "ftm-2020"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 56790991,
+     "sources": [
+      "ftm-2021"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 59763563,
+     "sources": [
+      "ftm-2022"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 62493714,
+     "sources": [
+      "ftm-2023"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 65596225,
+     "sources": [
+      "ftm-2024"
+     ]
+    },
+    {
+     "year": "2026",
+     "value": 67545120,
+     "sources": [
+      "minutes-ftm-2025-05-28"
+     ],
+     "note": "Includes $534,000 the voters added at the meeting."
+    },
+    {
+     "year": "2027",
+     "value": 70705504,
+     "sources": [
+      "budget-2026-06-22"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "budget-2026-06-22"
+    }
+   ]
+  },
+  {
+   "id": "s-budget-police",
+   "name": "Police and dispatch",
+   "topic": "budget",
+   "unit": "money",
+   "plain": "The police department and emergency dispatch together. Before 2017 they were one line.",
+   "chart": "columns",
+   "group": true,
+   "also": "police",
+   "title": "Police and dispatch budget",
+   "points": [
+    {
+     "year": "2001",
+     "value": 1683347,
+     "sources": [
+      "ftm-2000"
+     ]
+    },
+    {
+     "year": "2002",
+     "value": 1741156,
+     "sources": [
+      "ftm-2001"
+     ]
+    },
+    {
+     "year": "2003",
+     "value": 1791916,
+     "sources": [
+      "ftm-2002"
+     ]
+    },
+    {
+     "year": "2004",
+     "value": 1797194,
+     "sources": [
+      "ftm-2003"
+     ]
+    },
+    {
+     "year": "2005",
+     "value": 1846050,
+     "sources": [
+      "ftm-2004"
+     ]
+    },
+    {
+     "year": "2006",
+     "value": 1947198,
+     "sources": [
+      "ftm-2005"
+     ]
+    },
+    {
+     "year": "2007",
+     "value": 2056029,
+     "sources": [
+      "ftm-2006"
+     ]
+    },
+    {
+     "year": "2008",
+     "value": 2125809,
+     "sources": [
+      "ftm-2007"
+     ]
+    },
+    {
+     "year": "2009",
+     "value": 2210739,
+     "sources": [
+      "ftm-2008"
+     ]
+    },
+    {
+     "year": "2010",
+     "value": 2258921,
+     "sources": [
+      "ftm-2009"
+     ]
+    },
+    {
+     "year": "2011",
+     "value": 2257032,
+     "sources": [
+      "ftm-2010"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 2313104,
+     "sources": [
+      "ftm-2011"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 2376842,
+     "sources": [
+      "ftm-2012"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 2448834,
+     "sources": [
+      "ftm-2013"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 2505903,
+     "sources": [
+      "ftm-2014"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 2565886,
+     "sources": [
+      "ftm-2015"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 2619593,
+     "sources": [
+      "ftm-2016"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2018",
+     "value": 2717489,
+     "sources": [
+      "ftm-2017"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2019",
+     "value": 2836800,
+     "sources": [
+      "ftm-2018"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2020",
+     "value": 2901126,
+     "sources": [
+      "ftm-2019"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2021",
+     "value": 2981411,
+     "sources": [
+      "ftm-2020"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2022",
+     "value": 3035842,
+     "sources": [
+      "ftm-2021"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2023",
+     "value": 3245499,
+     "sources": [
+      "ftm-2022"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2024",
+     "value": 3518368,
+     "sources": [
+      "ftm-2023"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2025",
+     "value": 3654689,
+     "sources": [
+      "ftm-2024"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2026",
+     "value": 3746227,
+     "sources": [
+      "minutes-ftm-2025-05-28"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2027",
+     "value": 3837578,
+     "sources": [
+      "budget-2026-06-22"
+     ],
+     "derived": true
+    }
+   ],
+   "sources": [
+    {
+     "id": "budget-2026-06-22"
+    }
+   ]
+  },
+  {
+   "id": "s-budget-fire",
+   "name": "Fire",
+   "topic": "budget",
+   "unit": "money",
+   "plain": "The fire department and hydrants.",
+   "chart": "columns",
+   "group": true,
+   "points": [
+    {
+     "year": "2001",
+     "value": 1380677,
+     "sources": [
+      "ftm-2000"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2002",
+     "value": 1404608,
+     "sources": [
+      "ftm-2001"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2003",
+     "value": 1480918,
+     "sources": [
+      "ftm-2002"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2004",
+     "value": 1497014,
+     "sources": [
+      "ftm-2003"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2005",
+     "value": 1530766,
+     "sources": [
+      "ftm-2004"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2006",
+     "value": 1597953,
+     "sources": [
+      "ftm-2005"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2007",
+     "value": 1684559,
+     "sources": [
+      "ftm-2006"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2008",
+     "value": 1760092,
+     "sources": [
+      "ftm-2007"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2009",
+     "value": 1816694,
+     "sources": [
+      "ftm-2008"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2010",
+     "value": 1876057,
+     "sources": [
+      "ftm-2009"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2011",
+     "value": 1873004,
+     "sources": [
+      "ftm-2010"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2012",
+     "value": 1889967,
+     "sources": [
+      "ftm-2011"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2013",
+     "value": 1936881,
+     "sources": [
+      "ftm-2012"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2014",
+     "value": 1969148,
+     "sources": [
+      "ftm-2013"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2015",
+     "value": 2001517,
+     "sources": [
+      "ftm-2014"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2016",
+     "value": 2059364,
+     "sources": [
+      "ftm-2015"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2017",
+     "value": 2109949,
+     "sources": [
+      "ftm-2016"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2018",
+     "value": 2381034,
+     "sources": [
+      "ftm-2017"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2019",
+     "value": 2357257,
+     "sources": [
+      "ftm-2018"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2020",
+     "value": 2406912,
+     "sources": [
+      "ftm-2019"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2021",
+     "value": 2603442,
+     "sources": [
+      "ftm-2020"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2022",
+     "value": 2681452,
+     "sources": [
+      "ftm-2021"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2023",
+     "value": 2764060,
+     "sources": [
+      "ftm-2022"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2024",
+     "value": 3054377,
+     "sources": [
+      "ftm-2023"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2025",
+     "value": 3192816,
+     "sources": [
+      "ftm-2024"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2026",
+     "value": 3317630,
+     "sources": [
+      "minutes-ftm-2025-05-28"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2027",
+     "value": 3421890,
+     "sources": [
+      "budget-2026-06-22"
+     ],
+     "derived": true
+    }
+   ],
+   "sources": [
+    {
+     "id": "budget-2026-06-22"
+    }
+   ]
+  },
+  {
+   "id": "s-budget-public-works",
+   "name": "Public works and trash",
+   "topic": "budget",
+   "unit": "money",
+   "plain": "Roads, parks, buildings and trash collection.",
+   "chart": "columns",
+   "group": true,
+   "points": [
+    {
+     "year": "2001",
+     "value": 1952292,
+     "sources": [
+      "ftm-2000"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2002",
+     "value": 2063407,
+     "sources": [
+      "ftm-2001"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2003",
+     "value": 2157116,
+     "sources": [
+      "ftm-2002"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2004",
+     "value": 2218335,
+     "sources": [
+      "ftm-2003"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2005",
+     "value": 2247860,
+     "sources": [
+      "ftm-2004"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2006",
+     "value": 2327458,
+     "sources": [
+      "ftm-2005"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2007",
+     "value": 2382101,
+     "sources": [
+      "ftm-2006"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2008",
+     "value": 2430379,
+     "sources": [
+      "ftm-2007"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2009",
+     "value": 2567699,
+     "sources": [
+      "ftm-2008"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2010",
+     "value": 2597617,
+     "sources": [
+      "ftm-2009"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2011",
+     "value": 2571576,
+     "sources": [
+      "ftm-2010"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2012",
+     "value": 2991561,
+     "sources": [
+      "ftm-2011"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2013",
+     "value": 3063518,
+     "sources": [
+      "ftm-2012"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2014",
+     "value": 3110568,
+     "sources": [
+      "ftm-2013"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2015",
+     "value": 3144524,
+     "sources": [
+      "ftm-2014"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2016",
+     "value": 3181572,
+     "sources": [
+      "ftm-2015"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2017",
+     "value": 3205384,
+     "sources": [
+      "ftm-2016"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2018",
+     "value": 3073144,
+     "sources": [
+      "ftm-2017"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2019",
+     "value": 3188777,
+     "sources": [
+      "ftm-2018"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2020",
+     "value": 3295399,
+     "sources": [
+      "ftm-2019"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2021",
+     "value": 3479482,
+     "sources": [
+      "ftm-2020"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2022",
+     "value": 3729040,
+     "sources": [
+      "ftm-2021"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2023",
+     "value": 4042421,
+     "sources": [
+      "ftm-2022"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2024",
+     "value": 4377542,
+     "sources": [
+      "ftm-2023"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2025",
+     "value": 4768889,
+     "sources": [
+      "ftm-2024"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2026",
+     "value": 4992242,
+     "sources": [
+      "minutes-ftm-2025-05-28"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2027",
+     "value": 5133953,
+     "sources": [
+      "budget-2026-06-22"
+     ],
+     "derived": true
+    }
+   ],
+   "sources": [
+    {
+     "id": "budget-2026-06-22"
+    }
+   ]
+  },
+  {
+   "id": "s-budget-benefits",
+   "name": "Town employee benefits",
+   "topic": "budget",
+   "unit": "money",
+   "plain": "Pensions, medical coverage and Social Security for town employees. School benefits are inside the school budget.",
+   "chart": "columns",
+   "group": true,
+   "points": [
+    {
+     "year": "2001",
+     "value": 1344637,
+     "sources": [
+      "ftm-2000"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2002",
+     "value": 1726087,
+     "sources": [
+      "ftm-2001"
+     ],
+     "derived": true,
+     "note": "The minutes list much lower pension costs in 2001."
+    },
+    {
+     "year": "2003",
+     "value": 1841501,
+     "sources": [
+      "ftm-2002"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2004",
+     "value": 1997918,
+     "sources": [
+      "ftm-2003"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2005",
+     "value": 2343833,
+     "sources": [
+      "ftm-2004"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2006",
+     "value": 2555807,
+     "sources": [
+      "ftm-2005"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2007",
+     "value": 2927662,
+     "sources": [
+      "ftm-2006"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2008",
+     "value": 3040942,
+     "sources": [
+      "ftm-2007"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2009",
+     "value": 3049456,
+     "sources": [
+      "ftm-2008"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2010",
+     "value": 3066000,
+     "sources": [
+      "ftm-2009"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2011",
+     "value": 3059525,
+     "sources": [
+      "ftm-2010"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2012",
+     "value": 3250624,
+     "sources": [
+      "ftm-2011"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2013",
+     "value": 3441815,
+     "sources": [
+      "ftm-2012"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2014",
+     "value": 3597667,
+     "sources": [
+      "ftm-2013"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2015",
+     "value": 3705936,
+     "sources": [
+      "ftm-2014"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2016",
+     "value": 3843500,
+     "sources": [
+      "ftm-2015"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2017",
+     "value": 4030500,
+     "sources": [
+      "ftm-2016"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2018",
+     "value": 4127500,
+     "sources": [
+      "ftm-2017"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2019",
+     "value": 4035500,
+     "sources": [
+      "ftm-2018"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2020",
+     "value": 4355500,
+     "sources": [
+      "ftm-2019"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2021",
+     "value": 4572500,
+     "sources": [
+      "ftm-2020"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2022",
+     "value": 4837500,
+     "sources": [
+      "ftm-2021"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2023",
+     "value": 4950023,
+     "sources": [
+      "ftm-2022"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2024",
+     "value": 5000145,
+     "sources": [
+      "ftm-2023"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2025",
+     "value": 5114408,
+     "sources": [
+      "ftm-2024"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2026",
+     "value": 5248166,
+     "sources": [
+      "minutes-ftm-2025-05-28"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2027",
+     "value": 5508199,
+     "sources": [
+      "budget-2026-06-22"
+     ],
+     "derived": true
+    }
+   ],
+   "sources": [
+    {
+     "id": "budget-2026-06-22"
+    }
+   ]
+  },
+  {
+   "id": "s-budget-library",
+   "name": "Library",
+   "topic": "budget",
+   "unit": "money",
+   "plain": "Amounts the voters adopted at each yearly town meeting, not adjusted for inflation. Years are fiscal years, which end on June 30.",
+   "chart": "columns",
+   "group": true,
+   "points": [
+    {
+     "year": "2001",
+     "value": 876156,
+     "sources": [
+      "ftm-2000"
+     ]
+    },
+    {
+     "year": "2002",
+     "value": 895885,
+     "sources": [
+      "ftm-2001"
+     ]
+    },
+    {
+     "year": "2003",
+     "value": 932605,
+     "sources": [
+      "ftm-2002"
+     ]
+    },
+    {
+     "year": "2004",
+     "value": 963247,
+     "sources": [
+      "ftm-2003"
+     ]
+    },
+    {
+     "year": "2005",
+     "value": 994682,
+     "sources": [
+      "ftm-2004"
+     ]
+    },
+    {
+     "year": "2006",
+     "value": 1030945,
+     "sources": [
+      "ftm-2005"
+     ]
+    },
+    {
+     "year": "2007",
+     "value": 1057645,
+     "sources": [
+      "ftm-2006"
+     ]
+    },
+    {
+     "year": "2008",
+     "value": 1099329,
+     "sources": [
+      "ftm-2007"
+     ]
+    },
+    {
+     "year": "2009",
+     "value": 1128892,
+     "sources": [
+      "ftm-2008"
+     ]
+    },
+    {
+     "year": "2010",
+     "value": 1152489,
+     "sources": [
+      "ftm-2009"
+     ]
+    },
+    {
+     "year": "2011",
+     "value": 1152488,
+     "sources": [
+      "ftm-2010"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 1172613,
+     "sources": [
+      "ftm-2011"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 1199731,
+     "sources": [
+      "ftm-2012"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 1225661,
+     "sources": [
+      "ftm-2013"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 1245511,
+     "sources": [
+      "ftm-2014"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 1260134,
+     "sources": [
+      "ftm-2015"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 1269089,
+     "sources": [
+      "ftm-2016"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 1275684,
+     "sources": [
+      "ftm-2017"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 1279260,
+     "sources": [
+      "ftm-2018"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 1279293,
+     "sources": [
+      "ftm-2019"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 1261345,
+     "sources": [
+      "ftm-2020"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 1286519,
+     "sources": [
+      "ftm-2021"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 1328445,
+     "sources": [
+      "ftm-2022"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 1379121,
+     "sources": [
+      "ftm-2023"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 1431966,
+     "sources": [
+      "ftm-2024"
+     ]
+    },
+    {
+     "year": "2026",
+     "value": 1474673,
+     "sources": [
+      "minutes-ftm-2025-05-28"
+     ]
+    },
+    {
+     "year": "2027",
+     "value": 1524297,
+     "sources": [
+      "budget-2026-06-22"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "budget-2026-06-22"
+    }
+   ]
+  },
+  {
+   "id": "s-budget-debt",
+   "name": "Debt payments",
+   "topic": "budget",
+   "unit": "money",
+   "plain": "Principal and interest on town and school bonds.",
+   "chart": "columns",
+   "group": true,
+   "points": [
+    {
+     "year": "2001",
+     "value": 4552469,
+     "sources": [
+      "ftm-2000"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2002",
+     "value": 4155334,
+     "sources": [
+      "ftm-2001"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2003",
+     "value": 4191958,
+     "sources": [
+      "ftm-2002"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2004",
+     "value": 4283459,
+     "sources": [
+      "ftm-2003"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2005",
+     "value": 4179279,
+     "sources": [
+      "ftm-2004"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2006",
+     "value": 4130522,
+     "sources": [
+      "ftm-2005"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2007",
+     "value": 4200377,
+     "sources": [
+      "ftm-2006"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2008",
+     "value": 3366219,
+     "sources": [
+      "ftm-2007"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2009",
+     "value": 3253773,
+     "sources": [
+      "ftm-2008"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2010",
+     "value": 3507398,
+     "sources": [
+      "ftm-2009"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2011",
+     "value": 3430027,
+     "sources": [
+      "ftm-2010"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2012",
+     "value": 3191319,
+     "sources": [
+      "ftm-2011"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2013",
+     "value": 2117466,
+     "sources": [
+      "ftm-2012"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2014",
+     "value": 2139271,
+     "sources": [
+      "ftm-2013"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2015",
+     "value": 2086471,
+     "sources": [
+      "ftm-2014"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2016",
+     "value": 2003217,
+     "sources": [
+      "ftm-2015"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2017",
+     "value": 1962365,
+     "sources": [
+      "ftm-2016"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2018",
+     "value": 5401883,
+     "sources": [
+      "ftm-2017"
+     ],
+     "derived": true,
+     "note": "Mostly payments on bonds for the new middle school."
+    },
+    {
+     "year": "2019",
+     "value": 5874527,
+     "sources": [
+      "ftm-2018"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2020",
+     "value": 5742323,
+     "sources": [
+      "ftm-2019"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2021",
+     "value": 8942154,
+     "sources": [
+      "ftm-2020"
+     ],
+     "derived": true,
+     "note": "A large one-time payment when the middle school was finished, offset by more state aid."
+    },
+    {
+     "year": "2022",
+     "value": 5876885,
+     "sources": [
+      "ftm-2021"
+     ],
+     "derived": true,
+     "note": "Back down after the one-time payment."
+    },
+    {
+     "year": "2023",
+     "value": 6099640,
+     "sources": [
+      "ftm-2022"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2024",
+     "value": 5905683,
+     "sources": [
+      "ftm-2023"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2025",
+     "value": 6255837,
+     "sources": [
+      "ftm-2024"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2026",
+     "value": 6410830,
+     "sources": [
+      "minutes-ftm-2025-05-28"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2027",
+     "value": 10559592,
+     "sources": [
+      "budget-2026-06-22"
+     ],
+     "derived": true,
+     "note": "Mostly higher interest."
+    }
+   ],
+   "sources": [
+    {
+     "id": "budget-2026-06-22"
+    }
+   ]
+  },
+  {
+   "id": "s-budget-capital",
+   "name": "Vehicles, equipment and building projects",
+   "topic": "budget",
+   "unit": "money",
+   "plain": "Town and school capital items paid from the yearly budget.",
+   "chart": "columns",
+   "group": true,
+   "points": [
+    {
+     "year": "2001",
+     "value": 1224500,
+     "sources": [
+      "ftm-2000"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2002",
+     "value": 1232100,
+     "sources": [
+      "ftm-2001"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2003",
+     "value": 1303775,
+     "sources": [
+      "ftm-2002"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2004",
+     "value": 1254150,
+     "sources": [
+      "ftm-2003"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2005",
+     "value": 889900,
+     "sources": [
+      "ftm-2004"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2006",
+     "value": 987605,
+     "sources": [
+      "ftm-2005"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2007",
+     "value": 1518225,
+     "sources": [
+      "ftm-2006"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2008",
+     "value": 1279500,
+     "sources": [
+      "ftm-2007"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2009",
+     "value": 1292500,
+     "sources": [
+      "ftm-2008"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2010",
+     "value": 1248500,
+     "sources": [
+      "ftm-2009"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2011",
+     "value": 575000,
+     "sources": [
+      "ftm-2010"
+     ],
+     "derived": true,
+     "note": "Cut sharply that year."
+    },
+    {
+     "year": "2012",
+     "value": 885000,
+     "sources": [
+      "ftm-2011"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2013",
+     "value": 745500,
+     "sources": [
+      "ftm-2012"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2014",
+     "value": 926000,
+     "sources": [
+      "ftm-2013"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2015",
+     "value": 950500,
+     "sources": [
+      "ftm-2014"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2016",
+     "value": 1175000,
+     "sources": [
+      "ftm-2015"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2017",
+     "value": 1205000,
+     "sources": [
+      "ftm-2016"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2018",
+     "value": 1100000,
+     "sources": [
+      "ftm-2017"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2019",
+     "value": 1298500,
+     "sources": [
+      "ftm-2018"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2020",
+     "value": 1330000,
+     "sources": [
+      "ftm-2019"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2021",
+     "value": 1737795,
+     "sources": [
+      "ftm-2020"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2022",
+     "value": 2255595,
+     "sources": [
+      "ftm-2021"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2023",
+     "value": 2001595,
+     "sources": [
+      "ftm-2022"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2024",
+     "value": 2037595,
+     "sources": [
+      "ftm-2023"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2025",
+     "value": 2080095,
+     "sources": [
+      "ftm-2024"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2026",
+     "value": 1904151,
+     "sources": [
+      "minutes-ftm-2025-05-28"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2027",
+     "value": 1891250,
+     "sources": [
+      "budget-2026-06-22"
+     ],
+     "derived": true
+    }
+   ],
+   "sources": [
+    {
+     "id": "budget-2026-06-22"
+    }
+   ]
+  },
+  {
+   "id": "s-budget-other",
+   "name": "Everything else",
+   "topic": "budget",
+   "unit": "money",
+   "plain": "Town offices, insurance, legal, recreation, utilities and smaller lines. Worked out as the total less the groups above.",
+   "chart": "columns",
+   "group": true,
+   "points": [
+    {
+     "year": "2001",
+     "value": 1648591,
+     "sources": [
+      "ftm-2000"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2002",
+     "value": 1665729,
+     "sources": [
+      "ftm-2001"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2003",
+     "value": 1767293,
+     "sources": [
+      "ftm-2002"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2004",
+     "value": 1895234,
+     "sources": [
+      "ftm-2003"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2005",
+     "value": 1968277,
+     "sources": [
+      "ftm-2004"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2006",
+     "value": 2099817,
+     "sources": [
+      "ftm-2005"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2007",
+     "value": 2233764,
+     "sources": [
+      "ftm-2006"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2008",
+     "value": 2276111,
+     "sources": [
+      "ftm-2007"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2009",
+     "value": 2370940,
+     "sources": [
+      "ftm-2008"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2010",
+     "value": 2338250,
+     "sources": [
+      "ftm-2009"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2011",
+     "value": 3297278,
+     "sources": [
+      "ftm-2010"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2012",
+     "value": 2420036,
+     "sources": [
+      "ftm-2011"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2013",
+     "value": 2475511,
+     "sources": [
+      "ftm-2012"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2014",
+     "value": 2540919,
+     "sources": [
+      "ftm-2013"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2015",
+     "value": 2626894,
+     "sources": [
+      "ftm-2014"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2016",
+     "value": 2390266,
+     "sources": [
+      "ftm-2015"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2017",
+     "value": 2601795,
+     "sources": [
+      "ftm-2016"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2018",
+     "value": 2635863,
+     "sources": [
+      "ftm-2017"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2019",
+     "value": 2755096,
+     "sources": [
+      "ftm-2018"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2020",
+     "value": 2865646,
+     "sources": [
+      "ftm-2019"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2021",
+     "value": 2934706,
+     "sources": [
+      "ftm-2020"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2022",
+     "value": 3244697,
+     "sources": [
+      "ftm-2021"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2023",
+     "value": 3323027,
+     "sources": [
+      "ftm-2022"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2024",
+     "value": 3582384,
+     "sources": [
+      "ftm-2023"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2025",
+     "value": 3749470,
+     "sources": [
+      "ftm-2024"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2026",
+     "value": 3865878,
+     "sources": [
+      "minutes-ftm-2025-05-28"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2027",
+     "value": 3951130,
+     "sources": [
+      "budget-2026-06-22"
+     ],
+     "derived": true
+    }
+   ],
+   "sources": [
+    {
+     "id": "budget-2026-06-22"
+    }
+   ]
+  },
+  {
+   "id": "s-school-cost",
+   "name": "Barrington",
+   "topic": "schools",
+   "unit": "money",
+   "plain": "What was spent on schools from all sources, state and federal money included, divided by the average number of students. Counted the same way for every town by the state education department.",
+   "title": "Cost per student",
+   "chart": "line",
+   "with": "s-school-cost-state",
+   "note": "The state changed small details of the method over the years. Through 2015 the figure leaves out federal recovery money.",
+   "points": [
+    {
+     "year": "2011",
+     "value": 12612,
+     "sources": [
+      "per-pupil-2011"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 13500,
+     "sources": [
+      "per-pupil-2012"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 14077,
+     "sources": [
+      "per-pupil-2013"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 14419,
+     "sources": [
+      "per-pupil-2014"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 14626,
+     "sources": [
+      "per-pupil-2015"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 14868,
+     "sources": [
+      "per-pupil-2016"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 14838,
+     "sources": [
+      "per-pupil-2017"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 15052,
+     "sources": [
+      "per-pupil-2018"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 15745,
+     "sources": [
+      "per-pupil-2019"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 15261,
+     "sources": [
+      "per-pupil-2020"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 16639,
+     "sources": [
+      "per-pupil-2021"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 17903,
+     "sources": [
+      "per-pupil-2022"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 18839,
+     "sources": [
+      "per-pupil-2023"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 20170,
+     "sources": [
+      "per-pupil-2024"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 21593,
+     "sources": [
+      "per-pupil-2025"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "per-pupil-2025"
+    }
+   ]
+  },
+  {
+   "id": "s-school-cost-state",
+   "name": "Rhode Island average",
+   "topic": "schools",
+   "unit": "money",
+   "plain": "The same figure for all public schools in the state.",
+   "title": "Cost per student, state average",
+   "chart": "line",
+   "hidden": true,
+   "points": [
+    {
+     "year": "2011",
+     "value": 15262,
+     "sources": [
+      "per-pupil-2011"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 15458,
+     "sources": [
+      "per-pupil-2012"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 15657,
+     "sources": [
+      "per-pupil-2013"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 16075,
+     "sources": [
+      "per-pupil-2014"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 16494,
+     "sources": [
+      "per-pupil-2015"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 16842,
+     "sources": [
+      "per-pupil-2016"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 17309,
+     "sources": [
+      "per-pupil-2017"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 17755,
+     "sources": [
+      "per-pupil-2018"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 18383,
+     "sources": [
+      "per-pupil-2019"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 18438,
+     "sources": [
+      "per-pupil-2020"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 19974,
+     "sources": [
+      "per-pupil-2021"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 21662,
+     "sources": [
+      "per-pupil-2022"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 23357,
+     "sources": [
+      "per-pupil-2023"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 24325,
+     "sources": [
+      "per-pupil-2024"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 24426,
+     "sources": [
+      "per-pupil-2025"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "per-pupil-2025"
+    }
+   ]
+  },
+  {
+   "id": "s-school-students",
+   "name": "Students",
+   "topic": "schools",
+   "unit": "count",
+   "plain": "Average number of students over the school year, the number the state divides by.",
+   "chart": "columns",
+   "points": [
+    {
+     "year": "2011",
+     "value": 3402,
+     "sources": [
+      "per-pupil-2011"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 3331,
+     "sources": [
+      "per-pupil-2012"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 3262,
+     "sources": [
+      "per-pupil-2013"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 3237,
+     "sources": [
+      "per-pupil-2014"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 3271,
+     "sources": [
+      "per-pupil-2015"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 3272,
+     "sources": [
+      "per-pupil-2016"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 3337,
+     "sources": [
+      "per-pupil-2017"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 3359,
+     "sources": [
+      "per-pupil-2018"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 3339,
+     "sources": [
+      "per-pupil-2019"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 3403,
+     "sources": [
+      "per-pupil-2020"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 3361,
+     "sources": [
+      "per-pupil-2021"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 3366,
+     "sources": [
+      "per-pupil-2022"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 3366,
+     "sources": [
+      "per-pupil-2023"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 3289,
+     "sources": [
+      "per-pupil-2024"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 3258,
+     "sources": [
+      "per-pupil-2025"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "per-pupil-2025"
+    }
+   ]
+  },
+  {
+   "id": "s-school-spend",
+   "name": "School spending from all sources",
+   "topic": "schools",
+   "unit": "money",
+   "plain": "All school spending the state counts, grants included, so it is higher than the budget line the voters adopt.",
+   "chart": "columns",
+   "points": [
+    {
+     "year": "2011",
+     "value": 43340567,
+     "sources": [
+      "per-pupil-2011"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 44967388,
+     "sources": [
+      "per-pupil-2012"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 46049802,
+     "sources": [
+      "per-pupil-2013"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 46856215,
+     "sources": [
+      "per-pupil-2014"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 47880998,
+     "sources": [
+      "per-pupil-2015"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 48643247,
+     "sources": [
+      "per-pupil-2016"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 49511141,
+     "sources": [
+      "per-pupil-2017"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 50559739,
+     "sources": [
+      "per-pupil-2018"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 52570811,
+     "sources": [
+      "per-pupil-2019"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 51931054,
+     "sources": [
+      "per-pupil-2020"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 55923817,
+     "sources": [
+      "per-pupil-2021"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 60268102,
+     "sources": [
+      "per-pupil-2022"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 63414891,
+     "sources": [
+      "per-pupil-2023"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 66339476,
+     "sources": [
+      "per-pupil-2024"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 70340569,
+     "sources": [
+      "per-pupil-2025"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "per-pupil-2025"
+    }
+   ]
+  },
+  {
+   "id": "s-school-staff",
+   "name": "School employees",
+   "topic": "schools",
+   "unit": "count",
+   "plain": "Counted by the town as 1 for each full-time and one half for each part-time employee.",
+   "chart": "columns",
+   "points": [
+    {
+     "year": "2016",
+     "value": 397.2,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 403,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 408,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 406.91,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 399,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 403.9,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 418.7,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 429.4,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 448.65,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 451.45,
+     "sources": [
+      "annual-report-2025"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "annual-report-2025"
+    }
+   ]
+  },
+  {
+   "id": "s-police-staff",
+   "name": "Police employees",
+   "topic": "police",
+   "unit": "count",
+   "plain": "Counted as 1 for each full-time and one half for each part-time employee. Dispatch is not included.",
+   "chart": "columns",
+   "points": [
+    {
+     "year": "2016",
+     "value": 25.5,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 26,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 26.5,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 26.5,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 26.5,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 26.5,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 24.5,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 30,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 26.5,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 26.5,
+     "sources": [
+      "annual-report-2025"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "annual-report-2025"
+    }
+   ]
+  },
+  {
+   "id": "s-tax-rate",
+   "name": "Property tax rate",
+   "topic": "taxes",
+   "unit": "rate",
+   "plain": "Dollars of tax for each $1,000 of a home's assessed value. Every third year the town resets property values. When values jump, the rate drops, but bills usually do not.",
+   "chart": "line",
+   "breaks": true,
+   "points": [
+    {
+     "year": "2001",
+     "value": 24.2,
+     "sources": [
+      "tax-rates-2001"
+     ]
+    },
+    {
+     "year": "2002",
+     "value": 25.4,
+     "sources": [
+      "tax-rates-2002"
+     ]
+    },
+    {
+     "year": "2003",
+     "value": 26.1,
+     "sources": [
+      "tax-rates-2003"
+     ]
+    },
+    {
+     "year": "2004",
+     "value": 18.0,
+     "sources": [
+      "tax-rates-2004"
+     ],
+     "mark": "Property values were reset"
+    },
+    {
+     "year": "2005",
+     "value": 18.99,
+     "sources": [
+      "tax-rates-2005"
+     ]
+    },
+    {
+     "year": "2006",
+     "value": 19.75,
+     "sources": [
+      "tax-rates-2006"
+     ]
+    },
+    {
+     "year": "2007",
+     "value": 13.25,
+     "sources": [
+      "tax-rates-2007"
+     ],
+     "mark": "Property values were reset"
+    },
+    {
+     "year": "2008",
+     "value": 13.85,
+     "sources": [
+      "tax-rates-2008"
+     ]
+    },
+    {
+     "year": "2009",
+     "value": 14.45,
+     "sources": [
+      "tax-rates-2009"
+     ]
+    },
+    {
+     "year": "2010",
+     "value": 16.1,
+     "sources": [
+      "tax-rates-2010"
+     ],
+     "mark": "Property values were reset"
+    },
+    {
+     "year": "2011",
+     "value": 16.1,
+     "sources": [
+      "tax-rates-2011"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 17.95,
+     "sources": [
+      "tax-rates-2012"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 18.0,
+     "sources": [
+      "tax-rates-2013"
+     ],
+     "mark": "Property values were reset"
+    },
+    {
+     "year": "2014",
+     "value": 18.2,
+     "sources": [
+      "tax-rates-2014"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 18.3,
+     "sources": [
+      "tax-rates-2015"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 18.25,
+     "sources": [
+      "tax-rates-2016"
+     ],
+     "mark": "Property values were reset"
+    },
+    {
+     "year": "2017",
+     "value": 18.45,
+     "sources": [
+      "tax-rates-2017"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 20.0,
+     "sources": [
+      "tax-rates-2018"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 19.5,
+     "sources": [
+      "tax-rates-2019"
+     ],
+     "mark": "Property values were reset"
+    },
+    {
+     "year": "2020",
+     "value": 20.1,
+     "sources": [
+      "tax-rates-2020"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 20.9,
+     "sources": [
+      "tax-rates-2021"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 19.15,
+     "sources": [
+      "tax-rates-2022"
+     ],
+     "mark": "Property values were reset"
+    },
+    {
+     "year": "2023",
+     "value": 19.65,
+     "sources": [
+      "tax-rates-2023"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 20.3,
+     "sources": [
+      "tax-rates-2024"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 14.75,
+     "sources": [
+      "tax-rates-2025"
+     ],
+     "mark": "Property values were reset"
+    },
+    {
+     "year": "2026",
+     "value": 15.34,
+     "sources": [
+      "tax-rates-2026"
+     ]
+    },
+    {
+     "year": "2027",
+     "value": 16.31,
+     "sources": [
+      "tax-rates-2027"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "tax-rates-2027"
+    }
+   ]
+  },
+  {
+   "id": "s-tax-bill",
+   "name": "Average home tax bill, estimated",
+   "topic": "taxes",
+   "unit": "money",
+   "plain": "Not adjusted for inflation. Your own bill depends on the assessed value of your home.",
+   "chart": "columns",
+   "derived": true,
+   "how": "All tax billed on homes, from the state, divided by the number of properties billed, from the town. That count takes in every taxed property, businesses included, so the true average for homes is a little higher.",
+   "points": [
+    {
+     "year": "2011",
+     "value": 7235,
+     "sources": [
+      "tax-levy-2011",
+      "annual-report-2020"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 7408,
+     "sources": [
+      "tax-levy-2012",
+      "annual-report-2020"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 7385,
+     "sources": [
+      "tax-levy-2013",
+      "annual-report-2020"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 7482,
+     "sources": [
+      "tax-levy-2014",
+      "annual-report-2020"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 7601,
+     "sources": [
+      "tax-levy-2015",
+      "annual-report-2020"
+     ],
+     "note": "Uses the 2014 count of tax bills; the report leaves 2015 blank."
+    },
+    {
+     "year": "2016",
+     "value": 7681,
+     "sources": [
+      "tax-levy-2016",
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 7814,
+     "sources": [
+      "tax-levy-2017",
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 8540,
+     "sources": [
+      "tax-levy-2018",
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 8804,
+     "sources": [
+      "tax-levy-2019",
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 9117,
+     "sources": [
+      "tax-levy-2020",
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 9474,
+     "sources": [
+      "tax-levy-2021",
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 9600,
+     "sources": [
+      "tax-levy-2022",
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 9887,
+     "sources": [
+      "tax-levy-2023",
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 10273,
+     "sources": [
+      "tax-levy-2024",
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 10730,
+     "sources": [
+      "tax-levy-2025",
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2026",
+     "value": 11160,
+     "sources": [
+      "tax-levy-2026",
+      "annual-report-2025"
+     ],
+     "note": "Uses the 2025 count of tax bills, the latest one reported."
+    },
+    {
+     "year": "2027",
+     "value": 11905,
+     "sources": [
+      "tax-levy-2027",
+      "annual-report-2025"
+     ],
+     "note": "Uses the 2025 count of tax bills, the latest one reported."
+    }
+   ],
+   "sources": [
+    {
+     "id": "tax-levy-2027"
+    }
+   ]
+  },
+  {
+   "id": "s-family-income",
+   "name": "Middle family income",
+   "topic": "taxes",
+   "unit": "money",
+   "plain": "Half of Barrington families earn more and half earn less. Each figure averages five years of Census surveys, so it trails the present by two years or more.",
+   "chart": "line",
+   "title": "Middle (median) family income",
+   "points": [
+    {
+     "year": "2011",
+     "value": 116295,
+     "sources": [
+      "annual-report-2020"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 116295,
+     "sources": [
+      "annual-report-2020"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 116295,
+     "sources": [
+      "annual-report-2020"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 123982,
+     "sources": [
+      "annual-report-2020"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 127552,
+     "sources": [
+      "annual-report-2020"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 128802,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 132000,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 137115,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 139591,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 143843,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 147849,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 171558,
+     "sources": [
+      "income-2022"
+     ],
+     "note": "From here on, newer Census surveys as listed by the state labor department."
+    },
+    {
+     "year": "2023",
+     "value": 174241,
+     "sources": [
+      "income-2023"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 171698,
+     "sources": [
+      "income-2024"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "income-2024"
+    }
+   ]
+  },
+  {
+   "id": "s-tax-share",
+   "name": "Tax bill as a share of family income",
+   "topic": "taxes",
+   "unit": "percent",
+   "plain": "The average home tax bill compared with the income of a middle family.",
+   "chart": "line",
+   "derived": true,
+   "how": "The estimated average home tax bill divided by median family income. The income figures trail by a few years, so read the direction and not the decimals.",
+   "points": [
+    {
+     "year": "2011",
+     "value": 6.2,
+     "sources": [
+      "tax-levy-2011",
+      "annual-report-2020"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 6.4,
+     "sources": [
+      "tax-levy-2012",
+      "annual-report-2020"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 6.4,
+     "sources": [
+      "tax-levy-2013",
+      "annual-report-2020"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 6.0,
+     "sources": [
+      "tax-levy-2014",
+      "annual-report-2020"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 6.0,
+     "sources": [
+      "tax-levy-2015",
+      "annual-report-2020"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 6.0,
+     "sources": [
+      "tax-levy-2016",
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 5.9,
+     "sources": [
+      "tax-levy-2017",
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 6.2,
+     "sources": [
+      "tax-levy-2018",
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 6.3,
+     "sources": [
+      "tax-levy-2019",
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 6.3,
+     "sources": [
+      "tax-levy-2020",
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 6.4,
+     "sources": [
+      "tax-levy-2021",
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 5.6,
+     "sources": [
+      "tax-levy-2022",
+      "income-2022"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 5.7,
+     "sources": [
+      "tax-levy-2023",
+      "income-2023"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 6.0,
+     "sources": [
+      "tax-levy-2024",
+      "income-2024"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "income-2024"
+    }
+   ]
+  },
+  {
+   "id": "s-levy-total",
+   "name": "All property tax billed",
+   "topic": "taxes",
+   "unit": "money",
+   "plain": "Homes, businesses, equipment and, until 2022, cars.",
+   "chart": "columns",
+   "points": [
+    {
+     "year": "2011",
+     "value": 53898607,
+     "sources": [
+      "tax-levy-2011"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 55162905,
+     "sources": [
+      "tax-levy-2012"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 55757749,
+     "sources": [
+      "tax-levy-2013"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 56127312,
+     "sources": [
+      "tax-levy-2014"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 56505797,
+     "sources": [
+      "tax-levy-2015"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 57571595,
+     "sources": [
+      "tax-levy-2016"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 58548512,
+     "sources": [
+      "tax-levy-2017"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 63031469,
+     "sources": [
+      "tax-levy-2018"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 64487262,
+     "sources": [
+      "tax-levy-2019"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 65217327,
+     "sources": [
+      "tax-levy-2020"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 67199003,
+     "sources": [
+      "tax-levy-2021"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 67661399,
+     "sources": [
+      "tax-levy-2022"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 66865925,
+     "sources": [
+      "tax-levy-2023"
+     ],
+     "note": "The state ended the car tax."
+    },
+    {
+     "year": "2024",
+     "value": 69499161,
+     "sources": [
+      "tax-levy-2024"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 72115955,
+     "sources": [
+      "tax-levy-2025"
+     ]
+    },
+    {
+     "year": "2026",
+     "value": 74998181,
+     "sources": [
+      "tax-levy-2026"
+     ]
+    },
+    {
+     "year": "2027",
+     "value": 79885340,
+     "sources": [
+      "tax-levy-2027"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "tax-levy-2027"
+    }
+   ]
+  },
+  {
+   "id": "s-home-price",
+   "name": "Barrington",
+   "topic": "homes",
+   "unit": "money",
+   "plain": "The middle price of single-family homes sold each year. Half sold for more and half for less. It moves with which homes sell, so it is not the change in value of any one home.",
+   "title": "Median sale price of a single-family home",
+   "chart": "line",
+   "with": "s-home-price-state",
+   "note": "Each figure is from that year's own report. Later reports sometimes restate a year slightly.",
+   "points": [
+    {
+     "year": "1998",
+     "value": 182000,
+     "sources": [
+      "home-sales-1999"
+     ]
+    },
+    {
+     "year": "1999",
+     "value": 198500,
+     "sources": [
+      "home-sales-1999"
+     ]
+    },
+    {
+     "year": "2000",
+     "value": 221000,
+     "sources": [
+      "home-sales-2000"
+     ]
+    },
+    {
+     "year": "2001",
+     "value": 257000,
+     "sources": [
+      "home-sales-2001"
+     ]
+    },
+    {
+     "year": "2002",
+     "value": 316500,
+     "sources": [
+      "home-sales-2002"
+     ]
+    },
+    {
+     "year": "2003",
+     "value": 359000,
+     "sources": [
+      "home-sales-2003"
+     ]
+    },
+    {
+     "year": "2004",
+     "value": 390000,
+     "sources": [
+      "home-sales-2004"
+     ]
+    },
+    {
+     "year": "2005",
+     "value": 420000,
+     "sources": [
+      "home-sales-2005"
+     ]
+    },
+    {
+     "year": "2006",
+     "value": 418300,
+     "sources": [
+      "home-sales-2006"
+     ]
+    },
+    {
+     "year": "2007",
+     "value": 433500,
+     "sources": [
+      "home-sales-2007"
+     ]
+    },
+    {
+     "year": "2008",
+     "value": 400000,
+     "sources": [
+      "home-sales-2008"
+     ]
+    },
+    {
+     "year": "2009",
+     "value": 305500,
+     "sources": [
+      "home-sales-2009"
+     ]
+    },
+    {
+     "year": "2010",
+     "value": 359900,
+     "sources": [
+      "home-sales-2010"
+     ]
+    },
+    {
+     "year": "2011",
+     "value": 369250,
+     "sources": [
+      "home-sales-2011"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 334000,
+     "sources": [
+      "home-sales-2012"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 372000,
+     "sources": [
+      "home-sales-2013"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 398000,
+     "sources": [
+      "home-sales-2014"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 422000,
+     "sources": [
+      "home-sales-2015"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 385000,
+     "sources": [
+      "home-sales-2016"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 427500,
+     "sources": [
+      "home-sales-2017"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 475000,
+     "sources": [
+      "home-sales-2018"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 460000,
+     "sources": [
+      "home-sales-2019"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 498250,
+     "sources": [
+      "home-sales-2020"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 585000,
+     "sources": [
+      "home-sales-2021"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 680000,
+     "sources": [
+      "home-sales-2022"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 710000,
+     "sources": [
+      "home-sales-2023"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 755000,
+     "sources": [
+      "home-sales-2024"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 750000,
+     "sources": [
+      "home-sales-2025"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "home-sales-2025"
+    }
+   ]
+  },
+  {
+   "id": "s-home-price-state",
+   "name": "Rhode Island",
+   "topic": "homes",
+   "unit": "money",
+   "plain": "The same figure for the whole state.",
+   "title": "Median sale price, whole state",
+   "chart": "line",
+   "hidden": true,
+   "points": [
+    {
+     "year": "1998",
+     "value": 122600,
+     "sources": [
+      "home-sales-1999"
+     ]
+    },
+    {
+     "year": "1999",
+     "value": 126000,
+     "sources": [
+      "home-sales-1999"
+     ]
+    },
+    {
+     "year": "2000",
+     "value": 135976,
+     "sources": [
+      "home-sales-2000"
+     ]
+    },
+    {
+     "year": "2001",
+     "value": 156000,
+     "sources": [
+      "home-sales-2001"
+     ]
+    },
+    {
+     "year": "2002",
+     "value": 188150,
+     "sources": [
+      "home-sales-2002"
+     ]
+    },
+    {
+     "year": "2003",
+     "value": 230000,
+     "sources": [
+      "home-sales-2003"
+     ]
+    },
+    {
+     "year": "2004",
+     "value": 264700,
+     "sources": [
+      "home-sales-2004"
+     ]
+    },
+    {
+     "year": "2005",
+     "value": 282900,
+     "sources": [
+      "home-sales-2005"
+     ]
+    },
+    {
+     "year": "2006",
+     "value": 282500,
+     "sources": [
+      "home-sales-2006"
+     ]
+    },
+    {
+     "year": "2007",
+     "value": 275000,
+     "sources": [
+      "home-sales-2007"
+     ]
+    },
+    {
+     "year": "2008",
+     "value": 234900,
+     "sources": [
+      "home-sales-2008"
+     ]
+    },
+    {
+     "year": "2009",
+     "value": 199900,
+     "sources": [
+      "home-sales-2009"
+     ]
+    },
+    {
+     "year": "2010",
+     "value": 210000,
+     "sources": [
+      "home-sales-2010"
+     ]
+    },
+    {
+     "year": "2011",
+     "value": 195000,
+     "sources": [
+      "home-sales-2011"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 190000,
+     "sources": [
+      "home-sales-2012"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 205000,
+     "sources": [
+      "home-sales-2013"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 215000,
+     "sources": [
+      "home-sales-2014"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 225000,
+     "sources": [
+      "home-sales-2015"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 239900,
+     "sources": [
+      "home-sales-2016"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 255000,
+     "sources": [
+      "home-sales-2017"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 270000,
+     "sources": [
+      "home-sales-2018"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 285000,
+     "sources": [
+      "home-sales-2019"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 319900,
+     "sources": [
+      "home-sales-2020"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 365000,
+     "sources": [
+      "home-sales-2021"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 401926,
+     "sources": [
+      "home-sales-2022"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 425000,
+     "sources": [
+      "home-sales-2023"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 475000,
+     "sources": [
+      "home-sales-2024"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 499900,
+     "sources": [
+      "home-sales-2025"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "home-sales-2025"
+    }
+   ]
+  },
+  {
+   "id": "s-home-sales",
+   "name": "Homes sold",
+   "topic": "homes",
+   "unit": "count",
+   "plain": "Single-family homes sold each year through the real estate listing service. Private sales and condominiums are not counted.",
+   "chart": "columns",
+   "points": [
+    {
+     "year": "1998",
+     "value": 283,
+     "sources": [
+      "home-sales-1999"
+     ]
+    },
+    {
+     "year": "1999",
+     "value": 313,
+     "sources": [
+      "home-sales-1999"
+     ]
+    },
+    {
+     "year": "2000",
+     "value": 240,
+     "sources": [
+      "home-sales-2000"
+     ]
+    },
+    {
+     "year": "2001",
+     "value": 217,
+     "sources": [
+      "home-sales-2001"
+     ]
+    },
+    {
+     "year": "2002",
+     "value": 218,
+     "sources": [
+      "home-sales-2002"
+     ]
+    },
+    {
+     "year": "2003",
+     "value": 253,
+     "sources": [
+      "home-sales-2003"
+     ]
+    },
+    {
+     "year": "2004",
+     "value": 235,
+     "sources": [
+      "home-sales-2004"
+     ]
+    },
+    {
+     "year": "2005",
+     "value": 241,
+     "sources": [
+      "home-sales-2005"
+     ]
+    },
+    {
+     "year": "2006",
+     "value": 210,
+     "sources": [
+      "home-sales-2006"
+     ]
+    },
+    {
+     "year": "2007",
+     "value": 214,
+     "sources": [
+      "home-sales-2007"
+     ]
+    },
+    {
+     "year": "2008",
+     "value": 147,
+     "sources": [
+      "home-sales-2008"
+     ]
+    },
+    {
+     "year": "2009",
+     "value": 160,
+     "sources": [
+      "home-sales-2009"
+     ]
+    },
+    {
+     "year": "2010",
+     "value": 191,
+     "sources": [
+      "home-sales-2010"
+     ]
+    },
+    {
+     "year": "2011",
+     "value": 212,
+     "sources": [
+      "home-sales-2011"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 241,
+     "sources": [
+      "home-sales-2012"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 232,
+     "sources": [
+      "home-sales-2013"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 231,
+     "sources": [
+      "home-sales-2014"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 277,
+     "sources": [
+      "home-sales-2015"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 304,
+     "sources": [
+      "home-sales-2016"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 337,
+     "sources": [
+      "home-sales-2017"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 291,
+     "sources": [
+      "home-sales-2018"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 333,
+     "sources": [
+      "home-sales-2019"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 328,
+     "sources": [
+      "home-sales-2020"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 318,
+     "sources": [
+      "home-sales-2021"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 241,
+     "sources": [
+      "home-sales-2022"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 191,
+     "sources": [
+      "home-sales-2023"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 175,
+     "sources": [
+      "home-sales-2024"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 210,
+     "sources": [
+      "home-sales-2025"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "home-sales-2025"
+    }
+   ]
+  },
+  {
+   "id": "s-home-price-quarter",
+   "name": "Median sale price by quarter",
+   "topic": "homes",
+   "unit": "money",
+   "plain": "The latest quarters. A quarter has only 23 to 78 sales, so one or two large homes can move it.",
+   "chart": "columns",
+   "points": [
+    {
+     "year": "2025 Q1",
+     "value": 727000,
+     "sources": [
+      "home-sales-2026-q1"
+     ]
+    },
+    {
+     "year": "2025 Q2",
+     "value": 750000,
+     "sources": [
+      "home-sales-2026-q2"
+     ]
+    },
+    {
+     "year": "2025 Q3",
+     "value": 842500,
+     "sources": [
+      "home-sales-2026-q3"
+     ]
+    },
+    {
+     "year": "2025 Q4",
+     "value": 695000,
+     "sources": [
+      "home-sales-2025-q4"
+     ]
+    },
+    {
+     "year": "2026 Q1",
+     "value": 825000,
+     "sources": [
+      "home-sales-2026-q1"
+     ]
+    },
+    {
+     "year": "2026 Q2",
+     "value": 805000,
+     "sources": [
+      "home-sales-2026-q2"
+     ]
+    },
+    {
+     "year": "2026 Q3",
+     "value": 1065000,
+     "sources": [
+      "home-sales-2026-q3"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "home-sales-2025-q4"
+    }
+   ]
+  },
+  {
+   "id": "s-home-sales-quarter",
+   "name": "Homes sold by quarter",
+   "topic": "homes",
+   "unit": "count",
+   "plain": "Sales follow the seasons, so compare a quarter with the same quarter a year earlier.",
+   "chart": "columns",
+   "points": [
+    {
+     "year": "2025 Q1",
+     "value": 28,
+     "sources": [
+      "home-sales-2026-q1"
+     ],
+     "note": "Few homes sell in winter."
+    },
+    {
+     "year": "2025 Q2",
+     "value": 63,
+     "sources": [
+      "home-sales-2026-q2"
+     ],
+     "note": "The spring and summer selling season."
+    },
+    {
+     "year": "2025 Q3",
+     "value": 74,
+     "sources": [
+      "home-sales-2026-q3"
+     ]
+    },
+    {
+     "year": "2025 Q4",
+     "value": 45,
+     "sources": [
+      "home-sales-2025-q4"
+     ]
+    },
+    {
+     "year": "2026 Q1",
+     "value": 23,
+     "sources": [
+      "home-sales-2026-q1"
+     ],
+     "note": "Few homes sell in winter."
+    },
+    {
+     "year": "2026 Q2",
+     "value": 59,
+     "sources": [
+      "home-sales-2026-q2"
+     ],
+     "note": "The spring and summer selling season."
+    },
+    {
+     "year": "2026 Q3",
+     "value": 78,
+     "sources": [
+      "home-sales-2026-q3"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "home-sales-2025-q4"
+    }
+   ]
+  }
+ ],
+ "breakdowns": [
+  {
+   "id": "k-school-2026",
+   "name": "What the school budget pays for",
+   "topic": "schools",
+   "year": "2026",
+   "stage": "adopted",
+   "total": 67545120,
+   "compareYear": "2027",
+   "compareLabel": "Requested for 2027",
+   "compareTotal": 71539861,
+   "plain": "The latest budget the School Committee has split into lines. Open a row to see what is inside.",
+   "note": "The split for 2027 is what the schools asked for. The voters adopted $70,705,504, about $834,000 less, and no split of that amount has been posted.",
+   "parts": [
+    {
+     "label": "Pay for teachers and staff",
+     "amount": 40836926,
+     "compare": 42855180,
+     "lines": [
+      {
+       "label": "Regular salaries",
+       "amount": 39273216.97
+      },
+      {
+       "label": "Substitutes",
+       "amount": 625000.0
+      },
+      {
+       "label": "Coaches and club leaders",
+       "amount": 413498.0
+      },
+      {
+       "label": "Overtime",
+       "amount": 195000.0
+      },
+      {
+       "label": "Department heads",
+       "amount": 105276.68
+      },
+      {
+       "label": "Sick leave bonus",
+       "amount": 69202.93
+      },
+      {
+       "label": "5 smaller lines",
+       "amount": 155731.27,
+       "derived": true
+      }
+     ]
+    },
+    {
+     "label": "Pensions, medical and other benefits",
+     "amount": 14578211,
+     "compare": 15523594,
+     "lines": [
+      {
+       "label": "Medical insurance for employees",
+       "amount": 6011462.38
+      },
+      {
+       "label": "Teacher pensions, state plan",
+       "amount": 4980930.0
+      },
+      {
+       "label": "Teacher retirement accounts",
+       "amount": 907123.01
+      },
+      {
+       "label": "Medicare",
+       "amount": 587242.01
+      },
+      {
+       "label": "Other staff pensions",
+       "amount": 502871.0
+      },
+      {
+       "label": "Social Security",
+       "amount": 452557.94
+      },
+      {
+       "label": "Workers' compensation",
+       "amount": 299835.0
+      },
+      {
+       "label": "Dental insurance",
+       "amount": 268481.06
+      },
+      {
+       "label": "Payments to staff who decline medical coverage",
+       "amount": 173450.0
+      },
+      {
+       "label": "8 smaller lines",
+       "amount": 394258.37,
+       "derived": true
+      }
+     ]
+    },
+    {
+     "label": "Buses, tuition elsewhere and insurance",
+     "amount": 6249162,
+     "compare": 6568002,
+     "lines": [
+      {
+       "label": "Bus contractors",
+       "amount": 2346007.0
+      },
+      {
+       "label": "Tuition at private special schools",
+       "amount": 2294158.31
+      },
+      {
+       "label": "Tuition at special schools out of state",
+       "amount": 723355.5
+      },
+      {
+       "label": "Property and liability insurance",
+       "amount": 407037.0
+      },
+      {
+       "label": "Tuition to charter schools",
+       "amount": 215685.0
+      },
+      {
+       "label": "Tuition to other public districts",
+       "amount": 204669.0
+      },
+      {
+       "label": "Shared busing with other districts",
+       "amount": 32550.0
+      },
+      {
+       "label": "5 smaller lines",
+       "amount": 25700.0,
+       "derived": true
+      }
+     ]
+    },
+    {
+     "label": "Therapists, lawyers and other outside services",
+     "amount": 2540411,
+     "compare": 2730869,
+     "lines": [
+      {
+       "label": "Physical therapists",
+       "amount": 500618.3
+      },
+      {
+       "label": "Other technical services",
+       "amount": 497804.89
+      },
+      {
+       "label": "Bus aides",
+       "amount": 339744.04
+      },
+      {
+       "label": "Lawyers",
+       "amount": 225000.0
+      },
+      {
+       "label": "Occupational therapists",
+       "amount": 171817.0
+      },
+      {
+       "label": "Contracted nurses",
+       "amount": 153000.0
+      },
+      {
+       "label": "Personal care attendants",
+       "amount": 121968.0
+      },
+      {
+       "label": "Online teaching programs",
+       "amount": 87265.94
+      },
+      {
+       "label": "Sports officials",
+       "amount": 64140.0
+      },
+      {
+       "label": "20 smaller lines",
+       "amount": 379053.0,
+       "derived": true
+      }
+     ]
+    },
+    {
+     "label": "Supplies, books, heat and power",
+     "amount": 2080969,
+     "compare": 2418353,
+     "lines": [
+      {
+       "label": "Classroom and general supplies",
+       "amount": 667603.69
+      },
+      {
+       "label": "Electricity",
+       "amount": 530000.0
+      },
+      {
+       "label": "Natural gas",
+       "amount": 388089.0
+      },
+      {
+       "label": "Cleaning supplies",
+       "amount": 145000.0
+      },
+      {
+       "label": "Textbooks",
+       "amount": 97473.36
+      },
+      {
+       "label": "Sports supplies",
+       "amount": 47478.24
+      },
+      {
+       "label": "Library books",
+       "amount": 33500.0
+      },
+      {
+       "label": "Online software",
+       "amount": 28308.0
+      },
+      {
+       "label": "17 smaller lines",
+       "amount": 143517.04,
+       "derived": true
+      }
+     ]
+    },
+    {
+     "label": "Building and grounds upkeep",
+     "amount": 1158761,
+     "compare": 1272571,
+     "lines": [
+      {
+       "label": "Grounds and fields",
+       "amount": 238470.75
+      },
+      {
+       "label": "Rent for land and buildings",
+       "amount": 121095.0
+      },
+      {
+       "label": "Heating and cooling repairs",
+       "amount": 120000.0
+      },
+      {
+       "label": "General repairs",
+       "amount": 90000.0
+      },
+      {
+       "label": "Electrical repairs",
+       "amount": 85000.0
+      },
+      {
+       "label": "Water",
+       "amount": 68000.0
+      },
+      {
+       "label": "Furniture and equipment repairs",
+       "amount": 65000.0
+      },
+      {
+       "label": "Trash removal",
+       "amount": 46067.2
+      },
+      {
+       "label": "Ice rink rental",
+       "amount": 43700.0
+      },
+      {
+       "label": "16 smaller lines",
+       "amount": 281427.57,
+       "derived": true
+      }
+     ]
+    },
+    {
+     "label": "Dues and fees",
+     "amount": 84848,
+     "compare": 105331
+    },
+    {
+     "label": "Equipment",
+     "amount": 15832,
+     "compare": 65960
+    }
+   ],
+   "related": [
+    {
+     "label": "School technology, in the capital budget",
+     "amount": 388595,
+     "year": "2026"
+    }
+   ],
+   "sources": [
+    {
+     "id": "school-budget-2027"
+    }
+   ]
+  },
+  {
+   "id": "k-school-income-2026",
+   "name": "Who pays for the schools",
+   "topic": "schools",
+   "year": "2026",
+   "stage": "adopted",
+   "total": 67561675,
+   "compareYear": "2027",
+   "compareLabel": "Requested for 2027",
+   "compareTotal": 71539802,
+   "plain": "Most school money comes from local property tax.",
+   "note": "The school book lists $16,555 more income than spending for 2026 and does not say why.",
+   "parts": [
+    {
+     "label": "Local property tax and other town money",
+     "amount": 55627272,
+     "compare": 57851459
+    },
+    {
+     "label": "State aid",
+     "amount": 11403419,
+     "compare": 12688343
+    },
+    {
+     "label": "Medicaid",
+     "amount": 300000,
+     "compare": 525000
+    },
+    {
+     "label": "Tuition from other towns and other",
+     "amount": 230984,
+     "compare": 475000
+    }
+   ],
+   "sources": [
+    {
+     "id": "school-budget-2027"
+    }
+   ]
+  },
+  {
+   "id": "k-police-2027",
+   "name": "What the police budget pays for",
+   "topic": "police",
+   "year": "2027",
+   "stage": "adopted",
+   "total": 3300484,
+   "compareYear": "2026",
+   "compareLabel": "2026",
+   "compareTotal": 3235717,
+   "plain": "The police department's own lines. Open a row to see what is inside.",
+   "parts": [
+    {
+     "label": "Regular pay",
+     "amount": 2772681,
+     "compare": 2604224
+    },
+    {
+     "label": "Overtime",
+     "amount": 235000,
+     "compare": 232000
+    },
+    {
+     "label": "Holiday pay",
+     "amount": 132777,
+     "compare": 127467
+    },
+    {
+     "label": "Part-time help",
+     "amount": 19760,
+     "compare": 19760
+    },
+    {
+     "label": "Computers, radios and phones",
+     "amount": 68000,
+     "compare": 53000,
+     "lines": [
+      {
+       "label": "Computer services",
+       "amount": 50000
+      },
+      {
+       "label": "Telephone",
+       "amount": 10000
+      },
+      {
+       "label": "Radio repairs",
+       "amount": 8000
+      }
+     ]
+    },
+    {
+     "label": "Cars and fuel",
+     "amount": 63000,
+     "compare": 55000,
+     "lines": [
+      {
+       "label": "Fuel",
+       "amount": 38000
+      },
+      {
+       "label": "Car repairs",
+       "amount": 25000
+      }
+     ]
+    },
+    {
+     "label": "Training and hiring",
+     "amount": 60666,
+     "compare": 60666,
+     "lines": [
+      {
+       "label": "Education and training",
+       "amount": 50000
+      },
+      {
+       "label": "Recruiting",
+       "amount": 8666
+      },
+      {
+       "label": "Travel and conferences",
+       "amount": 2000
+      }
+     ]
+    },
+    {
+     "label": "Uniforms",
+     "amount": 30800,
+     "compare": 30800
+    },
+    {
+     "label": "Supplies, services and equipment",
+     "amount": 52800,
+     "compare": 52800,
+     "lines": [
+      {
+       "label": "Contracted services",
+       "amount": 22000
+      },
+      {
+       "label": "Ammunition",
+       "amount": 10000
+      },
+      {
+       "label": "Equipment repair and replacement",
+       "amount": 5000
+      },
+      {
+       "label": "Criminal investigation",
+       "amount": 3500
+      },
+      {
+       "label": "Stationery and supplies",
+       "amount": 3000
+      },
+      {
+       "label": "Building repairs",
+       "amount": 2500
+      },
+      {
+       "label": "Janitorial supplies",
+       "amount": 2500
+      },
+      {
+       "label": "Blueprints and photos",
+       "amount": 1750
+      },
+      {
+       "label": "Postage",
+       "amount": 1250
+      },
+      {
+       "label": "Subscriptions",
+       "amount": 800
+      },
+      {
+       "label": "Books",
+       "amount": 500
+      }
+     ]
+    },
+    {
+     "label": "Paid back by the schools for school officers",
+     "amount": -135000,
+     "compare": 0
+    }
+   ],
+   "related": [
+    {
+     "label": "Emergency dispatch",
+     "amount": 537094,
+     "year": "2027"
+    },
+    {
+     "label": "Police cars and equipment, in the capital budget",
+     "amount": 157505,
+     "year": "2027"
+    },
+    {
+     "label": "Town payment into the police pension",
+     "amount": 729062,
+     "year": "2025",
+     "source": "annual-report-2025"
+    }
+   ],
+   "relatedNote": "Medical coverage and Social Security for police are part of the town's employee benefits line, which is not split by department.",
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 7
+    },
+    {
+     "id": "budget-2026-04-15"
+    }
+   ]
+  }
+ ]
+}

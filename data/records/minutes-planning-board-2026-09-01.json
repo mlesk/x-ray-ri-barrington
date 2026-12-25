@@ -1,0 +1,84 @@
+{
+ "date": "2026-09-01",
+ "decisions": [
+  {
+   "id": "d-2026-09-01-251-written",
+   "date": "2026-09-01",
+   "body": "planning-board",
+   "title": "Approve the written decision for 251 Washington Road",
+   "kind": "zoning",
+   "topic": "housing",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 7,
+    "no": 0
+   },
+   "project": "p-251-washington",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-09-01",
+     "page": 4,
+     "quote": "moved to approve the written Decision for the Preliminary Plan Approval of Comprehensive Permit 251 Washington Road. Motion carried (7/0)"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-09-01-comp-plan",
+   "date": "2026-09-01",
+   "body": "planning-board",
+   "title": "Send the Comprehensive Plan to the council",
+   "kind": "zoning",
+   "topic": "zoning",
+   "outcome": "recommended",
+   "voteType": "tally",
+   "tally": {
+    "yes": 7,
+    "no": 0
+   },
+   "project": "p-comp-plan",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-09-01",
+     "page": 4,
+     "quote": "moved to forward the Comprehensive Plan 2050 to the Town Council for consideration. Motion carried (7/0)"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-planning-board-2026-09-01",
+   "body": "planning-board",
+   "date": "2026-09-01",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-09-01"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-251-washington",
+   "name": "251 Washington Road homes",
+   "kind": "housing",
+   "status": "approved",
+   "plain": "Three homes next to a former gas station, one of them accessible.",
+   "address": "251 Washington Road",
+   "lat": 41.743874,
+   "lon": -71.341553,
+   "size": "3 homes",
+   "applicant": "251 Washington Road, LLC",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-09-01"
+    },
+    {
+     "id": "minutes-planning-board-2026-07-28"
+    }
+   ]
+  }
+ ]
+}

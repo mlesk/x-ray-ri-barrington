@@ -1,0 +1,71 @@
+{
+ "date": "2025-10-07",
+ "decisions": [
+  {
+   "id": "d-2025-10-07-66-county",
+   "date": "2025-10-07",
+   "body": "planning-board",
+   "title": "Refuse the lot split at 66 County Road",
+   "kind": "zoning",
+   "topic": "housing",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "r-phipps",
+     "vote": "yes"
+    },
+    {
+     "person": "l-bacher",
+     "vote": "yes"
+    },
+    {
+     "person": "h-kilmartin",
+     "vote": "yes"
+    },
+    {
+     "person": "c-oneal",
+     "vote": "yes"
+    },
+    {
+     "person": "r-simms",
+     "vote": "no"
+    },
+    {
+     "person": "d-caito",
+     "vote": "no"
+    },
+    {
+     "person": "p-costa",
+     "vote": "no"
+    }
+   ],
+   "tally": {
+    "yes": 4,
+    "no": 3
+   },
+   "project": "p-66-county",
+   "plain": "The owner wanted to split a 15,954 square foot lot to add a house. The written denial was approved 5-0 on November 4.",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-10-07",
+     "page": 6,
+     "quote": "moved to direct the Town Solicitor’s office to draft a motion denying the requested dimensional variance for minimum lot size requirements. Motion passed for denial (4-3)"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-planning-board-2025-10-07",
+   "body": "planning-board",
+   "date": "2025-10-07",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-10-07"
+    }
+   ]
+  }
+ ]
+}

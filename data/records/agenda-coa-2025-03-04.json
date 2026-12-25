@@ -1,0 +1,19 @@
+{
+ "date": "2025-03-04",
+ "meetings": [
+  {
+   "id": "m-coa-2025-03-04",
+   "body": "coa",
+   "date": "2025-03-04",
+   "status": "held",
+   "sources": [
+    {
+     "id": "agenda-coa-2025-03-04"
+    }
+   ],
+   "items": [
+    "Agenda only; no minutes found"
+   ]
+  }
+ ]
+}

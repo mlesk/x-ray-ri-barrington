@@ -1,0 +1,61 @@
+{
+ "date": "2026-09-10",
+ "decisions": [
+  {
+   "id": "d-2026-09-10-c317",
+   "date": "2026-09-10",
+   "body": "council",
+   "title": "Change the trash contract after complaints about 95-gallon carts",
+   "plain": "Adds $1,900 a month. Smaller carts are free to swap; the first 200 extra sets are free.",
+   "kind": "contract",
+   "topic": "contracts",
+   "amount": 22800,
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-council-2026-09-10",
+     "quote": "Motion : by President Cloutiér to approve the proposed changes to the refuse and recycling contract with MTG Disposal, LLC contract, as outlined in the Town Managers Memo and amended with up to 200 households being able to receive one additional 95-gallon trash cart and one additional 95-gallon recycling cart at no charge. Second : Councilwoman Cassar Vote : Motion passed 4-0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-09-10-c1030",
+   "date": "2026-09-10",
+   "body": "council",
+   "title": "Set the Comprehensive Plan hearing for October 5",
+   "kind": "other",
+   "topic": "zoning",
+   "project": "p-comp-plan",
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-council-2026-09-10",
+     "quote": "Motion : President Cloutiér move to receive the Planning Board’s draft Comprehensive Plan and to schedule a public hearing on the draft plan for Monday, October 5, 2026, beginning at 6:30 p.m. Second : Councilwoman Jancosek Vote : Motion passed 4-0"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2026-09-10",
+   "body": "council",
+   "date": "2026-09-10",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2026-09-10"
+    }
+   ]
+  }
+ ]
+}

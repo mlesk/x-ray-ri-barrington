@@ -1,0 +1,368 @@
+{
+ "date": "2025-06-02",
+ "decisions": [
+  {
+   "id": "d-2025-06-02-c98",
+   "date": "2025-06-02",
+   "body": "council",
+   "title": "Apply to the AARP age-friendly network",
+   "kind": "resolution",
+   "topic": "community",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-06-02",
+     "quote": "Motion: by President Cloutier and seconded by Councilwoman Jancosek to approve the Resolution in support of Barrington’s application to join in the AARP Network of Age-Friendly States and Communities. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-06-02-c99",
+   "date": "2025-06-02",
+   "body": "council",
+   "title": "Back the state bottle and packaging bills",
+   "kind": "resolution",
+   "topic": "environment",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-06-02",
+     "quote": "Motion: by President Cloutier and seconded by Councilwoman Jancosek to approve the Resolution in support of the Rhode Island Beverage Bottle and Extended Producer Responsibility Bill (H-6207) and (S-996) and amend IV paragraph municipality Barrington. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-06-02-c100",
+   "date": "2025-06-02",
+   "body": "council",
+   "title": "Adopt zoning changes required by state law",
+   "plain": "Everything except accessory apartments, which waited until July.",
+   "kind": "ordinance",
+   "topic": "zoning",
+   "file": "Ordinance 2025-7",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-06-02",
+     "quote": "Motion 1 by President Cloutier and seconded by Vice President Berard to approve Ordinance 2025-7 amending Chapter 185 Zoning, with the exception of amendments related to Accessory Apartments . The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-06-02-c101",
+   "date": "2025-06-02",
+   "body": "council",
+   "title": "Put off the accessory apartment rules to July 28",
+   "kind": "ordinance",
+   "topic": "housing",
+   "file": "Ordinance 2025-7",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-06-02",
+     "quote": "Motion 2 by President Cloutier and seconded by Vice President Berard to continue the hearing on Ordinance 2025-7 related to Accessory Apartments to the July 28, 2025, Council meeting. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-06-02-c102",
+   "date": "2025-06-02",
+   "body": "council",
+   "title": "Put off parking limits near the High School to July 28",
+   "kind": "ordinance",
+   "topic": "roads",
+   "file": "Ordinance 2025-7",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-06-02",
+     "quote": "Motion: by President Cloutier and seconded by Vice President Berard to continue the public hearing of Ordinance 2025-7 amending Chapter 179 Vehicles and Traffic Article IV. Parking; §179-11 Parking Prohibited Certain Hours to Monday, July 28, 2025. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-06-02-c103",
+   "date": "2025-06-02",
+   "body": "council",
+   "title": "Install LED lights at Veterans Memorial Field",
+   "plain": "E.W. Audet, plus up to $96,000 for conduit and unknowns.",
+   "kind": "contract",
+   "topic": "parks",
+   "amount": 279000,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-06-02",
+     "quote": "Motion: by President Cloutier and seconded by Councilwoman Cassar to accept the design-build bid from EW Audet of Providence totaling $279,000, including a per foot cost for conduit at $30, and to approve an additional contingency of up to $96,000 for new conduit as needed and to cover other unknown costs . The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-06-02-c104",
+   "date": "2025-06-02",
+   "body": "council",
+   "title": "Extend the resilience planner's contract for FY2026",
+   "kind": "contract",
+   "topic": "environment",
+   "amount": 79000,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-06-02",
+     "quote": "Motion: by President Cloutier and seconded by Councilman O’Neill to approve a contract extension with Karlo Berger Environmental Consulting for the Resilience Planner contract position for Fiscal Year 2026, as presented, with funding of no more than $79,000 from the Climate Mitigation Capital Reserve. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-06-02-c1012",
+   "date": "2025-06-02",
+   "body": "council",
+   "title": "Study other layouts for Chianese field",
+   "plain": "From the field and culvert bond.",
+   "kind": "contract",
+   "topic": "parks",
+   "amount": 6900,
+   "project": "p-fields",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-06-02",
+     "quote": "Motion: President Cloutier and seconded by Councilwoman Cassar to authorize up to $6,900 funding from the Field/Culvert bond for a feasibility study of alternative field improvement concepts at Chianese to be completed by Pare Corp., as presented."
+    },
+    {
+     "id": "minutes-council-2025-06-02",
+     "quote": "The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2025-06-02",
+   "body": "council",
+   "date": "2025-06-02",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2025-06-02"
+    }
+   ]
+  }
+ ]
+}

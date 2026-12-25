@@ -1,0 +1,22 @@
+{
+ "date": "2027-01-07",
+ "meetings": [
+  {
+   "id": "m-planning-board-2027-01-07",
+   "body": "planning-board",
+   "date": "2027-01-07",
+   "status": "upcoming",
+   "time": "2:00 pm",
+   "place": "Council Chambers, Town Hall, 283 County Road",
+   "items": [
+    "Subcommittee picks the FY2028 capital projects and the five-year list after that"
+   ],
+   "comment": "Posted agenda. Open to the public",
+   "sources": [
+    {
+     "id": "agenda-trc-2027-01-07"
+    }
+   ]
+  }
+ ]
+}

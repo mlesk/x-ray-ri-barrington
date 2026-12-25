@@ -1,0 +1,89 @@
+{
+ "date": "2026-07-28",
+ "decisions": [
+  {
+   "id": "d-2026-07-28-251-washington",
+   "date": "2026-07-28",
+   "body": "planning-board",
+   "title": "Approve three homes at 251 Washington Road",
+   "kind": "zoning",
+   "topic": "housing",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "r-phipps",
+     "vote": "yes"
+    },
+    {
+     "person": "b-rua",
+     "vote": "yes"
+    },
+    {
+     "person": "h-kilmartin",
+     "vote": "yes"
+    },
+    {
+     "person": "d-caito",
+     "vote": "yes"
+    },
+    {
+     "person": "p-costa",
+     "vote": "yes"
+    },
+    {
+     "person": "l-bacher",
+     "vote": "no"
+    },
+    {
+     "person": "c-oneal",
+     "vote": "no"
+    }
+   ],
+   "tally": {
+    "yes": 5,
+    "no": 2
+   },
+   "project": "p-251-washington",
+   "plain": "One of the three units is accessible. The old gas station building stays, for storage.",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-07-28",
+     "page": 3,
+     "quote": "moved to approve the Preliminary Plan/Comprehensive Permit Application for 251 Washington Road. Motion carried (5,2) A vote was held: R. Phipps: Yea B. Rua: Yea L. Bacher: Nay H. Kilmartin: Yea D. Caito: Yea C. O’Neal: Nay P. Costa: Yea"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-07-28-belton",
+   "date": "2026-07-28",
+   "body": "planning-board",
+   "title": "Continue the Belton Court hearing to October 6",
+   "kind": "procedural",
+   "topic": "housing",
+   "outcome": "tabled",
+   "voteType": "unknown",
+   "project": "p-belton",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-07-28",
+     "page": 9,
+     "quote": "moved to continue the Public Hearing of Belton Court Village Comprehensive Permit Preliminary Plan Application to the October 06, 2026 Planning Board meeting"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-planning-board-2026-07-28",
+   "body": "planning-board",
+   "date": "2026-07-28",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-07-28"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "date": "2026-11-04",
+ "decisions": [
+  {
+   "id": "d-2026-11-03-q6",
+   "date": "2026-11-03",
+   "body": "voters",
+   "title": "Need 300 signatures to put a budget change on the ballot",
+   "plain": "Until now, one voter could be enough for a small change.",
+   "kind": "ordinance",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 4210,
+    "no": 3253
+   },
+   "note": "Charter question 6. The news report gives the numbers but not the wording; the wording is matched by order to the council's July 27 resolution. The counts are not labeled certified.",
+   "sources": [
+    {
+     "id": "page-2026-11-04"
+    },
+    {
+     "id": "minutes-council-2026-07-27",
+     "quote": "voter-proposed Financial Town Referendum ballot questions be signed by 300 registered voters"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-11-03-q7",
+   "date": "2026-11-03",
+   "body": "voters",
+   "title": "Set how competing budget votes are settled",
+   "plain": "The version with the most votes wins, and the committee's budget is the default.",
+   "kind": "ordinance",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 4232,
+    "no": 3134
+   },
+   "note": "Charter question 7. The news report gives the numbers but not the wording; the wording is matched by order to the council's July 27 resolution. The counts are not labeled certified.",
+   "sources": [
+    {
+     "id": "page-2026-11-04"
+    },
+    {
+     "id": "minutes-council-2026-07-27"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-11-03-q8",
+   "date": "2026-11-03",
+   "body": "voters",
+   "title": "Limit each voter to proposing one budget question",
+   "plain": "Rejected: a voter can still propose several.",
+   "kind": "ordinance",
+   "topic": "budget",
+   "outcome": "failed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 3077,
+    "no": 4391
+   },
+   "note": "Charter question 8. The news report gives the numbers but not the wording; the wording is matched by order to the council's July 27 resolution. The counts are not labeled certified.",
+   "sources": [
+    {
+     "id": "page-2026-11-04"
+    },
+    {
+     "id": "minutes-council-2026-07-27"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-11-03-q9",
+   "date": "2026-11-03",
+   "body": "voters",
+   "title": "Limit voter proposals to bottom lines",
+   "plain": "Rejected: voters can still aim at a single line.",
+   "kind": "ordinance",
+   "topic": "budget",
+   "outcome": "failed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 2971,
+    "no": 4456
+   },
+   "note": "Charter question 9. The news report gives the numbers but not the wording; the wording is matched by order to the council's July 27 resolution. The counts are not labeled certified.",
+   "sources": [
+    {
+     "id": "page-2026-11-04"
+    },
+    {
+     "id": "minutes-council-2026-07-27"
+    }
+   ]
+  }
+ ]
+}

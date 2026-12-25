@@ -1,0 +1,105 @@
+{
+ "date": "2025-02-26",
+ "decisions": [
+  {
+   "id": "d-2025-02-26-c22",
+   "date": "2025-02-26",
+   "body": "council",
+   "title": "Raise the park and trail capital line to $65,000",
+   "plain": "Moved $15,000 out of a public works equipment request.",
+   "kind": "budget",
+   "topic": "budget",
+   "amount": 65000,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-02-26",
+     "quote": "Motion by Vice President Berard and seconded by Councilwoman Cassar to amend the Park and Trail Improvement Capital Budget to $65,000 not changing the overall capital outlay but reducing the $460,000 Equipment request from DPW by $15,000. The motion passed unanimously 5-0-0-0, in favor, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-02-26-c23",
+   "date": "2025-02-26",
+   "body": "council",
+   "title": "Send the FY2026 municipal budget to the Committee on Appropriations",
+   "plain": "The council's proposal, before the Financial Town Meeting voted in May.",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-02-26",
+     "quote": "Motion by President Cloutier and seconded by Vice President Berard and moves to accept the proposed budget as presented and amended and directs the Town Manager to submit the amended budget to the Committee on Appropriations. The motion passed unanimously 5-0-0-0, in favor, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2025-02-26",
+   "body": "council",
+   "date": "2025-02-26",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2025-02-26"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-01",
+ "meetings": [
+  {
+   "id": "m-planning-board-2026-12-01",
+   "body": "planning-board",
+   "date": "2026-12-01",
+   "status": "held",
+   "sources": [
+    {
+     "id": "agenda-planning-board-2026-12-01"
+    }
+   ],
+   "items": [
+    "Minutes not posted yet; agenda only"
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-165-sowams",
+   "name": "165 Sowams Road subdivision",
+   "kind": "housing",
+   "status": "under review",
+   "plain": "A small subdivision decided by staff, not at a hearing. The agenda lists the decision but not what it was.",
+   "address": "165 Sowams Road",
+   "lat": 41.745918,
+   "lon": -71.293785,
+   "sources": [
+    {
+     "id": "agenda-planning-board-2026-12-01"
+    }
+   ]
+  }
+ ]
+}

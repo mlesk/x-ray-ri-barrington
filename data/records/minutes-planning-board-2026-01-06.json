@@ -1,0 +1,62 @@
+{
+ "date": "2026-01-06",
+ "decisions": [
+  {
+   "id": "d-2026-01-06-watson-written",
+   "date": "2026-01-06",
+   "body": "planning-board",
+   "title": "Approve the written decision for 25 Watson Avenue",
+   "kind": "zoning",
+   "topic": "housing",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 7,
+    "no": 0
+   },
+   "project": "p-watson",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-01-06",
+     "page": 2,
+     "quote": "moved to ratify the draft decision subject to revisions by staff and the Solicitor and clarification of sidewalk requirements. Motion carried unanimously in favor (7/0)"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-01-06-cip",
+   "date": "2026-01-06",
+   "body": "planning-board",
+   "title": "Recommend the capital program through 2032",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "recommended",
+   "voteType": "tally",
+   "tally": {
+    "yes": 7,
+    "no": 0
+   },
+   "plain": "The list of vehicles, buildings and other big purchases that feeds the yearly budget.",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-01-06",
+     "page": 2,
+     "quote": "moved to approve the Capital Improvement Program as recommended. Motion carried unanimously in favor (7,0)"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-planning-board-2026-01-06",
+   "body": "planning-board",
+   "date": "2026-01-06",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-01-06"
+    }
+   ]
+  }
+ ]
+}

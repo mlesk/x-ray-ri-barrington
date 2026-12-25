@@ -1,0 +1,90 @@
+{
+ "date": "2025-01-07",
+ "decisions": [
+  {
+   "id": "d-2025-01-07-nayatt-sup",
+   "date": "2025-01-07",
+   "body": "planning-board",
+   "title": "Allow the country club expansion at 150 Nayatt Road, with conditions",
+   "kind": "zoning",
+   "topic": "zoning",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "r-phipps",
+     "vote": "yes"
+    },
+    {
+     "person": "l-bacher",
+     "vote": "yes"
+    },
+    {
+     "person": "h-kilmartin",
+     "vote": "yes"
+    },
+    {
+     "person": "b-rua",
+     "vote": "yes"
+    },
+    {
+     "person": "m-kurtz",
+     "vote": "no"
+    },
+    {
+     "person": "r-simms",
+     "vote": "no"
+    },
+    {
+     "person": "d-caito",
+     "vote": "no"
+    }
+   ],
+   "tally": {
+    "yes": 4,
+    "no": 3
+   },
+   "project": "p-nayatt",
+   "plain": "A first approval of the special permit. The minutes show this 4-3 list after a second motion, on sending the club's chemical list to the Conservation Commission.",
+   "note": "The minutes place the named votes after two motions in a row, so check the recording before relying on who voted how.",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-01-07",
+     "page": 5,
+     "quote": "moved to conditionally approve the Special Use permit for the Major Land Development Project submitted at 150 Nayatt Road conditioned on final plan approval of the Master Plan of the major land development project. No dimensional variance is requested or approved."
+    }
+   ]
+  }
+ ],
+ "people": [
+  {
+   "id": "m-kurtz",
+   "name": "Member Kurtz",
+   "aliases": [],
+   "seats": [
+    {
+     "body": "planning-board",
+     "role": "Member in early 2025"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-01-07"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-planning-board-2025-01-07",
+   "body": "planning-board",
+   "date": "2025-01-07",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-01-07"
+    }
+   ]
+  }
+ ]
+}

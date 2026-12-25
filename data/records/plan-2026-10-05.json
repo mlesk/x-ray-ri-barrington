@@ -1,0 +1,133 @@
+{
+ "date": "2026-10-05",
+ "projects": [
+  {
+   "id": "p-schools",
+   "name": "High School renovation and addition",
+   "kind": "school",
+   "status": "approved",
+   "plain": "The largest piece of the $250 million school project: 77,625 square feet added. The plan put the start of construction in spring 2026; there is no progress report in the town records.",
+   "address": "220 Lincoln Avenue",
+   "lat": 41.746937,
+   "lon": -71.320465,
+   "size": "$115 million",
+   "sources": [
+    {
+     "id": "plan-2026-10-05",
+     "page": 126
+    },
+    {
+     "id": "budget-2026-01-27",
+     "page": 17
+    }
+   ]
+  },
+  {
+   "id": "p-primrose",
+   "name": "Primrose Hill School addition",
+   "kind": "school",
+   "status": "approved",
+   "plain": "Part of the $250 million school project. Grades will run from pre-K to 5, taking in pupils from Hampden Meadows School.",
+   "address": "60 Middle Highway",
+   "lat": 41.753994,
+   "lon": -71.32972,
+   "size": "$46 million, 50,870 square feet added",
+   "sources": [
+    {
+     "id": "plan-2026-10-05",
+     "page": 126
+    }
+   ]
+  },
+  {
+   "id": "p-sowams",
+   "name": "Sowams School addition",
+   "kind": "school",
+   "status": "approved",
+   "plain": "Part of the $250 million school project. Grades will run from pre-K to 5, taking in pupils from Hampden Meadows School.",
+   "address": "364 Sowams Road",
+   "lat": 41.757088,
+   "lon": -71.294342,
+   "size": "$43 million, 42,090 square feet added",
+   "sources": [
+    {
+     "id": "plan-2026-10-05",
+     "page": 126
+    }
+   ]
+  },
+  {
+   "id": "p-nayatt-school",
+   "name": "Nayatt School addition",
+   "kind": "school",
+   "status": "approved",
+   "plain": "Part of the $250 million school project. Grades will run from pre-K to 5, taking in pupils from Hampden Meadows School.",
+   "address": "400 Nayatt Road",
+   "lat": 41.729683,
+   "lon": -71.306152,
+   "size": "$46 million, 47,330 square feet added",
+   "sources": [
+    {
+     "id": "plan-2026-10-05",
+     "page": 126
+    }
+   ]
+  },
+  {
+   "id": "p-hampden",
+   "name": "Hampden Meadows School reuse",
+   "kind": "school",
+   "status": "proposed",
+   "plain": "Its pupils move to the bigger elementary schools. Nobody has decided whether the building is reused or torn down.",
+   "address": "297 New Meadow Road",
+   "lat": 41.75417,
+   "lon": -71.30248,
+   "approx": true,
+   "nextStep": "A decision on reuse or demolition",
+   "sources": [
+    {
+     "id": "plan-2026-10-05",
+     "page": 126,
+     "quote": "The future use of Hampden Meadows School has not yet been"
+    }
+   ]
+  },
+  {
+   "id": "p-comp-plan",
+   "name": "2026 Comprehensive Plan",
+   "kind": "planning",
+   "status": "approved",
+   "plain": "The town's 20-year guide. The town has 18 months from adoption to bring its zoning into line.",
+   "address": "Town-wide",
+   "nextStep": "State review, then new zoning by about April 2028",
+   "sources": [
+    {
+     "id": "plan-2026-10-05",
+     "page": 9
+    },
+    {
+     "id": "minutes-planning-board-2026-11-03",
+     "page": 1,
+     "quote": "review could take approximately 45 to 90 days"
+    }
+   ]
+  },
+  {
+   "id": "p-obannon",
+   "name": "Former O'Bannon Mill and Allin's Cove sites",
+   "kind": "housing",
+   "status": "proposed",
+   "plain": "An idea in the Comprehensive Plan, not an application: cottages at up to 10 homes an acre, 20% of them affordable.",
+   "address": "85 Bay Spring Avenue",
+   "lat": 41.74722,
+   "lon": -71.34528,
+   "approx": true,
+   "sources": [
+    {
+     "id": "plan-2026-10-05",
+     "page": 357
+    }
+   ]
+  }
+ ]
+}

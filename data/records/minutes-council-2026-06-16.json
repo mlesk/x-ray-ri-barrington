@@ -1,0 +1,97 @@
+{
+ "date": "2026-06-16",
+ "decisions": [
+  {
+   "id": "d-2026-06-16-c293",
+   "date": "2026-06-16",
+   "body": "council",
+   "title": "Hire auditors for 2026 through 2028",
+   "kind": "contract",
+   "topic": "budget",
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-06-16",
+     "quote": "Motion : by President Cloutier and seconded by Councilwoman Cassar to award the contract for audit services to Clifton Larson Allen LLP, for fiscal years 2026, 2027 and 2028, as presented. The motion passed in favor 4-0-0-0, President Cloutier, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-06-16-c294",
+   "date": "2026-06-16",
+   "body": "council",
+   "title": "Raise the Bay Spring Community Center budget to $1,396,000",
+   "plain": "Plus $156,590 for design. Termite damage found during demolition added to the cost.",
+   "kind": "contract",
+   "topic": "community",
+   "amount": 1396000,
+   "project": "p-bscc",
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-06-16",
+     "quote": "Motion : by President Cloutier and Councilwoman Jancosek To adjust the budget authorization for the Bay Spring Community Center renovation project to the following not-to-exceed amounts : $156,590 for design services (Brewster-Thornton Group); $1,396,000 for construction (E.W. Burman, Inc.) The motion passed in favor 4-0-0-0, President Cloutier, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2026-06-16",
+   "body": "council",
+   "date": "2026-06-16",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2026-06-16"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,442 @@
+{
+ "date": "2026-05-04",
+ "decisions": [
+  {
+   "id": "d-2026-05-04-c264",
+   "date": "2026-05-04",
+   "body": "council",
+   "title": "Accept the 2025 audit",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-05-04",
+     "quote": "Motion : by Vice President Berard and seconded by President Cloutier to receive and accept the Comprehensive Annual Financial Report for Fiscal Year 2025, as presented. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-04-c265",
+   "date": "2026-05-04",
+   "body": "council",
+   "title": "Replace cameras at the Public Safety Building",
+   "kind": "contract",
+   "topic": "safety",
+   "amount": 83971,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-05-04",
+     "quote": "Motion : by President Cloutier and seconded Councilwoman Cassar to approve an $83,971 bid to replace the camera security system at the Public Safety Building, including 30 cameras, hard drive storage, installation and warranty. The funds will come from the Public Safety Building Improvement Capital Account. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-04-c266",
+   "date": "2026-05-04",
+   "body": "council",
+   "title": "Prepare a contract for solar panels on the landfill",
+   "kind": "contract",
+   "topic": "environment",
+   "project": "p-solar",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-05-04",
+     "quote": "Motion: by Councilwoman Jancosek and seconded by Councilman O’Neill to enter a contract with Solect Energy regarding the installation of solar panels in Barrington, RI landfill. Ø Amended Motion: by Councilwoman Jancosek and seconded by Councilwoman Cassar to direct town manager and legal to prepare a formal contract for Council approval in June . The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-04-c267",
+   "date": "2026-05-04",
+   "body": "council",
+   "title": "Raise the tax credit for legally blind residents to $750",
+   "kind": "resolution",
+   "topic": "taxes",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-05-04",
+     "quote": "Motion : by President Cloutier and seconded by Councilwoman Jancosek to approve increasing the tax credit for the legally blind at $750 . The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-04-c268",
+   "date": "2026-05-04",
+   "body": "council",
+   "title": "Start a plan for working with Indigenous tribes",
+   "kind": "other",
+   "topic": "history",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-05-04",
+     "quote": "Motion : by Councilwoman Cassar and seconded by President Cloutier to request that the Town Manager and Town Solicitor, with input from key stakeholders, begin development of an action plan for working with indigenous tribes. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-04-c269",
+   "date": "2026-05-04",
+   "body": "council",
+   "title": "Plan a community art project with the DEI Committee",
+   "kind": "other",
+   "topic": "community",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-05-04",
+     "quote": "Motion: by Councilwoman Cassar and seconded by Councilwoman Jancosek to direct the town manager and town solicitor as needed, to work in collaboration with the DEI Committee to develop a proposal with next steps toward a Community arts project. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-04-c270",
+   "date": "2026-05-04",
+   "body": "council",
+   "title": "Allow a sauna at the May 16 beach campout",
+   "kind": "other",
+   "topic": "parks",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-05-04",
+     "quote": "Motion: by President Cloutier and seconded by Councilwoman Jancosek to approve Sauna Kuhl’s request to operate at the Barrington Town Beach as presented and recommended by the Park’s and Recreation Committee for the beach campout on May 16 th , subject to the completion of all required paperwork, fees, provision of insurance, etc. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-04-c271",
+   "date": "2026-05-04",
+   "body": "council",
+   "title": "Keep negotiating a longer sauna deal at Town Beach",
+   "kind": "other",
+   "topic": "parks",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-05-04",
+     "quote": "Motion: by President Cloutier and seconded by Councilwoman Cassar to direct the town manager to continue discussions with Sauna Kuhl to come up with an arrangement for proposed options for a long-term arrangement with Sauna Kuhl’s for the Summer and Fall. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-04-c272",
+   "date": "2026-05-04",
+   "body": "council",
+   "title": "Allow monthly food truck nights at Police Cove Park",
+   "kind": "other",
+   "topic": "parks",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-05-04",
+     "quote": "Motion: by President Cloutier and seconded by Councilwoman Cassar to approve the Rhody Food Truck Events summer series, one Friday per month, May-September 2026 at Police Cove Park or other appropriate location, subject to required permits and coordination with Police, DPW and Recreation Staff. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-04-c1027",
+   "date": "2026-05-04",
+   "body": "council",
+   "title": "Hire a prevention assistant",
+   "plain": "Contracted at $22,560 a year.",
+   "kind": "contract",
+   "topic": "community",
+   "amount": 22560,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-05-04",
+     "quote": "Motion: President Cloutier and seconded by Vice President Berard to approve"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2026-05-04",
+   "body": "council",
+   "date": "2026-05-04",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2026-05-04"
+    }
+   ]
+  }
+ ]
+}

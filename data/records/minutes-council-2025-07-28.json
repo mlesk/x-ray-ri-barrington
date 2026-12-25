@@ -1,0 +1,584 @@
+{
+ "date": "2025-07-28",
+ "decisions": [
+  {
+   "id": "d-2025-07-28-c111",
+   "date": "2025-07-28",
+   "body": "council",
+   "title": "Limit daytime parking near the High School",
+   "plain": "Three-hour limits on Cherry Lane, Priscilla Drive and Tiffany Circle on school days, with resident stickers.",
+   "kind": "ordinance",
+   "topic": "roads",
+   "file": "Ordinance 2025-7",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-07-28",
+     "quote": "Motion: Amended by President Cloutier and seconded by Vice President Berard To approve Ordinance 2025-7 amending Chapter 179 Vehicles and Traffic Article IV. Parking: §179-11 Parking Prohibited Certain Hours § 179-13. Resident Parking by Permit Only (Cherry Ln, Priscilla Dr, Tiffany Circle . The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-07-28-c112",
+   "date": "2025-07-28",
+   "body": "council",
+   "title": "Allow accessory apartments on any residential lot, for 18 months",
+   "plain": "Dropped the minimum lot size entirely. The Planning Board had advised 10,000 square feet. The rule carries an 18-month sunset, so it needs a renewal vote around late January 2027.",
+   "kind": "ordinance",
+   "topic": "housing",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-07-28",
+     "quote": "Motion: Amended by Vice President Berard and seconded by Councilwoman Cassar amending the accessory dwelling unit provisions of chapter 185 zoning as amended in this discussion, editing point (2) to read on a lot which the primary use is residential and adjusting the sunset provision to 18 months. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-07-28-c113",
+   "date": "2025-07-28",
+   "body": "council",
+   "title": "Buy a pickup and plow for the Fire Department",
+   "kind": "contract",
+   "topic": "safety",
+   "amount": 74932.23,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-07-28",
+     "quote": "Motion : by President Cloutier and seconded by Councilwoman Jordan Jancosek to approve the purchase of a 2025 Ford F350 pickup and plow from McGovern MHQ, Inc., of Marlborough, MA, at a cost after trade-in of $74,932.23, with funding from the capital reserve for fire vehicle replacement . The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-07-28-c114",
+   "date": "2025-07-28",
+   "body": "council",
+   "title": "Raise the Bay Spring Community Center cushion to $100,000",
+   "kind": "contract",
+   "topic": "community",
+   "amount": 65000,
+   "project": "p-bscc",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-07-28",
+     "quote": "Motion: by President Cloutier and seconded by Councilwoman Cassar to increase the Bay Spring Community Center renovation project construction contingency by $65,000 to $100,000, with funding from the Town’s BSCC capital reserve. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-07-28-c115",
+   "date": "2025-07-28",
+   "body": "council",
+   "title": "Buy two hybrid police SUVs",
+   "kind": "contract",
+   "topic": "safety",
+   "amount": 89547.6,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-07-28",
+     "quote": "Motion: by President Cloutier and seconded by Councilwoman Jancosek To accept the quote from Tasca Automotive Group for the purchase of two (2) hybrid 2026 Ford Explorer XL Utility SUVs, at a cost of $89,547.60, utilizing funding from the Police Autor Replacement Capital Reserve. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-07-28-c116",
+   "date": "2025-07-28",
+   "body": "council",
+   "title": "Replace radio room cooling at the Public Safety Building",
+   "kind": "contract",
+   "topic": "safety",
+   "amount": 17983,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-07-28",
+     "quote": "Motion : by President Cloutier and seconded by Councilwoman Cassar t o approve the quote from Automatic Temperature Controls for the purchase and installation of a replacement ductless split system for the radio room at the Public Safety Building, at a cost of $17,983 . The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-07-28-c117",
+   "date": "2025-07-28",
+   "body": "council",
+   "title": "Hire UMass Amherst for a town signage plan",
+   "kind": "contract",
+   "topic": "community",
+   "amount": 20000,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-07-28",
+     "quote": "Motion: by President Cloutier and seconded by Councilwoman Cassar to approve the proposal from UMASS-Amherst Center for Resilient Metro Regions to complete a comprehensive signage design program at a cost not to exceed $20,000 . The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-07-28-c118",
+   "date": "2025-07-28",
+   "body": "council",
+   "title": "Plant trees in the Foote and Maple neighborhood",
+   "kind": "contract",
+   "topic": "environment",
+   "amount": 140800,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-07-28",
+     "quote": "Motion: by Councilwoman Jancosek and seconded by President Cloutier to accept the bid from North-Eastern Tree Service, Inc., of Cranston, in the amount of $140,800 for the Foote-Maple Neighborhood Resilient Tree Planting Project and additional Town street trees, with the $21,229 grant match and $26,400 for the street trees from the Climate Mitigation Capital Reserve ."
+    },
+    {
+     "id": "minutes-council-2025-07-28",
+     "quote": "The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-07-28-c119",
+   "date": "2025-07-28",
+   "body": "council",
+   "title": "Seek a grant for two fast chargers at Town Hall",
+   "plain": "The town would pay 20% from the climate reserve.",
+   "kind": "other",
+   "topic": "environment",
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-07-28",
+     "quote": "Motion: by Councilwoman Jancosek and seconded by President Cloutier to authorize the submittal of a National Electric Vehicle Infrastructure Phase 2A grant to fund two additi onal Level 3 f ast c hargers at Town Hall , and to approve using Climate Mitigation Reserve Funds for the required 20 percent non-federal share match amount. The motion passed in favor 4-0-0-0, President Cloutier, Vice President Berard, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-07-28-c120",
+   "date": "2025-07-28",
+   "body": "council",
+   "title": "Spend $250 of contingency on a boards workshop",
+   "kind": "budget",
+   "topic": "budget",
+   "amount": 250,
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-07-28",
+     "quote": "Motion : by President Cloutier and seconded by Vice President Berard to approve the requests for funding from the Council Contingency: $250 for the August workshop with chairs and vice chairs of boards and commissions, and the 250 th ad hoc committee request tabled to the September Agenda, higher up. The motion passed in favor 4-0-0-0, President Cloutier, Vice President Berard, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-07-28-c121",
+   "date": "2025-07-28",
+   "body": "council",
+   "title": "Expand the 250th anniversary committee",
+   "kind": "other",
+   "topic": "community",
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-07-28",
+     "quote": "Motion : by President Cloutier and seconded by councilwoman Jancosek To expand the 250 th Ad Hoc Committee by four community-at-large members. The motion passed in favor 4-0-0-0, President Cloutier, Vice President Berard, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-07-28-c122",
+   "date": "2025-07-28",
+   "body": "council",
+   "title": "Ask staff to report on Conservation Commission requests",
+   "kind": "other",
+   "topic": "environment",
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-07-28",
+     "quote": "Motion: by President Cloutier and seconded by councilwoman Jancosek To forward the Conservation Commission motions to the Town Administration for a follow-up report to the Council at the October meeting. The motion passed in favor 4-0-0-0, President Cloutier, Vice President Berard, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-07-28-c1019",
+   "date": "2025-07-28",
+   "body": "council",
+   "title": "Extend the Bayside pool agreement by a year",
+   "kind": "contract",
+   "topic": "parks",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-07-28",
+     "quote": "Motion : President Cloutier and seconded by Councilwoman Jancosek To approve extending the term of the Bayside Outdoor Pool Agreement by another year, or six years from the Effective Date, subject to approval of the YMCA . The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2025-07-28",
+   "body": "council",
+   "date": "2025-07-28",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2025-07-28"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-adu",
+   "name": "Accessory apartment rules",
+   "kind": "housing",
+   "status": "approved",
+   "plain": "Any residential lot can now have one accessory apartment, whatever its size. The council set the rule to lapse after 18 months.",
+   "address": "Town-wide",
+   "nextStep": "Lapses around late January 2027 unless the council renews it. No posted agenda mentions a renewal",
+   "sources": [
+    {
+     "id": "minutes-council-2025-07-28",
+     "quote": "editing point (2) to read on a lot which the primary use is residential and adjusting the sunset provision to 18 months"
+    },
+    {
+     "id": "minutes-planning-board-2025-06-03"
+    }
+   ]
+  }
+ ]
+}

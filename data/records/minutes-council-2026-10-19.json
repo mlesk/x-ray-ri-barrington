@@ -1,0 +1,40 @@
+{
+ "date": "2026-10-19",
+ "decisions": [
+  {
+   "id": "d-2026-10-19-c350",
+   "date": "2026-10-19",
+   "body": "council",
+   "title": "Adopt the 2026 Comprehensive Plan",
+   "plain": "The town's 20-year guide for housing, streets and land. The town now has 18 months to bring its zoning into line.",
+   "kind": "resolution",
+   "topic": "zoning",
+   "project": "p-comp-plan",
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-council-2026-10-19",
+     "quote": "Motion : by President Cloutiér to approve the 2026 Comprehensive Plan, subject to final non-substantive edits for formatting based on the Planning Board’s recommendation and to include an executive summary as discussed. Second : Councilwoman Cassar Vote : Motion passed 4-0"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2026-10-19",
+   "body": "council",
+   "date": "2026-10-19",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2026-10-19"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "date": "2026-06-30",
+ "decisions": [
+  {
+   "id": "d-2026-06-30-c299",
+   "date": "2026-06-30",
+   "body": "council",
+   "title": "Finance the landfill solar project, up to $1.85 million",
+   "plain": "Also takes $128,520 from the climate reserve as a down payment.",
+   "kind": "resolution",
+   "topic": "environment",
+   "amount": 1850000,
+   "project": "p-solar",
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-06-30",
+     "quote": "Motion: by Councilwoman Jancosek and Councilwoman Cassar to approve the Resolution authorizing the Town to finance the solar project at Landfill #4, as presented, in an amount not to exceed $1.85 million, and to approve $128,520 from the Town’s Climate Mitigation capital reserve for the downpayment. The motion passed in favor 4-0-0-0, President Cloutier, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-06-30-c300",
+   "date": "2026-06-30",
+   "body": "council",
+   "title": "Draft charter changes to the budget referendum",
+   "kind": "other",
+   "topic": "budget",
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-06-30",
+     "quote": "Motion by President Cloutier and seconded by Councilwoman Jancosek to direct the solicitor’s office to prepare proposed language for ballot questions as discussed. The motion passed in favor 4-0-0-0, President Cloutier, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  }
+ ],
+ "people": [
+  {
+   "id": "k-berard",
+   "name": "Kate Berard",
+   "aliases": [
+    "Vice President Berard",
+    "Kathleen Berard"
+   ],
+   "seats": [
+    {
+     "body": "council",
+     "role": "Vice President until June 2026"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-06-30"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2026-06-30",
+   "body": "council",
+   "date": "2026-06-30",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2026-06-30"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-solar",
+   "name": "Solar panels on Landfill 4",
+   "kind": "utility",
+   "status": "approved",
+   "plain": "Town-financed panels north of Public Works. The town expects more than $1 million over 25 years.",
+   "address": "North of the Public Works complex",
+   "lat": 41.74312,
+   "lon": -71.32394,
+   "approx": true,
+   "size": "Up to $1.85 million",
+   "applicant": "Town of Barrington, with Solect",
+   "sources": [
+    {
+     "id": "minutes-council-2026-06-30",
+     "quote": "the project is expected to generate more than $1 million over 25 years"
+    },
+    {
+     "id": "minutes-council-2026-05-04"
+    }
+   ]
+  }
+ ]
+}

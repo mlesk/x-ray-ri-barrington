@@ -1,0 +1,123 @@
+{
+ "date": "2025-06-10",
+ "decisions": [
+  {
+   "id": "d-2025-06-10-c106",
+   "date": "2025-06-10",
+   "body": "council",
+   "title": "Ask the state for a 20 mph school zone on County Road",
+   "kind": "other",
+   "topic": "roads",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-06-10",
+     "quote": "Motion : by Vice President Berard and seconded by Councilwoman Cassar to request the State to designate County Road in the vicinity of the High School property as a 20-mph School Zone. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-06-10-c107",
+   "date": "2025-06-10",
+   "body": "council",
+   "title": "Ask the state to cut County Road to 25 mph",
+   "plain": "From north of Federal Road to Maple Avenue. The road belongs to the state, so the state decides.",
+   "kind": "other",
+   "topic": "roads",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "minutes-council-2025-06-10",
+     "quote": "Motion: by Vice President Berard and seconded by Councilwoman Cassar. The motion passed unanimously to request the State to reduce the speed limit on County Road from 35 mph to 25 mph betwee"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-06-10-c108",
+   "date": "2025-06-10",
+   "body": "council",
+   "title": "Ask the state to check signal timing at Massasoit, Federal and County",
+   "kind": "other",
+   "topic": "roads",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-06-10",
+     "quote": "Motion : by Councilwoman Jancosek and seconded by councilwoman Cassar to ask the State to provide data and feedback from current work and timing at the pedestrian and traffic crossing signals at the Massasoit /Federal /County intersection and to make adjustments as needed to improve traffic flow in all directions while maintaining safe crossings for cyclists and pedestrians."
+    },
+    {
+     "id": "minutes-council-2025-06-10",
+     "quote": "The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2025-06-10",
+   "body": "council",
+   "date": "2025-06-10",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2025-06-10"
+    }
+   ]
+  }
+ ]
+}

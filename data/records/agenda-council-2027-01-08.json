@@ -1,0 +1,40 @@
+{
+ "date": "2027-01-08",
+ "people": [
+  {
+   "id": "t-mcnamara",
+   "name": "Tim McNamara",
+   "aliases": [],
+   "seats": [
+    {
+     "body": "school-committee",
+     "role": "Chair"
+    }
+   ],
+   "sources": [
+    {
+     "id": "agenda-council-2027-01-08"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2027-01-08",
+   "body": "council",
+   "date": "2027-01-08",
+   "status": "upcoming",
+   "time": "8:00 am",
+   "place": "Middle School, Room 1402, 261 Middle Highway",
+   "items": [
+    "Council and School Committee tell state legislators what they want this session"
+   ],
+   "comment": "Discussion only, no votes",
+   "sources": [
+    {
+     "id": "agenda-council-2027-01-08"
+    }
+   ]
+  }
+ ]
+}

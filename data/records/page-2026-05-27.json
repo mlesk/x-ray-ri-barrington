@@ -1,0 +1,819 @@
+{
+ "date": "2026-05-27",
+ "decisions": [
+  {
+   "id": "d-2026-05-27-budget",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Accept the FY2027 budget, before cuts",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 961,
+    "no": 714
+   },
+   "plain": "The base budget from the Committee on Appropriations. Voters then ruled on 36 changes one by one.",
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 1,
+     "quote": "Acceptance of the COA budget 961 NA 714"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q2",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Add $278,100 to the schools",
+   "kind": "budget",
+   "topic": "schools",
+   "outcome": "failed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 414,
+    "no": 1240
+   },
+   "amount": 278100,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 1,
+     "quote": "from the $70,705,504 to $70,983,604? 414 1240 19 2"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q3",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut $50,000 from the schools",
+   "kind": "budget",
+   "topic": "schools",
+   "outcome": "failed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 719,
+    "no": 921
+   },
+   "amount": 50000,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 1,
+     "quote": "from $70,705,504 to $70,655,504? 719 921 29 6"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q4",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut hanging plants by $100",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "failed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 814,
+    "no": 828
+   },
+   "amount": 100,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 1,
+     "quote": "from $500 to $400? 814 828 24 9"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q5",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut support for The Samaritans by $100",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "failed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 790,
+    "no": 856
+   },
+   "amount": 100,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 1,
+     "quote": "from $500 to $400? 790 856 26 3"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q6",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut support for the Conservation District by $200",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 825,
+    "no": 820
+   },
+   "amount": 200,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 1,
+     "quote": "from $1,000 to $800? 825 820 26 4"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q7",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut support for the Preservation Society by $500",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 860,
+    "no": 792
+   },
+   "amount": 500,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 1,
+     "quote": "from $2,500 to $2,000? 860 792 18 5"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q8",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut support for the Land Trust by $600",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "failed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 812,
+    "no": 841
+   },
+   "amount": 600,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 1,
+     "quote": "from $3,000 to $2,400? 812 841 22 0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q9",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut Finance salaries by $9,347",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 965,
+    "no": 682
+   },
+   "amount": 9347,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 1,
+     "quote": "from $491,220 to $481,873.44? 965 682 24 4"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q10",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut Fire Department auto parts by $15,000",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "failed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 747,
+    "no": 904
+   },
+   "amount": 15000,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 1,
+     "quote": "from $90,000 to $75,000? 747 904 24 0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q11",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut Fire Department overtime by $35,000",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 833,
+    "no": 819
+   },
+   "amount": 35000,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 1,
+     "quote": "from $300,000 to $265,000? 833 819 21 2"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q12",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut Fire Department salaries by $22,341",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "failed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 704,
+    "no": 950
+   },
+   "amount": 22341,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 1,
+     "quote": "from $2,669,037 to $2,646,696? 704 950 20 1"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q13",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut Peck Center contracts by $5,400",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 861,
+    "no": 785
+   },
+   "amount": 5400,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 1,
+     "quote": "from $27,000 to $21,600? 861 785 29 0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q14",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut Planning advertising by $1,180",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 1041,
+    "no": 607
+   },
+   "amount": 1180,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 1,
+     "quote": "from $5,900 to $4,720? 1041 607 25 2"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q15",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut Planning clothing by $280",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 1027,
+    "no": 624
+   },
+   "amount": 280,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 1,
+     "quote": "from $1,400 to $1,120? 1027 624 22 1"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q16",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut Planning contracts by $19,556",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 963,
+    "no": 664
+   },
+   "amount": 19556,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 1,
+     "quote": "from $97,780 to $78,224? 963 664 47 1"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q17",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut Planning dues by $234",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 954,
+    "no": 666
+   },
+   "amount": 234,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 1,
+     "quote": "from $1,170 to $936? 954 666 56 0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q18",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut Planning salaries by $50,000",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 936,
+    "no": 687
+   },
+   "amount": 50000,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 1,
+     "quote": "from $274,340 to $224,340? 936 687 50 2"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q19",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut Planning supplies by $600",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 1004,
+    "no": 623
+   },
+   "amount": 600,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 1,
+     "quote": "from $3,000 to $2,400? 1004 623 48 0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q20",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut Planning travel by $355",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 1027,
+    "no": 608
+   },
+   "amount": 355,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 1,
+     "quote": "from $1,775 to $1,420? 1027 608 40 0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q21",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut Police computer services by $10,000",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "failed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 784,
+    "no": 849
+   },
+   "amount": 10000,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 1,
+     "quote": "from $50,000 to $40,000? 784 849 41 1"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q22",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut Public Works auto parts by $13,000",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "failed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 805,
+    "no": 828
+   },
+   "amount": 13000,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 1,
+     "quote": "from $180,000 to $167,000? 805 828 41 1"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q23",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut Public Works salaries by $29,783",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "failed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 782,
+    "no": 854
+   },
+   "amount": 29783,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 2,
+     "quote": "from $2,153,401 to $2,123,618? 782 854 39 0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q24",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut street lighting by $8,000",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 841,
+    "no": 791
+   },
+   "amount": 8000,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 2,
+     "quote": "from $88,000 to $80,000? 841 791 41 2"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q25",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut Public Works general maintenance by $25,000",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "failed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 782,
+    "no": 848
+   },
+   "amount": 25000,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 2,
+     "quote": "from $150,000 to $125,000? 782 848 44 1"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q26",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut the council contingency by $2,300",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 1009,
+    "no": 618
+   },
+   "amount": 2300,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 2,
+     "quote": "from $11,500 to $9,200? 1009 618 47 1"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q27",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut Town Hall contracts by $11,000",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 910,
+    "no": 709
+   },
+   "amount": 11000,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 2,
+     "quote": "from $55,000 to $44,000? 910 709 55 1"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q28",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut Town Hall electricity by $14,000",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 888,
+    "no": 733
+   },
+   "amount": 14000,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 2,
+     "quote": "from $70,000 to $56,000? 888 733 54 0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q29",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut town legal services by $3,450",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 988,
+    "no": 640
+   },
+   "amount": 3450,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 2,
+     "quote": "from $118,450 to $115,000? 988 640 47 0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q30",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut miscellaneous legal costs by $2,200",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 1054,
+    "no": 573
+   },
+   "amount": 2200,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 2,
+     "quote": "from $11,000 to $8,800? 1054 573 47 1"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q31",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut Finance contracts by $14,547",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 982,
+    "no": 636
+   },
+   "amount": 14547,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 2,
+     "quote": "from $72,735 to $58,188? 982 636 57 0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q32",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut Finance supplies by $870",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 962,
+    "no": 601
+   },
+   "amount": 870,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 2,
+     "quote": "from $4,350 to $3,480? 962 601 112 0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q33",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut Finance printing by $1,000",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 985,
+    "no": 636
+   },
+   "amount": 1000,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 2,
+     "quote": "from $5,000 to $4,000? 985 636 54 0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q34",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut election officials by $5,940",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 899,
+    "no": 724
+   },
+   "amount": 5940,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 2,
+     "quote": "from $29,700 to $23,760? 899 724 51 1"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q35",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut Town Manager salaries by $49,999",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 941,
+    "no": 691
+   },
+   "amount": 49999,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 2,
+     "quote": "from $340,826 to $290,827? 941 691 43 0"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q36",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut climate projects by $15,000",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 841,
+    "no": 792
+   },
+   "amount": 15000,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 2,
+     "quote": "from $75,000 to $60,000? 841 792 40 2"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-27-q37",
+   "date": "2026-05-27",
+   "body": "voters",
+   "title": "Cut Harbor Control by $2,091",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 842,
+    "no": 796
+   },
+   "amount": 2091,
+   "sources": [
+    {
+     "id": "page-2026-05-27",
+     "page": 2,
+     "quote": "from $66,775 to $64,684? 842 796 37 0"
+    }
+   ]
+  }
+ ]
+}

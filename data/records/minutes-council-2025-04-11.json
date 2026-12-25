@@ -1,0 +1,124 @@
+{
+ "date": "2025-04-11",
+ "decisions": [
+  {
+   "id": "d-2025-04-11-c66",
+   "date": "2025-04-11",
+   "body": "council",
+   "title": "Buy a computer server for Town Hall",
+   "kind": "contract",
+   "topic": "contracts",
+   "amount": 26295.05,
+   "outcome": "passed",
+   "tally": {
+    "yes": 3,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-04-11",
+     "quote": "Motion by President Cloutier and seconded by Councilwoman Jancosek to approve the purchase of a PowerEdge R760 Server from Dell Technologies for $26,295.05, using funding from the Town Hall Computer Capital Reserve, and Public Safety Building Improvements Capital Reserve. The motion passed in favor 3-0-0-0, President Cloutier, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-04-11-c67",
+   "date": "2025-04-11",
+   "body": "council",
+   "title": "Add $110,000 to the Lincoln and Maple sidewalk project",
+   "plain": "To rebuild the Lamson Road sidewalk between New Meadow Road and Tanglewood Drive.",
+   "kind": "contract",
+   "topic": "roads",
+   "amount": 110000,
+   "outcome": "passed",
+   "tally": {
+    "yes": 3,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-04-11",
+     "quote": "Motion by President Cloutier and seconded by Councilman O’Neill to approve the addition of $110,000 to the construction contingency for the Lincoln/Maple Avenue sidewalk reconstruction project to cover the cost of rebuilding the sidewalk on Lamson Road between New Meadow Road and Tanglewood Drive. The motion passed in favor 3-0-0-0, President Cloutier, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-04-11-c68",
+   "date": "2025-04-11",
+   "body": "council",
+   "title": "Finish the floating dock at Walker Farm",
+   "kind": "contract",
+   "topic": "parks",
+   "amount": 40000,
+   "outcome": "passed",
+   "tally": {
+    "yes": 3,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-04-11",
+     "quote": "Motion by President Cloutier and seconded by Councilwoman Jancosek to approve the $40,000 fixed-fee quote from Randlett Marine Services of Kittery, Maine, to complete the installation of a floating dock system at Walker Farm, and the use of the Parks and Trails Capital Reserve Account to cover the cost. The motion passed in favor 3-0-0-0, President Cloutier, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2025-04-11",
+   "body": "council",
+   "date": "2025-04-11",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2025-04-11"
+    }
+   ]
+  }
+ ]
+}

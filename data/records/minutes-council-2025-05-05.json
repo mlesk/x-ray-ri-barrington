@@ -1,0 +1,419 @@
+{
+ "date": "2025-05-05",
+ "decisions": [
+  {
+   "id": "d-2025-05-05-c75",
+   "date": "2025-05-05",
+   "body": "council",
+   "title": "Set a schedule for open meetings and ethics training",
+   "kind": "other",
+   "topic": "procedure",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-05-05",
+     "quote": "Motion by Vice President Berard and seconded by President Cloutier to direct the Town Manager’s office to work with the solicitor’s office to set a schedule for open meetings and ethics to be approved at the June meeting . The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-05-05-c79",
+   "date": "2025-05-05",
+   "body": "council",
+   "title": "Change the municipal court bailiff ordinance",
+   "kind": "ordinance",
+   "topic": "safety",
+   "file": "Ordinance 2025-4",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-05-05",
+     "quote": "Motion: by President Cloutier and seconded by Councilwoman Cassar to adopt Ordinance 2025-4, an Ordinance Amendment to Chapter 19 Municipal Court; §19-8 Municipal Court Bailiff, as presented. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-05-05-c80",
+   "date": "2025-05-05",
+   "body": "council",
+   "title": "Split $3.28 million of surplus among four reserves",
+   "plain": "$1.3 million for climate, $1.1 million for paving, $680,178 for sidewalks and bikes, $200,000 for the Bay Spring Community Center. Voters agreed at the Financial Town Meeting three weeks later.",
+   "kind": "budget",
+   "topic": "budget",
+   "amount": 3280177.9,
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "b-cloutier",
+     "vote": "no"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "no"
+    }
+   ],
+   "tally": {
+    "yes": 3,
+    "no": 2
+   },
+   "sources": [
+    {
+     "id": "minutes-council-2025-05-05",
+     "quote": "Motion by Vice President Berard and seconded by Councilwoman Jancosek to allocate $680,177.90 to the sidewalks and bicycle facilities, and $200, 000.00 to the Bay Spring Community Center, $1,300,000 to Climate Mitigation and Resilience and $1,100,000 for Paving and Drainage approve the allocation of unassigned Fund Balance that exceeds the 30% level as follows, subject to"
+    },
+    {
+     "id": "minutes-council-2025-05-05",
+     "quote": "T he motion passed in favor 3-2-0-0"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-05-05-c81",
+   "date": "2025-05-05",
+   "body": "council",
+   "title": "Repave Legion Way and Middle Highway after a sewer break",
+   "kind": "contract",
+   "topic": "roads",
+   "amount": 49818.43,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-05-05",
+     "quote": "Motion by President Cloutier and seconded by Councilwoman Cassar to accept the bid from Hartford Paving in the amount of $49,818.43, to complete the Legion and Middle Highway Paving Restoration project, with funding from the Town’s Sewer Account. T he motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-05-05-c83",
+   "date": "2025-05-05",
+   "body": "council",
+   "title": "Back the state composting bill",
+   "kind": "resolution",
+   "topic": "environment",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-05-05",
+     "quote": "Motion: by President Cloutier and seconded by Councilwoman Jancosek to approve the Resolution in support of the 2025 Composting and Organic Waste Diversion Act (H-5195/S-0104). Councilman O’Neill expressed excitement about the composting resolution and suggested to encourage the state to create a program for municipal composting."
+    },
+    {
+     "id": "minutes-council-2025-05-05",
+     "quote": "T he motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-05-05-c84",
+   "date": "2025-05-05",
+   "body": "council",
+   "title": "Add $100,000 to extend the Lamson Road sidewalk to Martin Avenue",
+   "kind": "contract",
+   "topic": "roads",
+   "amount": 100000,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-05-05",
+     "quote": "Motion by President Cloutier and seconded by Councilwoman Cassar to approve the addition of $100,000 to the construction contingency for the Lincoln/Maple Avenue sidewalk reconstruction project to cover the cost of rebuilding the sidewalk on Lamson Road between New Meadow Road to Martin Avenue. President Cloutier opened public Comment."
+    },
+    {
+     "id": "minutes-council-2025-05-05",
+     "quote": "T he motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-05-05-c85",
+   "date": "2025-05-05",
+   "body": "council",
+   "title": "Create a Transportation Advisory Committee",
+   "kind": "other",
+   "topic": "roads",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-05-05",
+     "quote": "Motion : by President Cloutier and seconded by Councilwoman Cassar to establish a Transportation Advisory Committee, as presented (via attachment on Clerkbase ). T he motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-05-05-c1010",
+   "date": "2025-05-05",
+   "body": "council",
+   "title": "Introduce parking limits near the High School",
+   "plain": "Set the public hearing. The rule itself passed 5-0 in July.",
+   "kind": "ordinance",
+   "topic": "roads",
+   "file": "Ordinance 2025-7",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "no"
+    }
+   ],
+   "tally": {
+    "yes": 4,
+    "no": 1
+   },
+   "sources": [
+    {
+     "id": "minutes-council-2025-05-05",
+     "quote": "Motion: President Cloutier and seconded by Councilwoman Cassar to introduce Ordinance 2025-7 amending Chapter 179 Vehicles and Traffic Article IV. Parking; §179-11 Parking Prohibited Certain Hours, and to schedule the public hearing for June 2, 2025. Councilwoman Jancosek stated that she had driven by the high school twice a week at various times."
+    },
+    {
+     "id": "minutes-council-2025-05-05",
+     "quote": "The motion passed in favor 4-1-0-0"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-05-05-c1011",
+   "date": "2025-05-05",
+   "body": "council",
+   "title": "Ratify the police dispatchers' contract",
+   "kind": "contract",
+   "topic": "contracts",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-05-05",
+     "quote": "Motion : Councilwoman Jancosek and seconded by Vice President Berard to ratify the Collective Bargaining Agreement with the Dispatch International Brotherhood of Police Officers, Local 555, as presented. T he motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2025-05-05",
+   "body": "council",
+   "date": "2025-05-05",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2025-05-05"
+    }
+   ]
+  }
+ ]
+}

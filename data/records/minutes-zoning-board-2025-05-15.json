@@ -1,0 +1,123 @@
+{
+ "date": "2025-05-15",
+ "decisions": [
+  {
+   "id": "d-2025-05-15-z120-massasoit-avenue",
+   "date": "2025-05-15",
+   "body": "zoning-board",
+   "title": "Allow a second-floor dormer at 120 Massasoit Avenue",
+   "kind": "zoning",
+   "topic": "zoning",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "t-kraig",
+     "vote": "yes"
+    },
+    {
+     "person": "l-meyer",
+     "vote": "yes"
+    },
+    {
+     "person": "c-pomeranz",
+     "vote": "yes"
+    },
+    {
+     "person": "d-rizzolo",
+     "vote": "yes"
+    },
+    {
+     "person": "k-pringle",
+     "vote": "yes"
+    }
+   ],
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "sources": [
+    {
+     "id": "minutes-zoning-board-2025-05-15",
+     "page": 2,
+     "quote": "Ms. Pringle moved to approve the application. Mr. Rizzolo seconded the motion, and it carried (5-0)."
+    }
+   ]
+  },
+  {
+   "id": "d-2025-05-15-z2-county-road",
+   "date": "2025-05-15",
+   "body": "zoning-board",
+   "title": "Allow a meditation and Reiki studio at 2 County Road",
+   "kind": "zoning",
+   "topic": "zoning",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "t-kraig",
+     "vote": "yes"
+    },
+    {
+     "person": "d-rizzolo",
+     "vote": "yes"
+    },
+    {
+     "person": "k-pringle",
+     "vote": "yes"
+    },
+    {
+     "person": "l-meyer",
+     "vote": "no"
+    },
+    {
+     "person": "c-pomeranz",
+     "vote": "no"
+    }
+   ],
+   "tally": {
+    "yes": 3,
+    "no": 2
+   },
+   "plain": "Took the place of an office. The closest zoning vote in the records.",
+   "project": "p-2-county",
+   "sources": [
+    {
+     "id": "minutes-zoning-board-2025-05-15",
+     "page": 5,
+     "quote": "Mr. Rizzolo moved to approve the application. Mrs. Pringle seconded the motion, and it carried (3-2)."
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-zoning-board-2025-05-15",
+   "body": "zoning-board",
+   "date": "2025-05-15",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-zoning-board-2025-05-15"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-2-county",
+   "name": "Meditation and Reiki studio",
+   "kind": "commercial",
+   "status": "approved",
+   "plain": "A studio in a former office.",
+   "address": "2 County Road",
+   "lat": 41.737247,
+   "lon": -71.289963,
+   "sources": [
+    {
+     "id": "minutes-zoning-board-2025-05-15"
+    }
+   ]
+  }
+ ]
+}

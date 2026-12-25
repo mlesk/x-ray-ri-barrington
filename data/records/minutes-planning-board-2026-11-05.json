@@ -1,0 +1,19 @@
+{
+ "date": "2026-11-05",
+ "meetings": [
+  {
+   "id": "m-planning-board-2026-11-05",
+   "body": "planning-board",
+   "date": "2026-11-05",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-11-05"
+    }
+   ],
+   "items": [
+    "Notice only, no votes"
+   ]
+  }
+ ]
+}

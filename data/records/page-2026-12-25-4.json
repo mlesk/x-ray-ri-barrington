@@ -1,0 +1,257 @@
+{
+ "date": "2026-12-25",
+ "bodies": [
+  {
+   "id": "council",
+   "name": "Town Council",
+   "kind": "elected",
+   "power": "final",
+   "decides": [
+    "ordinances",
+    "rezonings",
+    "contracts",
+    "borrowing",
+    "appointments"
+   ],
+   "role": "Sets town policy, passes local laws and awards contracts. It proposes the municipal budget but does not adopt it.",
+   "sources": [
+    {
+     "id": "page-2026-12-25-4"
+    }
+   ],
+   "seats": 5,
+   "meets": "First Monday, 6:30 pm, Town Hall",
+   "reportsTo": "voters"
+  }
+ ],
+ "people": [
+  {
+   "id": "j-jancosek",
+   "name": "Jordan Jancosek",
+   "aliases": [
+    "Councilwoman Jancosek"
+   ],
+   "seats": [
+    {
+     "body": "council",
+     "role": "President since December 7, 2026"
+    }
+   ],
+   "sources": [
+    {
+     "id": "page-2026-12-25-4"
+    }
+   ]
+  },
+  {
+   "id": "k-oneill",
+   "name": "Kerry O'Neill",
+   "aliases": [
+    "Councilman O'Neill"
+   ],
+   "seats": [
+    {
+     "body": "council",
+     "role": "Vice President since December 7, 2026"
+    }
+   ],
+   "sources": [
+    {
+     "id": "page-2026-12-25-4"
+    }
+   ]
+  },
+  {
+   "id": "l-cassar",
+   "name": "Liana Cassar",
+   "aliases": [
+    "Councilwoman Cassar"
+   ],
+   "seats": [
+    {
+     "body": "council",
+     "role": "Member"
+    }
+   ],
+   "sources": [
+    {
+     "id": "page-2026-12-25-4"
+    }
+   ]
+  },
+  {
+   "id": "j-martin",
+   "name": "Jessica Martin",
+   "aliases": [],
+   "seats": [
+    {
+     "body": "council",
+     "role": "Member since December 7, 2026"
+    }
+   ],
+   "sources": [
+    {
+     "id": "page-2026-12-25-4"
+    }
+   ]
+  },
+  {
+   "id": "n-hartman",
+   "name": "Neile Hartman",
+   "aliases": [],
+   "seats": [
+    {
+     "body": "council",
+     "role": "Member since December 7, 2026"
+    }
+   ],
+   "sources": [
+    {
+     "id": "page-2026-12-25-4"
+    }
+   ]
+  }
+ ],
+ "pathways": [
+  {
+   "id": "w-big-housing",
+   "question": "A large housing plan like Belton Court",
+   "steps": [
+    {
+     "body": "trc",
+     "does": "May review the technical plans"
+    },
+    {
+     "body": "planning-board",
+     "does": "Holds the hearings and casts the only town vote"
+    }
+   ],
+   "say": "Write to the Planning office by noon a week before the hearing, or speak at it. The council has no vote.",
+   "sources": [
+    {
+     "id": "page-2026-01-01"
+    }
+   ]
+  },
+  {
+   "id": "w-addition",
+   "question": "An addition, porch or garage that breaks a zoning rule",
+   "steps": [
+    {
+     "body": "town-manager",
+     "does": "The building official says relief is needed"
+    },
+    {
+     "body": "zoning-board",
+     "does": "Holds a hearing and votes that night in most cases"
+    }
+   ],
+   "say": "Send letters by the Thursday before the hearing, or speak at it.",
+   "sources": [
+    {
+     "id": "page-2026-12-25-6"
+    }
+   ]
+  },
+  {
+   "id": "w-lot-split",
+   "question": "Splitting a lot",
+   "steps": [
+    {
+     "body": "planning-board",
+     "does": "Hears the plan and any variance together, and decides"
+    }
+   ],
+   "say": "Speak at the Planning Board hearing. Small splits can be decided by staff.",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-10-07"
+    }
+   ]
+  },
+  {
+   "id": "w-zoning-rule",
+   "question": "A change to the zoning rules",
+   "steps": [
+    {
+     "body": "planning-board",
+     "does": "Gives advice"
+    },
+    {
+     "body": "council",
+     "does": "Holds a hearing and votes"
+    }
+   ],
+   "say": "Speak at the council hearing. That is where the rule is made.",
+   "sources": [
+    {
+     "id": "minutes-council-2025-07-28"
+    }
+   ]
+  },
+  {
+   "id": "w-budget",
+   "question": "The yearly budget and the tax rate",
+   "steps": [
+    {
+     "body": "council",
+     "does": "Proposes the town side, by March"
+    },
+    {
+     "body": "school-committee",
+     "does": "Asks for the school side"
+    },
+    {
+     "body": "coa",
+     "does": "Reviews both and writes the budget"
+    },
+    {
+     "body": "voters",
+     "does": "Accept it, and vote on proposed changes, in May"
+    }
+   ],
+   "say": "Go to the committee hearings in April. To put a change on the ballot, the November 2026 charter vote now asks for 300 signatures.",
+   "sources": [
+    {
+     "id": "page-2026-12-25-7"
+    }
+   ]
+  },
+  {
+   "id": "w-contract",
+   "question": "A town contract, vehicle or building job",
+   "steps": [
+    {
+     "body": "town-manager",
+     "does": "Takes bids and recommends one"
+    },
+    {
+     "body": "council",
+     "does": "Votes on the award"
+    }
+   ],
+   "say": "Council agendas are posted before each first-Monday meeting. Public comment is taken.",
+   "sources": [
+    {
+     "id": "page-2026-12-25-4"
+    }
+   ]
+  },
+  {
+   "id": "w-street",
+   "question": "A stop sign, parking limit or speed limit",
+   "steps": [
+    {
+     "body": "council",
+     "does": "Votes on it as an ordinance for town streets"
+    }
+   ],
+   "say": "County Road belongs to the state, so there the council can only ask.",
+   "sources": [
+    {
+     "id": "minutes-council-2025-06-10"
+    }
+   ]
+  }
+ ]
+}

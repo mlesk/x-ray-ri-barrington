@@ -1,0 +1,19 @@
+{
+ "date": "2025-04-01",
+ "meetings": [
+  {
+   "id": "m-coa-2025-04-01",
+   "body": "coa",
+   "date": "2025-04-01",
+   "status": "cancelled",
+   "sources": [
+    {
+     "id": "agenda-coa-2025-04-01"
+    }
+   ],
+   "items": [
+    "Agenda only; no minutes found"
+   ]
+  }
+ ]
+}

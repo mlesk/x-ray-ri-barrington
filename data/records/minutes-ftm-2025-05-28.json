@@ -1,0 +1,96 @@
+{
+ "date": "2025-05-28",
+ "decisions": [
+  {
+   "id": "d-2025-05-28-reserve",
+   "date": "2025-05-28",
+   "body": "voters",
+   "title": "Move the $502,003 affordable housing reserve to the schools",
+   "kind": "budget",
+   "topic": "schools",
+   "outcome": "failed",
+   "voteType": "voice",
+   "amount": 502003,
+   "plain": "The housing money stayed where it was.",
+   "sources": [
+    {
+     "id": "minutes-ftm-2025-05-28",
+     "quote": "Moderator Staples called for a voice vote. Motion failed (Voice vote)"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-05-28-school-add",
+   "date": "2025-05-28",
+   "body": "voters",
+   "title": "Add $534,000 to the school budget",
+   "kind": "budget",
+   "topic": "schools",
+   "outcome": "passed",
+   "voteType": "tally",
+   "tally": {
+    "yes": 163,
+    "no": 96
+   },
+   "amount": 534000,
+   "plain": "Decided by a standing count after the voice vote was too close to call.",
+   "sources": [
+    {
+     "id": "minutes-ftm-2025-05-28",
+     "quote": "Moderator Staples called for a standing vote. Motion passed : 163 approve . 96 oppose"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-05-28-budget",
+   "date": "2025-05-28",
+   "body": "voters",
+   "title": "Adopt the FY2026 budget of $98.5 million",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "voice",
+   "amount": 98504917,
+   "sources": [
+    {
+     "id": "minutes-ftm-2025-05-28",
+     "quote": "appointed to prepare a budget, be adopted and in accordance therewith, the sum of $98,504,917.00 be and the same hereby is appropriated to be expended during the fiscal year ending June 30, 2026"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-05-28-tax-cap",
+   "date": "2025-05-28",
+   "body": "voters",
+   "title": "Cap the tax rate at $15.34 per $1,000",
+   "kind": "budget",
+   "topic": "taxes",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "minutes-ftm-2025-05-28",
+     "quote": "RESOLVED: that the real estate and personal property tax rate be set at not greater than $15.34 per $1,000 valuation. Motion passed (voice vote)"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-05-28-surplus",
+   "date": "2025-05-28",
+   "body": "voters",
+   "title": "Move $3.28 million of surplus into reserves",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "unknown",
+   "amount": 3280177.9,
+   "plain": "The split the council had approved 3-2.",
+   "sources": [
+    {
+     "id": "minutes-ftm-2025-05-28",
+     "quote": "BE IT RESOLVED that the sum of $3,280,177.90 from the General Fund is hereby reappropriated for fiscal year 2026 to fund Capital Reserve Funds as follows: · Paving/Drainage Capital"
+    }
+   ]
+  }
+ ]
+}

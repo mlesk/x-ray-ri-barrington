@@ -1,0 +1,58 @@
+{
+ "date": "2025-05-20",
+ "decisions": [
+  {
+   "id": "d-2025-05-20-c89",
+   "date": "2025-05-20",
+   "body": "council",
+   "title": "Add $172,887 for the Lincoln, Maple and Lamson sidewalks",
+   "plain": "From middle school bond money set aside for sidewalks and bikes.",
+   "kind": "budget",
+   "topic": "roads",
+   "amount": 172887,
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-05-20",
+     "quote": "Motion : by Vice President Berard and seconded by Councilwoman Jancosek to authorize an additional $172,887 from the Middle School bond funds approved for sidewalk and bicycle facility projects for the Lincoln/Maple/Lamson sidewalk and paving project. The motion passed 4-0-0-0, in favor President Cloutier, Vice President Berard, Councilwoman Jancosek and Councilman O’Neill; no one opposed"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2025-05-20",
+   "body": "council",
+   "date": "2025-05-20",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2025-05-20"
+    }
+   ]
+  }
+ ]
+}

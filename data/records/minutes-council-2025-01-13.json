@@ -1,0 +1,531 @@
+{
+ "date": "2025-01-13",
+ "decisions": [
+  {
+   "id": "d-2025-01-13-c6",
+   "date": "2025-01-13",
+   "body": "council",
+   "title": "Reject two proposed stop signs near Old Chimney Road",
+   "plain": "Stop-sign ordinances for Fireside and for Copper Kettle at Old Chimney were turned down.",
+   "kind": "ordinance",
+   "topic": "roads",
+   "file": "Ordinance 2024-3",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-01-13",
+     "quote": "Motion by Vice President Berard and seconded by President Cloutier to REJECT Ordinance #2024-3 Amending Chapter 179 Vehicles and Traffic, Article II (Stop Intersections) of the Ordinances of the Town of Barrington (Fireside and Old Chimney) and Ordinance #2024-6 Amending Chapter 179 Vehicles and Traffic, Article II (Stop Intersections) of the Ordinances of the Town of"
+    },
+    {
+     "id": "minutes-council-2025-01-13",
+     "quote": "The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-01-13-c7",
+   "date": "2025-01-13",
+   "body": "council",
+   "title": "Review sight lines at problem intersections",
+   "plain": "Staff were told to look at Fireside and Old Chimney, Nayatt and Rumstick, and Sowams and Linden.",
+   "kind": "other",
+   "topic": "roads",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-01-13",
+     "quote": "Motion by Councilwoman Jancosek and seconded by President Cloutier to direct the administration to review the sight lines at problematic intersections at Fireside and Old Chimney, as well as Nayatt and Rumstick and Sowams and Linden Road and continue this matter to February 3, 2025."
+    },
+    {
+     "id": "minutes-council-2025-01-13",
+     "quote": "The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-01-13-c8",
+   "date": "2025-01-13",
+   "body": "council",
+   "title": "Hire 4Leaf Inc. for building official services",
+   "plain": "An outside firm does the town's building inspections through June 2026.",
+   "kind": "contract",
+   "topic": "contracts",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-01-13",
+     "quote": "Motion by President Cloutier and seconded by Councilwoman Cassar to authorize the Town Manager to contract with 4Leaf, Inc., of Foxborough, MA, for the provision of Building Official services in accordance with the scope outlined in the Request for Qualifications/Proposals, through June 30, 2026, with an option thereafter for extensions on an annual basis. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-01-13-c1000",
+   "date": "2025-01-13",
+   "body": "council",
+   "title": "Hire GZA to design coastal protection",
+   "plain": "Latham Park, Allin's Cove and Water Way.",
+   "kind": "contract",
+   "topic": "water",
+   "amount": 150000,
+   "project": "p-coastal",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-01-13",
+     "quote": "Motion President Cloutier and seconded by Vice President Berard to authorize the Town to contract with GZA of Providence for an amount not to exceed $150,000 to provide engineering services for coastal adaptation projects at Latham Park, Allin’s Cove and Water Way, as described in the memorandum from the Planning Director. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-01-13-c1001",
+   "date": "2025-01-13",
+   "body": "council",
+   "title": "Plan tree planting in the Foote and Maple neighborhood",
+   "kind": "contract",
+   "topic": "environment",
+   "amount": 28200,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-01-13",
+     "quote": "Motion President Cloutier and seconded by Councilman O’Neill to authorize contracting with Fuss & O’Neill at a cost not to exceed $28,200 to complete the Foote Street / Maple Avenue Neighborhood Tree Planting Program scope of work as described in the December 16, 2024, proposal letter from Fuss & O’Neill and as incorporated into the First Amendment to the Agreement approved by"
+    },
+    {
+     "id": "minutes-council-2025-01-13",
+     "quote": "The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-01-13-c1002",
+   "date": "2025-01-13",
+   "body": "council",
+   "title": "Fit out a police patrol vehicle",
+   "kind": "contract",
+   "topic": "safety",
+   "amount": 13566,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-01-13",
+     "quote": "Motion President Cloutier and seconded by Vice President Berard to approve the purchase and installation of after-market equipment for a front-line 2025 Ford Hybrid Explorer patrol vehicle from Island Tech Services, 980S 2nd Street, Ronkonkoma, NY, for $13,566.18. T he motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-01-13-c1003",
+   "date": "2025-01-13",
+   "body": "council",
+   "title": "Fit out an electric police pickup",
+   "kind": "contract",
+   "topic": "safety",
+   "amount": 16734.78,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-01-13",
+     "quote": "Motion President Cloutier and seconded by Vice President Berard to approve the purchase and installation of after-market equipment for a front-line 2024 Ford F150 Lightning EV pickup from Island Tech Services, 980S 2nd Street, Ronkonkoma, NY, for $16,734.78. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-01-13-c1004",
+   "date": "2025-01-13",
+   "body": "council",
+   "title": "Buy 32 police pistols",
+   "kind": "contract",
+   "topic": "safety",
+   "amount": 13594.6,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-01-13",
+     "quote": "Motion President Cloutier and seconded by Vice President Berard to approve the purchase of 32 Glock pistols from Amchar Wholesale, Inc. of Rochester, NY, for $13,594.60, as described in the memorandum from Police Chief Mike Correia dated January 9, 2025. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-01-13-c1005",
+   "date": "2025-01-13",
+   "body": "council",
+   "title": "Put defibrillators and Narcan kits at parks",
+   "plain": "Paid with opioid settlement money.",
+   "kind": "contract",
+   "topic": "safety",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-01-13",
+     "quote": "Motion: President Cloutier and seconded by Councilwoman Cassar to approve the use of opioid settlement funds for the purchase and installation of heated outdoor cases for AEDs, along with 10 AED units, Narcan kits at the sites recommended by the Park and Recreation Commission, including the school locations if approved by the School Department."
+    },
+    {
+     "id": "minutes-council-2025-01-13",
+     "quote": "The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-01-13-c1006",
+   "date": "2025-01-13",
+   "body": "council",
+   "title": "Sell part of 25 Watson Avenue for $1 to build 12 cottages",
+   "plain": "FJS Associates must build 12 homes, five of them affordable, on 1.75 acres.",
+   "kind": "contract",
+   "topic": "housing",
+   "amount": 1,
+   "project": "p-watson",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-01-13",
+     "quote": "Motion President Cloutier and seconded by Councilwoman Cassar to approve a Purchase and Sale Agreement to sell Parcel 6 (approximately 1.75 Acres, a/k/a “Pocket Neighborhood” site) to FJS Associates, Ltd. or its permitted assignee (“FJS”) for One Dollar ($1) and other considerations, as presented. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-01-13-c1007",
+   "date": "2025-01-13",
+   "body": "council",
+   "title": "Ask the Parks and Recreation Commission to rank field projects",
+   "kind": "other",
+   "topic": "parks",
+   "project": "p-fields",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-01-13",
+     "quote": "Motion President Cloutier and seconded by Councilman O’Neill to request a recommendation from the Park and Recreation Commission on priority projects to be completed with funding from the 2024 Field Improvement and Culvert Bond for Council consideration at the March 3 meeting with an emphasis on dedicated field maintenance and field maintenance crew. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2025-01-13",
+   "body": "council",
+   "date": "2025-01-13",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2025-01-13"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-coastal",
+   "name": "Coastal protection at Latham Park, Allin's Cove and Water Way",
+   "kind": "utility",
+   "status": "proposed",
+   "plain": "Engineering to slow erosion along the shore. A state grant pays $112,500.",
+   "address": "Latham Park and two other shore sites",
+   "lat": 41.74541,
+   "lon": -71.35187,
+   "approx": true,
+   "nextStep": "Final design, then money to build",
+   "sources": [
+    {
+     "id": "minutes-council-2025-01-13"
+    }
+   ]
+  }
+ ]
+}

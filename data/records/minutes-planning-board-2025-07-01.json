@@ -1,0 +1,38 @@
+{
+ "date": "2025-07-01",
+ "meetings": [
+  {
+   "id": "m-planning-board-2025-07-01",
+   "body": "planning-board",
+   "date": "2025-07-01",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-07-01"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-89-maple",
+   "name": "89 Maple Avenue two-family",
+   "kind": "housing",
+   "status": "withdrawn",
+   "plain": "Would have turned a mixed-use building into two homes, one of them affordable.",
+   "address": "89 Maple Avenue",
+   "lat": 41.739578,
+   "lon": -71.311295,
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-07-01",
+     "page": 4,
+     "quote": "the Comprehensive Permit for 89 Maple Avenue had withdrawn their application"
+    },
+    {
+     "id": "minutes-planning-board-2025-06-03"
+    }
+   ]
+  }
+ ]
+}

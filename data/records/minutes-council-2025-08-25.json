@@ -1,0 +1,16 @@
+{
+ "date": "2025-08-25",
+ "meetings": [
+  {
+   "id": "m-council-2025-08-25",
+   "body": "council",
+   "date": "2025-08-25",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2025-08-25"
+    }
+   ]
+  }
+ ]
+}

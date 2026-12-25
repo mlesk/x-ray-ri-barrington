@@ -1,0 +1,494 @@
+{
+ "date": "2025-09-08",
+ "decisions": [
+  {
+   "id": "d-2025-09-08-c132",
+   "date": "2025-09-08",
+   "body": "council",
+   "title": "Ask the state to make the Haines Park dog park permanent",
+   "plain": "Also asked to push the removal deadline to June 30, 2026.",
+   "kind": "other",
+   "topic": "parks",
+   "project": "p-dog-park",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-09-08",
+     "quote": "Motion : by President Cloutier and seconded by Councilwoman Jordan Jancosek to request RIDEM approval of a permanent dog park at Haines Park in the same location as the temporary dog park installed within a wooded area north of Cove Haven Marina with the caveat that the Council will discuss more to get input before it’s finalized as well as an extension of the deadline"
+    },
+    {
+     "id": "minutes-council-2025-09-08",
+     "quote": "The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-09-08-c134",
+   "date": "2025-09-08",
+   "body": "council",
+   "title": "Raise the Bay Spring Community Center cushion to $150,000",
+   "kind": "contract",
+   "topic": "community",
+   "project": "p-bscc",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-09-08",
+     "quote": "Motion : by President Cloutier and seconded by Councilwoman Cassar to increase the Bay Spring Community Center renovation project construction contingency to $150,000, with funding from the Town’s BSCC capital reserve. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-09-08-c135",
+   "date": "2025-09-08",
+   "body": "council",
+   "title": "Buy a John Deere loader for public works",
+   "kind": "contract",
+   "topic": "contracts",
+   "amount": 234675,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-09-08",
+     "quote": "Motion : by President Cloutier and seconded by Vice President Berard To accept the bid from United Construction & Forestry of Swansea, MA, totaling $234,675, after trade-in, for a new 2025 or 2026 John Deere 644 Four Wheel Drive Loader. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-09-08-c136",
+   "date": "2025-09-08",
+   "body": "council",
+   "title": "Add $200,000 for a full-size softball fence at Haines Park",
+   "kind": "contract",
+   "topic": "parks",
+   "amount": 200000,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-09-08",
+     "quote": "Motion : Amended by Vice President Berard and seconded by President Cloutier to increase the Haines Park Field improvement project construction contingency by $200,000, with funding from the field improvement bond, and direct town administration to contact the contractor to increase the size of the fencing to accommodate a full-size softball field. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-09-08-c137",
+   "date": "2025-09-08",
+   "body": "council",
+   "title": "Sign a service contract for Public Safety Building controls",
+   "kind": "contract",
+   "topic": "safety",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-09-08",
+     "quote": "Motion 1 : by President Cloutier and seconded Vice President Berard to approve the proposed annual service contract with Automatic Temperature Controls for the Public Safety Building, as presented. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-09-08-c138",
+   "date": "2025-09-08",
+   "body": "council",
+   "title": "Use the building reserve for Public Safety Building energy work",
+   "kind": "budget",
+   "topic": "safety",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-09-08",
+     "quote": "Motion 2 : by President Cloutier and seconded by Councilmen O’Neill to approve the use of the Public Safety Building capital reserve fund for the proposed energy system capital projects at the Public Safety Building, as presented. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-09-08-c139",
+   "date": "2025-09-08",
+   "body": "council",
+   "title": "Allow a driveway near burial features, with conditions",
+   "plain": "Remains must be handled as the state preservation commission and the Wampanoag tribe advise.",
+   "kind": "other",
+   "topic": "history",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-09-08",
+     "quote": "Motion : Amended by President Cloutier and seconded Councilwoman Cassar that the Town Council received a letter of approval from the Wampanoag Tribal Historic Preservation Office and the town council conditionally approves the variance requested for the encroachment of the driveway within 25 feet of burial features identified in PAL Archeological Survey of the site, subject to"
+    },
+    {
+     "id": "minutes-council-2025-09-08",
+     "quote": "The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-09-08-c140",
+   "date": "2025-09-08",
+   "body": "council",
+   "title": "Adopt the Safe Streets action plan",
+   "kind": "resolution",
+   "topic": "roads",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-09-08",
+     "quote": "Motion : by President Cloutier and seconded Councilwoman Jancosek To approve the Resolution adopting the Barrington Safe Streets and Roads for All Safety Action Plan, as presented. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-09-08-c141",
+   "date": "2025-09-08",
+   "body": "council",
+   "title": "Look into larger tax exemptions for veterans",
+   "kind": "other",
+   "topic": "taxes",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-09-08",
+     "quote": "Motion: by Councilman O’Neill and seconded by President Cloutier to d irect the Solicitor’s Office and Town Management to collaborate with the Veterans Advisory Committee to look into possibilities for increasing the veterans’ exemptions as well as looking into adjusting the disability ratios to increase those tax exemptions. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-09-08-c142",
+   "date": "2025-09-08",
+   "body": "council",
+   "title": "Ask the state to change the blind tax exemption law",
+   "kind": "resolution",
+   "topic": "taxes",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-09-08",
+     "quote": "Motion: by President Cloutier and seconded by Councilwoman Cassar to approve the Resolution asking the General Assembly to amend the tax exemption statute for the legally blind, as presented. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-09-08-c144",
+   "date": "2025-09-08",
+   "body": "council",
+   "title": "Adopt stop sign changes (Ordinance 2025-8)",
+   "kind": "ordinance",
+   "topic": "roads",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-09-08",
+     "quote": "Motion: by President Cloutier and seconded by Councilwoman Jancosek To approve Ordinance No. 2025-8, amending Chapter 179. Vehicles and Traffic, Article II. Stop Intersections , as presented . The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill, no one opposed"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2025-09-08",
+   "body": "council",
+   "date": "2025-09-08",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2025-09-08"
+    }
+   ]
+  }
+ ]
+}

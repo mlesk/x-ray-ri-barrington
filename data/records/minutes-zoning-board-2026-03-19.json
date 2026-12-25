@@ -1,0 +1,193 @@
+{
+ "date": "2026-03-19",
+ "decisions": [
+  {
+   "id": "d-2026-03-19-z1-beach-road",
+   "date": "2026-03-19",
+   "body": "zoning-board",
+   "title": "Let only part of a fence stay at 1 Beach Road",
+   "kind": "zoning",
+   "topic": "zoning",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "t-kraig",
+     "vote": "yes"
+    },
+    {
+     "person": "d-rizzolo",
+     "vote": "yes"
+    },
+    {
+     "person": "c-pomeranz",
+     "vote": "yes"
+    },
+    {
+     "person": "l-meyer",
+     "vote": "no"
+    }
+   ],
+   "tally": {
+    "yes": 3,
+    "no": 1
+   },
+   "plain": "The owner needs a license for the part on town land; the rest does not get relief.",
+   "sources": [
+    {
+     "id": "minutes-zoning-board-2026-03-19",
+     "page": 3,
+     "quote": "Mr. Rizzolo moved to grant partial relief for 1 Beach Road, allowing the fence at the southwestern portion of the property along Talcott Street to remain, subject to the condition that the applicant obtain a license from the Town Council to permit encroachment onto Town property within six months, or otherwise relocate the fence from the Town property."
+    }
+   ]
+  },
+  {
+   "id": "d-2026-03-19-z1-beach-road-appeal",
+   "date": "2026-03-19",
+   "body": "zoning-board",
+   "title": "Uphold the fence violation at 1 Beach Road",
+   "kind": "zoning",
+   "topic": "zoning",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "t-kraig",
+     "vote": "yes"
+    },
+    {
+     "person": "l-meyer",
+     "vote": "yes"
+    },
+    {
+     "person": "d-rizzolo",
+     "vote": "yes"
+    },
+    {
+     "person": "c-pomeranz",
+     "vote": "yes"
+    }
+   ],
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "sources": [
+    {
+     "id": "minutes-zoning-board-2026-03-19",
+     "page": 5,
+     "quote": "Mr. Meyer, seconded by Ms. Pomeranz, moved to deny the appeal for 1 Beach Road, and thus affirm the decision of the Building Official and uphold the violation based on the following findings. Motion carried (4-0)."
+    }
+   ]
+  },
+  {
+   "id": "d-2026-03-19-z21-first-street",
+   "date": "2026-03-19",
+   "body": "zoning-board",
+   "title": "Allow a dormer at 21 First Street",
+   "kind": "zoning",
+   "topic": "zoning",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "t-kraig",
+     "vote": "yes"
+    },
+    {
+     "person": "l-meyer",
+     "vote": "yes"
+    },
+    {
+     "person": "d-rizzolo",
+     "vote": "yes"
+    },
+    {
+     "person": "c-pomeranz",
+     "vote": "yes"
+    }
+   ],
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "sources": [
+    {
+     "id": "minutes-zoning-board-2026-03-19",
+     "page": 7,
+     "quote": "Ms. Pomeranz made a motion to approve the dimensional variance for 21 First Street. Mr. Meyer seconded the motion. Motion carried (4-0)"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-03-19-z2-congress-road",
+   "date": "2026-03-19",
+   "body": "zoning-board",
+   "title": "Refuse an addition with an accessory apartment at 2 Congress Road",
+   "kind": "zoning",
+   "topic": "housing",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "t-kraig",
+     "vote": "yes"
+    },
+    {
+     "person": "l-meyer",
+     "vote": "yes"
+    },
+    {
+     "person": "d-rizzolo",
+     "vote": "yes"
+    },
+    {
+     "person": "c-pomeranz",
+     "vote": "yes"
+    }
+   ],
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "project": "p-2-congress",
+   "sources": [
+    {
+     "id": "minutes-zoning-board-2026-03-19",
+     "page": 9,
+     "quote": "Mr. Meyer made a motion to deny the dimensional variance for 2 Congress Road. Mr. Rizzolo seconded the motion. Motion carried (4-0)"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-zoning-board-2026-03-19",
+   "body": "zoning-board",
+   "date": "2026-03-19",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-zoning-board-2026-03-19"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-2-congress",
+   "name": "2 Congress Road addition",
+   "kind": "housing",
+   "status": "denied",
+   "plain": "A two-story addition with an accessory apartment, too close to the street.",
+   "address": "2 Congress Road",
+   "lat": 41.755493,
+   "lon": -71.332367,
+   "sources": [
+    {
+     "id": "minutes-zoning-board-2026-03-19"
+    }
+   ]
+  }
+ ]
+}

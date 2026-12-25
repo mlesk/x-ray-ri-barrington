@@ -1,0 +1,569 @@
+{
+ "date": "2026-04-06",
+ "decisions": [
+  {
+   "id": "d-2026-04-06-c245",
+   "date": "2026-04-06",
+   "body": "council",
+   "title": "Hire MTG Disposal for automated trash and recycling",
+   "plain": "$1,497,190 for the first year, starting July 2026.",
+   "kind": "contract",
+   "topic": "contracts",
+   "amount": 1497190,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-04-06",
+     "quote": "Motion: by Councilwoman Jancosek and seconded by Councilwoman Cassar o award the Refuse and Recycling Contract to MTG Disposal of Seekonk, MA, in the amount of $1,497,190 for FY2027, for automated pickup, along with options for 12-month contract renewals after Year 1, as presented. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-04-06-c246",
+   "date": "2026-04-06",
+   "body": "council",
+   "title": "Award road crack sealing",
+   "kind": "contract",
+   "topic": "roads",
+   "amount": 100000,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-04-06",
+     "quote": "Motion: by President Cloutier and seconded by Councilman O’Neill to award the roadway crack sealing contract to Northern Paving & Construction and authorize up to $100,000 from the Pavement Management capital reserve account. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-04-06-c247",
+   "date": "2026-04-06",
+   "body": "council",
+   "title": "Build the Foote Street recreation path",
+   "plain": "Pawtucket Hot Mix Asphalt, plus a 20% cushion.",
+   "kind": "contract",
+   "topic": "parks",
+   "amount": 322275,
+   "project": "p-foote",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-04-06",
+     "quote": "Motion: by President Cloutier and seconded by Councilman O’Neill To award the Foote Street Recreation Path Project construction bid to Pawtucket Hot Mix Asphalt in the amount of $322,275, to include an additional 20% construction contingency. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-04-06-c248",
+   "date": "2026-04-06",
+   "body": "council",
+   "title": "Approve landscape design work once a state grant is signed",
+   "plain": "Total not to exceed $12,735.",
+   "kind": "contract",
+   "topic": "parks",
+   "amount": 7695,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-04-06",
+     "quote": "Motion: by President Cloutier and seconded by Councilwoman Jancosek To approve the proposal from Kevin M. Alverson Landscape Architecture in the amount of $7,695, with a total authorization not to exceed $12,735, Ø Amended Motion by Vice President Berard and seconded by Councilwoman Jancosek To approve the proposal from Kevin M."
+    },
+    {
+     "id": "minutes-council-2026-04-06",
+     "quote": "The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-04-06-c249",
+   "date": "2026-04-06",
+   "body": "council",
+   "title": "Pick a kayak rental operator for Walker Farm",
+   "kind": "contract",
+   "topic": "parks",
+   "amount": 450,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-04-06",
+     "quote": "Motion: by President Cloutier and seconded by Councilman O’Neill To award the Walker Farm kayak rental vendor bid to Bernard Wilson, 509 County Road, in the amount of $450 each year for operation of a kayak rental business at Walker Farm for 2026, 2027 and 2028, during the period of April 1 to October 30 of each year, subject to compliance with terms of an agreement between"
+    },
+    {
+     "id": "minutes-council-2026-04-06",
+     "quote": "The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-04-06-c250",
+   "date": "2026-04-06",
+   "body": "council",
+   "title": "Hire a firm for the property revaluation",
+   "plain": "Catalis. New values change how the tax bill is shared.",
+   "kind": "contract",
+   "topic": "taxes",
+   "amount": 147356,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-04-06",
+     "quote": "Motion by President Cloutier and seconded by Councilwoman Jancosek To award the statistical revaluation bid to Catalis Tax & CAMA, Inc., f/k/a Northeast Revaluation Services, at a cost of $147,356, with the option to also receive narrative appraisals for top commercial and residential properties for an additional $36,500. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-04-06-c251",
+   "date": "2026-04-06",
+   "body": "council",
+   "title": "Raise the veterans tax credit over two years",
+   "plain": "To $445.78 in July 2026 and $550 in July 2027; totally disabled veterans get more.",
+   "kind": "resolution",
+   "topic": "taxes",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-04-06",
+     "quote": "Motion: by President Cloutier and seconded by Councilman O’Neill To approve increasing the veterans tax exemption over the next two fiscal years, as follows: · Flat veteran’s exemption: Increase to $445.78 starting July 1, 2026, and to $550 starting July 1, 2027. · 100% disabled exemption: Increase to $670.78 starting July 1, 2026, and to $1,000 starting July 1, 2027."
+    },
+    {
+     "id": "minutes-council-2026-04-06",
+     "quote": "The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-04-06-c252",
+   "date": "2026-04-06",
+   "body": "council",
+   "title": "Fund a Town Beach shuttle for 2026",
+   "kind": "budget",
+   "topic": "parks",
+   "amount": 1500,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-04-06",
+     "quote": "Motion: by Councilwoman Jancosek and seconded by Councilwoman Cassar to approve $1,500 from Council Contingency to support a new shuttle program for Town Beach for the 2026 beach season, as presented. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-04-06-c253",
+   "date": "2026-04-06",
+   "body": "council",
+   "title": "Ask the Committee on Appropriations to revise the FY2027 budget",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-04-06",
+     "quote": "Motion : by President Cloutier and seconded by Councilwoman Jancosek to request the Committee on Appropriations to revise the proposed FY2027 municipal budget, as presented . The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-04-06-c254",
+   "date": "2026-04-06",
+   "body": "council",
+   "title": "Allow all-day voting on the budget at Town Hall",
+   "kind": "ordinance",
+   "topic": "budget",
+   "file": "Ordinance 2026-2",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-04-06",
+     "quote": "Motion: by President Cloutier and seconded by Councilwoman Cassar to approve Ordinance 2026-2, amending Chapter 144, Use of Public Lands, §144-3.1 Use of Town Hall for All-Day Town Referendum, as presented. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-04-06-c255",
+   "date": "2026-04-06",
+   "body": "council",
+   "title": "Back a bill to count rented accessory apartments as affordable",
+   "plain": "It would apply to towns, like Barrington, with no minimum lot size for them.",
+   "kind": "resolution",
+   "topic": "housing",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-04-06",
+     "quote": "Motion: by Vice President Berard and seconded by President Cloutier To approve Resolution in support of House Bill 8015 as presented with additional direction to the Town Manager and Town Solicitor to monitor the bill as it moves through the legislative process and to share with other municipalities and the General Assembly. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-04-06-c256",
+   "date": "2026-04-06",
+   "body": "council",
+   "title": "Back a bill giving towns more time on comprehensive plans",
+   "kind": "resolution",
+   "topic": "zoning",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-04-06",
+     "quote": "Motion: by President Cloutier and Councilwoman Cassar to approve Resolution in support of House Bill 8031, as presented. The motion passed in favor 5-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2026-04-06",
+   "body": "council",
+   "date": "2026-04-06",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2026-04-06"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-foote",
+   "name": "Foote Street recreation path",
+   "kind": "park",
+   "status": "approved",
+   "plain": "A new path. The bid included a 20% cushion.",
+   "address": "Foote Street",
+   "lat": 41.74159,
+   "lon": -71.32008,
+   "approx": true,
+   "size": "$322,275",
+   "applicant": "Town of Barrington",
+   "sources": [
+    {
+     "id": "minutes-council-2026-04-06"
+    }
+   ]
+  }
+ ]
+}

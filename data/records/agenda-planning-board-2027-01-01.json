@@ -1,0 +1,22 @@
+{
+ "date": "2027-01-01",
+ "meetings": [
+  {
+   "id": "m-planning-board-2027-02-02",
+   "body": "planning-board",
+   "date": "2027-02-02",
+   "status": "upcoming",
+   "time": "7:00 pm",
+   "place": "Council Chamber, Town Hall, 283 County Road",
+   "items": [
+    "Regular meeting; agenda not posted yet"
+   ],
+   "comment": "Written comments are due by noon on January 26",
+   "sources": [
+    {
+     "id": "agenda-planning-board-2027-01-01"
+    }
+   ]
+  }
+ ]
+}

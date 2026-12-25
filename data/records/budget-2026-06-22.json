@@ -1,0 +1,723 @@
+{
+ "date": "2026-06-22",
+ "budget": [
+  {
+   "id": "b-2027-s-schools",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "General fund",
+   "category": "Schools",
+   "amount": 70705504,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 12
+    }
+   ]
+  },
+  {
+   "id": "b-2027-s-debt-payments",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "General fund",
+   "category": "Debt payments",
+   "amount": 10559592,
+   "sources": [
+    {
+     "id": "budget-2026-06-22"
+    }
+   ]
+  },
+  {
+   "id": "b-2027-s-employee-benefits",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "General fund",
+   "category": "Employee benefits",
+   "amount": 5508199,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 10
+    }
+   ]
+  },
+  {
+   "id": "b-2027-s-public-works",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "General fund",
+   "category": "Public works",
+   "amount": 3636763,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 9
+    }
+   ]
+  },
+  {
+   "id": "b-2027-s-fire",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "General fund",
+   "category": "Fire",
+   "amount": 3421890,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 6
+    }
+   ]
+  },
+  {
+   "id": "b-2027-s-police",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "General fund",
+   "category": "Police",
+   "amount": 3300484,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 7
+    }
+   ]
+  },
+  {
+   "id": "b-2027-s-library",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "General fund",
+   "category": "Library",
+   "amount": 1524297,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 5
+    }
+   ]
+  },
+  {
+   "id": "b-2027-s-trash-and-recycling-cont",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "General fund",
+   "category": "Trash and recycling contract",
+   "amount": 1497190,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 9
+    }
+   ]
+  },
+  {
+   "id": "b-2027-s-town-capital-projects",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "General fund",
+   "category": "Town capital projects",
+   "amount": 1502655,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 13
+    }
+   ]
+  },
+  {
+   "id": "b-2027-s-insurance",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "General fund",
+   "category": "Insurance",
+   "amount": 634436,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 10
+    }
+   ]
+  },
+  {
+   "id": "b-2027-s-finance",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "General fund",
+   "category": "Finance",
+   "amount": 572751,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "id": "b-2027-s-dispatch",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "General fund",
+   "category": "Dispatch",
+   "amount": 537094,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 7
+    }
+   ]
+  },
+  {
+   "id": "b-2027-s-recreation-and-senior-ce",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "General fund",
+   "category": "Recreation and senior center",
+   "amount": 438149,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 4
+    }
+   ]
+  },
+  {
+   "id": "b-2027-s-planning-and-building",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "General fund",
+   "category": "Planning and building",
+   "amount": 336060,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 4
+    }
+   ]
+  },
+  {
+   "id": "b-2027-s-school-technology-capita",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "General fund",
+   "category": "School technology (capital)",
+   "amount": 388595,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 13
+    }
+   ]
+  },
+  {
+   "id": "b-2027-s-computers",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "General fund",
+   "category": "Computers",
+   "amount": 378270,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "id": "b-2027-s-town-clerk",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "General fund",
+   "category": "Town Clerk",
+   "amount": 298137,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "id": "b-2027-s-town-manager",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "General fund",
+   "category": "Town Manager",
+   "amount": 304132,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "id": "b-2027-s-legal",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "General fund",
+   "category": "Legal",
+   "amount": 215300,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 10
+    }
+   ]
+  },
+  {
+   "id": "b-2027-s-public-safety-building-u",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "General fund",
+   "category": "Public Safety Building utilities",
+   "amount": 179100,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 12
+    }
+   ]
+  },
+  {
+   "id": "b-2027-s-human-resources",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "General fund",
+   "category": "Human resources",
+   "amount": 139651,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 4
+    }
+   ]
+  },
+  {
+   "id": "b-2027-s-peck-center-utilities",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "General fund",
+   "category": "Peck Center utilities",
+   "amount": 89600,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 12
+    }
+   ]
+  },
+  {
+   "id": "b-2027-s-town-hall-utilities",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "General fund",
+   "category": "Town Hall utilities",
+   "amount": 134000,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 12
+    }
+   ]
+  },
+  {
+   "id": "b-2027-s-harbor-control",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "General fund",
+   "category": "Harbor control",
+   "amount": 64684,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "id": "b-2027-s-town-council",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "General fund",
+   "category": "Town Council",
+   "amount": 49100,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "id": "b-2027-s-elections",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "General fund",
+   "category": "Elections",
+   "amount": 63360,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "id": "b-2027-s-other-probate-court-anim",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "General fund",
+   "category": "Other (probate court, animal control, grants, miscellaneous)",
+   "amount": 54400,
+   "sources": [
+    {
+     "id": "budget-2026-06-22"
+    }
+   ]
+  },
+  {
+   "id": "b-2027-s-total",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "General fund",
+   "category": "Total",
+   "amount": 106533393,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 12
+    }
+   ],
+   "total": true
+  },
+  {
+   "id": "b-2027-r-property-tax",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "revenue",
+   "fund": "General fund",
+   "category": "Property tax",
+   "amount": 79819986,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 15
+    }
+   ]
+  },
+  {
+   "id": "b-2027-r-state-school-aid",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "revenue",
+   "fund": "General fund",
+   "category": "State school aid",
+   "amount": 11781203,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 15
+    }
+   ]
+  },
+  {
+   "id": "b-2027-r-state-car-tax-replacemen",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "revenue",
+   "fund": "General fund",
+   "category": "State car tax replacement",
+   "amount": 6013312,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 15
+    }
+   ]
+  },
+  {
+   "id": "b-2027-r-interest-earned",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "revenue",
+   "fund": "General fund",
+   "category": "Interest earned",
+   "amount": 2150000,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 15
+    }
+   ]
+  },
+  {
+   "id": "b-2027-r-miscellaneous",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "revenue",
+   "fund": "General fund",
+   "category": "Miscellaneous",
+   "amount": 2147941,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 15
+    }
+   ]
+  },
+  {
+   "id": "b-2027-r-state-housing-aid-for-sc",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "revenue",
+   "fund": "General fund",
+   "category": "State housing aid for school buildings",
+   "amount": 1388998,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 15
+    }
+   ]
+  },
+  {
+   "id": "b-2027-r-town-clerk-fees",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "revenue",
+   "fund": "General fund",
+   "category": "Town Clerk fees",
+   "amount": 615328,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 15
+    }
+   ]
+  },
+  {
+   "id": "b-2027-r-ambulance-billing",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "revenue",
+   "fund": "General fund",
+   "category": "Ambulance billing",
+   "amount": 425000,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 15
+    }
+   ]
+  },
+  {
+   "id": "b-2027-r-building-permits",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "revenue",
+   "fund": "General fund",
+   "category": "Building permits",
+   "amount": 440000,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 15
+    }
+   ]
+  },
+  {
+   "id": "b-2027-r-state-library-aid",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "revenue",
+   "fund": "General fund",
+   "category": "State library aid",
+   "amount": 465403,
+   "sources": [
+    {
+     "id": "budget-2026-06-22"
+    }
+   ]
+  },
+  {
+   "id": "b-2027-r-cell-towers",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "revenue",
+   "fund": "General fund",
+   "category": "Cell towers",
+   "amount": 306464,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 15
+    }
+   ]
+  },
+  {
+   "id": "b-2027-r-meals-tax",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "revenue",
+   "fund": "General fund",
+   "category": "Meals tax",
+   "amount": 281110,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 15
+    }
+   ]
+  },
+  {
+   "id": "b-2027-r-utility-tax",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "revenue",
+   "fund": "General fund",
+   "category": "Utility tax",
+   "amount": 206352,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 15
+    }
+   ]
+  },
+  {
+   "id": "b-2027-r-police-fees",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "revenue",
+   "fund": "General fund",
+   "category": "Police fees",
+   "amount": 105200,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 15
+    }
+   ]
+  },
+  {
+   "id": "b-2027-r-recreation-fees",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "revenue",
+   "fund": "General fund",
+   "category": "Recreation fees",
+   "amount": 95000,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 15
+    }
+   ]
+  },
+  {
+   "id": "b-2027-r-equipment-tax-replacemen",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "revenue",
+   "fund": "General fund",
+   "category": "Equipment tax replacement",
+   "amount": 83638,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 15
+    }
+   ]
+  },
+  {
+   "id": "b-2027-r-mooring-and-harbor-fees",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "revenue",
+   "fund": "General fund",
+   "category": "Mooring and harbor fees",
+   "amount": 50000,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 7
+    }
+   ]
+  },
+  {
+   "id": "b-2027-r-from-debt-reserve",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "revenue",
+   "fund": "General fund",
+   "category": "From debt reserve",
+   "amount": 57702,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 15
+    }
+   ]
+  },
+  {
+   "id": "b-2027-r-other-fees-and-payments",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "revenue",
+   "fund": "General fund",
+   "category": "Other fees and payments",
+   "amount": 100756,
+   "sources": [
+    {
+     "id": "budget-2026-06-22"
+    }
+   ]
+  },
+  {
+   "id": "b-2027-r-total",
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "revenue",
+   "fund": "General fund",
+   "category": "Total",
+   "amount": 106533393,
+   "sources": [
+    {
+     "id": "budget-2026-06-22",
+     "page": 12
+    }
+   ],
+   "total": true
+  }
+ ]
+}

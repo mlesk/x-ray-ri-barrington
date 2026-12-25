@@ -1,0 +1,95 @@
+{
+ "date": "2026-05-08",
+ "decisions": [
+  {
+   "id": "d-2026-05-08-c279",
+   "date": "2026-05-08",
+   "body": "council",
+   "title": "Mail residents information on the budget referendum",
+   "kind": "budget",
+   "topic": "budget",
+   "amount": 3200,
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-05-08",
+     "quote": "Motion by President Cloutier and seconded by Councilwoman Cassar to approve the FTR mailer with the budget sources being $2100 from council contingency fund and $1,100 from the clerk’s postage fund . The motion passed in favor 4-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-05-08-c280",
+   "date": "2026-05-08",
+   "body": "council",
+   "title": "Honor enslaved patriots of the Revolution",
+   "kind": "resolution",
+   "topic": "history",
+   "outcome": "passed",
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2026-05-08",
+     "quote": "Motion by President Cloutier and seconded by Councilwoman Cassar to approve the resolution that deserves appreciation for the Enslaved patriots and fallen soldiers, Jack Allin and Cato Bannister of the American Revolution . The motion passed in favor 4-0-0-0, President Cloutier, Vice President Berard, Councilwoman Cassar, and Councilman O’Neill, no one opposed"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2026-05-08",
+   "body": "council",
+   "date": "2026-05-08",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2026-05-08"
+    }
+   ]
+  }
+ ]
+}

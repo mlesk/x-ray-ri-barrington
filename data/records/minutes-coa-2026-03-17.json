@@ -1,0 +1,75 @@
+{
+ "date": "2026-03-17",
+ "decisions": [
+  {
+   "id": "d-2026-03-17-municipal",
+   "date": "2026-03-17",
+   "body": "coa",
+   "title": "Recommend a $25.2 million municipal budget",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "recommended",
+   "voteType": "voice",
+   "amount": 25169162,
+   "sources": [
+    {
+     "id": "minutes-coa-2026-03-17",
+     "quote": "A motion to approve the municipal budget of $25,169,162 was affirmed unanimously after being made by Dr. Daft and seconded by Mr. Lauria."
+    }
+   ]
+  },
+  {
+   "id": "d-2026-03-17-debt",
+   "date": "2026-03-17",
+   "body": "coa",
+   "title": "Recommend $10.6 million for debt payments",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "recommended",
+   "voteType": "voice",
+   "amount": 10559592,
+   "plain": "Up from $6.4 million the year before.",
+   "sources": [
+    {
+     "id": "minutes-coa-2026-03-17",
+     "quote": "A motion to approve the debt service request of $10,559,592 was affirmed unanimously"
+    }
+   ]
+  },
+  {
+   "id": "d-2026-03-17-school",
+   "date": "2026-03-17",
+   "body": "coa",
+   "title": "Recommend the school budget",
+   "kind": "budget",
+   "topic": "schools",
+   "outcome": "recommended",
+   "voteType": "tally",
+   "tally": {
+    "yes": 4,
+    "no": 1
+   },
+   "amount": 57288466.1,
+   "plain": "The town's share. The committee later trimmed the schools' request by $834,297 in all.",
+   "sources": [
+    {
+     "id": "minutes-coa-2026-03-17",
+     "quote": "A motion to approve the school budget of $57,288,466.10 was affirmed (4 in favor and 1 opposed)"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-coa-2026-03-17",
+   "body": "coa",
+   "date": "2026-03-17",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-coa-2026-03-17"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-25",
+ "bodies": [
+  {
+   "id": "voters",
+   "name": "Town voters",
+   "kind": "elected",
+   "power": "final",
+   "decides": [
+    "yearly budget",
+    "charter changes",
+    "large borrowing"
+   ],
+   "role": "Voters have the last word on the budget. Since 2026 they vote by ballot, where they can also cut or add to single lines. Before that they met at a Financial Town Meeting.",
+   "sources": [
+    {
+     "id": "page-2026-12-25-3"
+    }
+   ],
+   "meets": "Once a year, in May"
+  }
+ ]
+}

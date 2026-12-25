@@ -1,0 +1,66 @@
+{
+ "date": "2025-04-08",
+ "decisions": [
+  {
+   "id": "d-2025-04-08-zoning-changes",
+   "date": "2025-04-08",
+   "body": "planning-board",
+   "title": "Send zoning changes for state law to the council",
+   "kind": "zoning",
+   "topic": "zoning",
+   "outcome": "recommended",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "r-phipps",
+     "vote": "yes"
+    },
+    {
+     "person": "d-caito",
+     "vote": "yes"
+    },
+    {
+     "person": "p-costa",
+     "vote": "yes"
+    },
+    {
+     "person": "h-kilmartin",
+     "vote": "yes"
+    },
+    {
+     "person": "r-simms",
+     "vote": "yes"
+    },
+    {
+     "person": "l-bacher",
+     "vote": "no"
+    }
+   ],
+   "tally": {
+    "yes": 5,
+    "no": 1
+   },
+   "plain": "Covers accessory apartments, design review and affordable housing rules.",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-04-08",
+     "page": 3,
+     "quote": "moved to forward the revisions to the Zoning Ordinance as recommended, with the recommendation to delete the Wellhead Protection District section from the Ordinance, and acknowledging that these recommendations are in accordance with the current Comprehensive Plan and bring us into compliance with State Law. Motion carried (5-1)"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-planning-board-2025-04-08",
+   "body": "planning-board",
+   "date": "2025-04-08",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-04-08"
+    }
+   ]
+  }
+ ]
+}

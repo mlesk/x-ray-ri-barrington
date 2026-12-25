@@ -1,0 +1,91 @@
+{
+ "date": "2025-05-06",
+ "decisions": [
+  {
+   "id": "d-2025-05-06-new-meadow",
+   "date": "2025-05-06",
+   "body": "planning-board",
+   "title": "Allow a two-lot split at 163 and 165 New Meadow Road",
+   "kind": "zoning",
+   "topic": "housing",
+   "outcome": "passed",
+   "voteType": "unknown",
+   "project": "p-163-new-meadow",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-05-06",
+     "page": 2,
+     "quote": "moved to approve the Preliminary Plan stage for the Minor Subdivision and variance relief for submittal at 163/165 New Meadow Rd."
+    }
+   ]
+  },
+  {
+   "id": "d-2025-05-06-nayatt-final",
+   "date": "2025-05-06",
+   "body": "planning-board",
+   "title": "Approve the preliminary plan for 150 Nayatt Road",
+   "kind": "zoning",
+   "topic": "zoning",
+   "outcome": "passed",
+   "voteType": "unknown",
+   "project": "p-nayatt",
+   "plain": "The special permit passed 5-0 in the same meeting. Public works and the fire department must sign off before the final plan.",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-05-06",
+     "page": 6,
+     "quote": "moved to approve the Preliminary Plan for the Unified Development Review submittal at 150 Nayatt Road with the following conditions"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-planning-board-2025-05-06",
+   "body": "planning-board",
+   "date": "2025-05-06",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-05-06"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-nayatt",
+   "name": "Rhode Island Country Club building work",
+   "kind": "commercial",
+   "status": "approved",
+   "plain": "New cart barn, tennis court and other changes at the club.",
+   "address": "150 Nayatt Road",
+   "lat": 41.728214,
+   "lon": -71.329468,
+   "applicant": "Rhode Island Country Club",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-05-06"
+    },
+    {
+     "id": "minutes-planning-board-2025-01-07"
+    }
+   ]
+  },
+  {
+   "id": "p-163-new-meadow",
+   "name": "163 and 165 New Meadow Road lot split",
+   "kind": "housing",
+   "status": "approved",
+   "plain": "A two-lot subdivision with a variance.",
+   "address": "163 New Meadow Road",
+   "lat": 41.74485,
+   "lon": -71.303085,
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-05-06"
+    }
+   ]
+  }
+ ]
+}

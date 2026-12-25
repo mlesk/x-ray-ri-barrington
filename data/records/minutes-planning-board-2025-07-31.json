@@ -1,0 +1,16 @@
+{
+ "date": "2025-07-31",
+ "meetings": [
+  {
+   "id": "m-planning-board-2025-07-31",
+   "body": "planning-board",
+   "date": "2025-07-31",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-07-31"
+    }
+   ]
+  }
+ ]
+}

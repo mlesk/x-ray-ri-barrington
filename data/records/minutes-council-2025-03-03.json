@@ -1,0 +1,370 @@
+{
+ "date": "2025-03-03",
+ "decisions": [
+  {
+   "id": "d-2025-03-03-c28",
+   "date": "2025-03-03",
+   "body": "council",
+   "title": "Buy a mobile message board with traffic speed monitor",
+   "plain": "Paid with grant money and a fire equipment reserve.",
+   "kind": "contract",
+   "topic": "safety",
+   "amount": 40322.5,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-03-03",
+     "quote": "Motion : by President Cloutier and seconded by Councilwoman Cassar to accept the bid from Traffic Signs & Safety, Inc., 70 Ballou Blvd, Bristol, in the amount of $40,322.50, to purchase a Mobile Electronic Message Board with Camera and Radar Traffic Speed Monitor utilizing grant funds and the Fire Department Equipment Capital Reserve. The motion passed 5-0-0-0 in favor, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill ; no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-03-03-c29",
+   "date": "2025-03-03",
+   "body": "council",
+   "title": "Buy ten defibrillators for the Fire Department",
+   "kind": "contract",
+   "topic": "safety",
+   "amount": 30719.5,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-03-03",
+     "quote": "Motion : by President Cloutier and seconded by Councilwoman Cassar to accept the quote from Life Support Systems, 59 allied Drive, Dedham, MA 02026 at a cost of $30,719.50 for the purchase of ten (10) AED units and related life/safety items as described in the Fire Chief’s memo dated February 20, 2025. The motion passed 5-0-0-0 in favor, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill ; no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-03-03-c30",
+   "date": "2025-03-03",
+   "body": "council",
+   "title": "Buy six defibrillators with opioid settlement money",
+   "kind": "contract",
+   "topic": "safety",
+   "amount": 11261.79,
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-03-03",
+     "quote": "Motion : by President Cloutier and seconded by Councilwoman Cassar t o accept the quote from Life Support Systems, 59 allied Drive, Dedham, MA 02026 at a cost of $11,261.79 for the purchase of six (6) AED units and related life/safety items as described in the Fire Chief’s memo dated February 20, 2025, utilizing funding the Town has received from national opioid litigation"
+    },
+    {
+     "id": "minutes-council-2025-03-03",
+     "quote": "The motion passed 5-0-0-0 in favor, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill ; no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-03-03-c31",
+   "date": "2025-03-03",
+   "body": "council",
+   "title": "Repair the Bay Spring Avenue culvert",
+   "plain": "Awarded to C.B. Utility, with a $500,000 ceiling.",
+   "kind": "contract",
+   "topic": "water",
+   "amount": 436870,
+   "project": "p-bay-spring-culvert",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-03-03",
+     "quote": "Motion by President Cloutier and seconded by Councilwoman Cassar to approve the Bay Spring Avenue culvert rehabilitation project bid from C.B. Utility totaling $436,870, to include an additional contingency with a not-to-exceed total cost of $500,000. The motion passed 5-0-0-0 in favor, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill ; no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-03-03-c32",
+   "date": "2025-03-03",
+   "body": "council",
+   "title": "Hire Pare Corp. for the Bowden Avenue stormwater bid",
+   "plain": "Paid from a state resilience grant.",
+   "kind": "contract",
+   "topic": "water",
+   "amount": 4465,
+   "project": "p-bowden",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-03-03",
+     "quote": "Motion by President Cloutier and seconded by Councilwoman Jancosek to accept the bid services fee proposal from Pare Corporation of Lincoln for the Bowden Avenue stormwater management resilience project, not to exceed $4,465, utilizing funding from a Rhode Island Infrastructure Bank Municipal Resiliency Program grant. The motion passed 5-0-0-0 in favor, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill ; no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-03-03-c33",
+   "date": "2025-03-03",
+   "body": "council",
+   "title": "Let residents use the Bayside YMCA outdoor pool",
+   "plain": "Approved the agreement with the Greater Providence YMCA.",
+   "kind": "contract",
+   "topic": "parks",
+   "outcome": "passed",
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-council-2025-03-03",
+     "quote": "Motion by Councilwoman Cassar and seconded by Councilman O’Neill to authorize the Town Manager to execute the Agreement with the Greater Providence YMCA on the use of the Bayside Y’s outdoor pool by Barrington residents as presented. The motion passed 5-0-0-0 in favor, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill ; no one opposed"
+    }
+   ]
+  },
+  {
+   "id": "d-2025-03-03-60-bay-spring",
+   "date": "2025-03-03",
+   "body": "council",
+   "title": "Refuse to rezone 60 Bay Spring Avenue",
+   "kind": "zoning",
+   "topic": "zoning",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "votes": [
+    {
+     "person": "b-cloutier",
+     "vote": "yes"
+    },
+    {
+     "person": "k-berard",
+     "vote": "yes"
+    },
+    {
+     "person": "l-cassar",
+     "vote": "yes"
+    },
+    {
+     "person": "j-jancosek",
+     "vote": "yes"
+    },
+    {
+     "person": "k-oneill",
+     "vote": "yes"
+    }
+   ],
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "plain": "The building keeps its business zoning. The condominium association had asked for a residential zone.",
+   "project": "p-60-bay-spring",
+   "sources": [
+    {
+     "id": "minutes-council-2025-03-03",
+     "quote": "To deny the Bay Spring Crossing Condominium Association’s proposal to rezone a parcel located at 60 Bay Spring Avenue (Lot 101 on Assessor’s Map 2), because the proposal is inconsistent with the Town’s Comprehensive Plan and with the purposes of the Zoning Ordinance."
+    },
+    {
+     "id": "minutes-council-2025-03-03",
+     "quote": "The motion passed 5-0-0-0 in favor, President Cloutier, Vice President Berard, Councilwoman Cassar, Councilwoman Jancosek and Councilman O’Neill"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-council-2025-03-03",
+   "body": "council",
+   "date": "2025-03-03",
+   "status": "held",
+   "sources": [
+    {
+     "id": "minutes-council-2025-03-03"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-60-bay-spring",
+   "name": "60 Bay Spring Avenue rezoning",
+   "kind": "housing",
+   "status": "denied",
+   "plain": "The condominium association wanted to change the building from business to residential zoning. Both the Planning Board and the council said no.",
+   "address": "60 Bay Spring Avenue",
+   "lat": 41.747635,
+   "lon": -71.343796,
+   "sources": [
+    {
+     "id": "minutes-council-2025-03-03"
+    },
+    {
+     "id": "minutes-planning-board-2025-02-04"
+    }
+   ]
+  },
+  {
+   "id": "p-bay-spring-culvert",
+   "name": "Bay Spring Avenue culvert",
+   "kind": "utility",
+   "status": "approved",
+   "plain": "Repair of the culvert under Bay Spring Avenue.",
+   "address": "Bay Spring Avenue",
+   "lat": 41.74834,
+   "lon": -71.34617,
+   "approx": true,
+   "size": "$436,870",
+   "sources": [
+    {
+     "id": "minutes-council-2025-03-03"
+    }
+   ]
+  }
+ ]
+}
