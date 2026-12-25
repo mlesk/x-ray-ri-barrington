@@ -30,4 +30,6 @@ X status data             # the latest document read for each board
 X export data .           # check, rebuild index.html
 ```
 
+`fetch` downloads up to 200 documents at a time, so run it again until it says `0 left`. About 20 documents are scans with no text in them, mostly the 2000 to 2011 town meeting reports. Run those through text recognition (OCR) and save the result as `data/text/<document id>.txt`. Until then `export` stops and lists them.
+
 Map data: OpenStreetMap contributors and Overture Maps Foundation.
