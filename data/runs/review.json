@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-26",
+ "sources": 317,
+ "bySteps": 263,
+ "byHand": 54,
+ "candidates": [
+  {
+   "host": "clerkshq.com",
+   "type": "minutes",
+   "count": 25
+  },
+  {
+   "host": "opengov.sos.ri.gov",
+   "type": "minutes",
+   "count": 16
+  },
+  {
+   "host": "barrington.ri.gov",
+   "type": "budget",
+   "count": 5
+  },
+  {
+   "host": "municipalfinance.ri.gov",
+   "type": "audit",
+   "count": 4
+  },
+  {
+   "host": "dlt.ri.gov",
+   "type": "statistics",
+   "count": 3
+  }
+ ],
+ "seriesByHand": [
+  "s-budget-total",
+  "s-budget-schools",
+  "s-budget-police",
+  "s-budget-fire",
+  "s-budget-public-works",
+  "s-budget-benefits",
+  "s-budget-library",
+  "s-budget-debt",
+  "s-budget-capital",
+  "s-budget-other",
+  "s-school-staff",
+  "s-police-staff",
+  "s-tax-bill",
+  "s-family-income",
+  "s-tax-share"
+ ],
+ "ownSteps": [],
+ "tokens": {
+  "minutes": 1041816,
+  "agenda": 21659,
+  "budget": 55632,
+  "page": 44494,
+  "plan": 220860,
+  "statistics": 201192,
+  "audit": 699738
+ },
+ "trouble": []
+}

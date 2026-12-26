@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-26",
+ "steps": {
+  "minutes": {
+   "notes": [],
+   "changes": [],
+   "new": 0
+  },
+  "boards": {
+   "notes": [
+    "10 listed documents are not in the ledger, for example Barrington Appropriations Committee minutes, 2026-04-15"
+   ],
+   "changes": [],
+   "new": 0
+  },
+  "council-agendas": {
+   "notes": [],
+   "changes": [],
+   "new": 0
+  },
+  "taxes": {
+   "notes": [],
+   "changes": [],
+   "new": 0
+  },
+  "schools": {
+   "notes": [],
+   "changes": [],
+   "new": 0
+  },
+  "home-sales": {
+   "notes": [],
+   "changes": [],
+   "new": 0
+  }
+ },
+ "new": [],
+ "words": [],
+ "pages": [
+  "agenda-coa-2027-01-04",
+  "agenda-council-2027-01-04"
+ ]
+}

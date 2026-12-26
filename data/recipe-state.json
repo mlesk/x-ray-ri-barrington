@@ -1,0 +1,1400 @@
+{
+ "steps": {
+  "minutes": {
+   "ok": "2026-12-26",
+   "via": "built-in",
+   "learned": {
+    "roots": [
+     "Barrington_Council,",
+     "COA,"
+    ]
+   },
+   "seen": {
+    "clerkshq.com/content/barrington-ri/council/2026/oct19_26tc.htm": "2026-10-19",
+    "clerkshq.com/content/barrington-ri/council/2026/oct05_26tc.htm": "2026-10-05",
+    "clerkshq.com/content/barrington-ri/council/2026/sep14_26tc.htm": "2026-09-14",
+    "clerkshq.com/content/barrington-ri/council/2026/sep10_26tc.htm": "2026-09-10",
+    "clerkshq.com/content/barrington-ri/council/2026/jul27_26tc.htm": "2026-07-27",
+    "clerkshq.com/content/barrington-ri/council/2026/jun30_26tc.htm": "2026-06-30",
+    "clerkshq.com/content/barrington-ri/council/2026/jun16_26tc.htm": "2026-06-16",
+    "clerkshq.com/content/barrington-ri/council/2026/jun01_26tc.htm": "2026-06-01",
+    "clerkshq.com/content/barrington-ri/council/2026/may08_26tc.htm": "2026-05-08",
+    "clerkshq.com/content/barrington-ri/council/2026/may04_26tc.htm": "2026-05-04",
+    "clerkshq.com/content/barrington-ri/council/2026/apr23_26tc.htm": "2026-04-23",
+    "clerkshq.com/content/barrington-ri/council/2026/apr06_26tc.htm": "2026-04-06",
+    "clerkshq.com/content/barrington-ri/council/2026/mar09_26tc.htm": "2026-03-09",
+    "clerkshq.com/content/barrington-ri/council/2026/mar02_26tc.htm": "2026-03-02",
+    "clerkshq.com/content/barrington-ri/council/2026/feb23_26ag.htm": "2026-02-23",
+    "clerkshq.com/content/barrington-ri/council/2026/feb02_26tc.htm": "2026-02-02",
+    "clerkshq.com/content/barrington-ri/council/2026/jan22_26tc.htm": "2026-01-22",
+    "clerkshq.com/content/barrington-ri/council/2026/jan05_26tc.htm": "2026-01-05",
+    "clerkshq.com/content/barrington-ri/council/2025/dec05_25ag.htm": "2025-12-05",
+    "clerkshq.com/content/barrington-ri/council/2025/dec01_25tc.htm": "2025-12-01",
+    "clerkshq.com/content/barrington-ri/council/2025/nov03_25tc.htm": "2025-11-03",
+    "clerkshq.com/content/barrington-ri/council/2025/oct06_25tc.htm": "2025-10-06",
+    "clerkshq.com/content/barrington-ri/council/2025/sep08_25tc.htm": "2025-09-08",
+    "clerkshq.com/content/barrington-ri/council/2025/aug25_25tc.htm": "2025-08-25",
+    "clerkshq.com/content/barrington-ri/council/2025/jul28_25tc.htm": "2025-07-28",
+    "clerkshq.com/content/barrington-ri/council/2025/jun10_25tc.htm": "2025-06-10",
+    "clerkshq.com/content/barrington-ri/council/2025/jun02_25tc.htm": "2025-06-02",
+    "clerkshq.com/content/barrington-ri/council/2025/may20_25tc.htm": "2025-05-20",
+    "clerkshq.com/content/barrington-ri/council/2025/may05_25tc.htm": "2025-05-05",
+    "clerkshq.com/content/barrington-ri/council/2025/apr07_25tc.htm": "2025-04-07",
+    "clerkshq.com/content/barrington-ri/council/2025/apr11_25tc.htm": "2025-04-11",
+    "clerkshq.com/content/barrington-ri/council/2025/mar03_25tc.htm": "2025-03-03",
+    "clerkshq.com/content/barrington-ri/council/2025/feb26_25tc.htm": "2025-02-26",
+    "clerkshq.com/content/barrington-ri/council/2025/feb03_25tc.htm": "2025-02-03",
+    "clerkshq.com/content/barrington-ri/council/2025/jan13_25tc.htm": "2025-01-13",
+    "clerkshq.com/content/barrington-ri/council/2025/may28_25ftm.htm": "2025-05-28",
+    "clerkshq.com/content/barrington-ri/coa/2026/apr15coa_26.htm": "2026-04-15",
+    "clerkshq.com/content/barrington-ri/coa/2026/apr09coa_26.htm": "2026-04-09",
+    "clerkshq.com/content/barrington-ri/coa/2026/mar17coa_26.htm": "2026-03-17",
+    "clerkshq.com/content/barrington-ri/coa/2026/mar12coa_26.htm": "2026-03-12",
+    "clerkshq.com/content/barrington-ri/coa/2026/mar10coa_26.htm": "2026-03-10",
+    "clerkshq.com/content/barrington-ri/coa/2026/mar04coa_26.htm": "2026-03-04",
+    "clerkshq.com/content/barrington-ri/coa/2026/mar03coa_26.htm": "2026-03-03",
+    "clerkshq.com/content/barrington-ri/coa/2025/jun03coa_25.htm": "2025-06-03",
+    "clerkshq.com/content/barrington-ri/coa/2025/mar18coa_25.htm": "2025-03-18",
+    "clerkshq.com/content/barrington-ri/coa/2025/mar11coa_25.htm": "2025-03-11",
+    "clerkshq.com/content/barrington-ri/coa/2025/jan28coa_25.htm": "2025-01-28"
+   },
+   "feeds": []
+  },
+  "boards": {
+   "ok": "2026-12-26",
+   "via": "built-in",
+   "learned": {
+    "entities": {
+     "Barrington Planning Board": 218,
+     "Barrington Zoning Board of Review": 230,
+     "Barrington Technical Review Committee": 225,
+     "Barrington Appropriations Committee": 196
+    },
+    "meetings": {
+     "1068423": {
+      "date": "2025-01-07",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4087\\2025\\513963.pdf"
+     },
+     "1068352": {
+      "date": "2025-01-07",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2025\\521762.pdf",
+      "agenda": "\\Notices\\4087\\2024\\513872.pdf"
+     },
+     "1065278": {
+      "date": "2025-01-07",
+      "off": true,
+      "minutes": null,
+      "agenda": "\\Notices\\4087\\2024\\509071.pdf"
+     },
+     "1069859": {
+      "date": "2025-02-04",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2025\\523427.pdf",
+      "agenda": "\\Notices\\4087\\2025\\516814.pdf"
+     },
+     "1070122": {
+      "date": "2025-02-13",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4087\\2025\\517318.pdf"
+     },
+     "1070523": {
+      "date": "2025-02-18",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2025\\521764.pdf",
+      "agenda": "\\Notices\\4087\\2025\\518144.pdf"
+     },
+     "1070398": {
+      "date": "2025-02-18",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4087\\2025\\517844.pdf"
+     },
+     "1071012": {
+      "date": "2025-03-04",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2025\\526064.pdf",
+      "agenda": "\\Notices\\4087\\2025\\519155.pdf"
+     },
+     "1072542": {
+      "date": "2025-04-08",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2025\\526065.pdf",
+      "agenda": "\\Notices\\4087\\2025\\522387.pdf"
+     },
+     "1073758": {
+      "date": "2025-05-06",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2025\\530551.pdf",
+      "agenda": "\\Notices\\4087\\2025\\525010.pdf"
+     },
+     "1064920": {
+      "date": "2025-05-12",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2025\\526074.pdf",
+      "agenda": "\\Notices\\4087\\2024\\508336.pdf"
+     },
+     "1074917": {
+      "date": "2025-06-03",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2025\\530552.pdf",
+      "agenda": "\\Notices\\4087\\2025\\527294.pdf"
+     },
+     "1076235": {
+      "date": "2025-07-01",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2025\\535955.pdf",
+      "agenda": "\\Notices\\4087\\2025\\530268.pdf"
+     },
+     "1077200": {
+      "date": "2025-07-31",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2025\\535956.pdf",
+      "agenda": "\\Notices\\4087\\2025\\532428.pdf"
+     },
+     "1077207": {
+      "date": "2025-08-05",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2026\\548487.pdf",
+      "agenda": "\\Notices\\4087\\2025\\532328.pdf"
+     },
+     "1078272": {
+      "date": "2025-09-09",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2026\\548488.pdf",
+      "agenda": "\\Notices\\4087\\2025\\534616.pdf"
+     },
+     "1079385": {
+      "date": "2025-10-07",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2025\\541183.pdf",
+      "agenda": "\\Notices\\4087\\2025\\536959.pdf"
+     },
+     "1079910": {
+      "date": "2025-10-15",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2025\\544432.pdf",
+      "agenda": "\\Notices\\4087\\2025\\538014.pdf"
+     },
+     "1079257": {
+      "date": "2025-10-15",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2026\\548486.pdf",
+      "agenda": "\\Notices\\4087\\2025\\536705.pdf"
+     },
+     "1080516": {
+      "date": "2025-11-04",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2025\\544431.pdf",
+      "agenda": "\\Notices\\4087\\2025\\539641.pdf"
+     },
+     "1081448": {
+      "date": "2025-11-19",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2026\\548485.pdf",
+      "agenda": "\\Notices\\4087\\2025\\541316.pdf"
+     },
+     "1081719": {
+      "date": "2025-12-02",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2026\\548474.pdf",
+      "agenda": "\\Notices\\4087\\2025\\541958.pdf"
+     },
+     "1082486": {
+      "date": "2025-12-31",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2026\\570480.pdf",
+      "agenda": "\\Notices\\4087\\2025\\543505.pdf"
+     },
+     "1083049": {
+      "date": "2026-01-06",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2026\\551510.pdf",
+      "agenda": "\\Notices\\4087\\2025\\544627.pdf"
+     },
+     "1084480": {
+      "date": "2026-02-03",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2026\\551079.pdf",
+      "agenda": "\\Notices\\4087\\2026\\547166.pdf"
+     },
+     "1085758": {
+      "date": "2026-03-03",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2026\\553808.pdf",
+      "agenda": "\\Notices\\4087\\2026\\549714.pdf"
+     },
+     "1087057": {
+      "date": "2026-03-31",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2026\\558892.pdf",
+      "agenda": "\\Notices\\4087\\2026\\552398.pdf"
+     },
+     "1087265": {
+      "date": "2026-04-07",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2026\\555911.pdf",
+      "agenda": "\\Notices\\4087\\2026\\552905.pdf"
+     },
+     "1088178": {
+      "date": "2026-04-28",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2026\\558893.pdf",
+      "agenda": "\\Notices\\4087\\2026\\554829.pdf"
+     },
+     "1088449": {
+      "date": "2026-05-05",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2026\\558894.pdf",
+      "agenda": "\\Notices\\4087\\2026\\555393.pdf"
+     },
+     "1088705": {
+      "date": "2026-05-11",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2026\\558896.pdf",
+      "agenda": "\\Notices\\4087\\2026\\555979.pdf"
+     },
+     "1088509": {
+      "date": "2026-05-12",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2026\\568604.pdf",
+      "agenda": "\\Notices\\4087\\2026\\555598.pdf"
+     },
+     "1089651": {
+      "date": "2026-06-02",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2026\\562781.pdf",
+      "agenda": "\\Notices\\4087\\2026\\557941.pdf"
+     },
+     "1090097": {
+      "date": "2026-06-22",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4087\\2026\\558849.pdf"
+     },
+     "1091625": {
+      "date": "2026-07-28",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2026\\570477.pdf",
+      "agenda": "\\Notices\\4087\\2026\\562146.pdf"
+     },
+     "1092143": {
+      "date": "2026-08-12",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2026\\570478.pdf",
+      "agenda": "\\Notices\\4087\\2026\\563347.pdf"
+     },
+     "1092690": {
+      "date": "2026-09-01",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2026\\568603.pdf",
+      "agenda": "\\Notices\\4087\\2026\\564484.pdf"
+     },
+     "1092856": {
+      "date": "2026-09-01",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2026\\568602.pdf",
+      "agenda": "\\Notices\\4087\\2026\\564898.pdf"
+     },
+     "1094038": {
+      "date": "2026-10-06",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2026\\574823.pdf",
+      "agenda": "\\Notices\\4087\\2026\\567885.pdf"
+     },
+     "1094676": {
+      "date": "2026-10-19",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2026\\570479.pdf",
+      "agenda": "\\Notices\\4087\\2026\\568766.pdf"
+     },
+     "1095199": {
+      "date": "2026-11-03",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2026\\574825.pdf",
+      "agenda": "\\Notices\\4087\\2026\\569934.pdf"
+     },
+     "1095402": {
+      "date": "2026-11-05",
+      "off": false,
+      "minutes": "\\Minutes\\4087\\2026\\574824.pdf",
+      "agenda": "\\Notices\\4087\\2026\\570402.pdf"
+     },
+     "1096349": {
+      "date": "2026-12-01",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4087\\2026\\572343.pdf"
+     },
+     "1096700": {
+      "date": "2027-01-01",
+      "off": true,
+      "minutes": null,
+      "agenda": "\\Notices\\4087\\2026\\572939.pdf"
+     },
+     "1064826": {
+      "date": "2025-01-16",
+      "off": true,
+      "minutes": null,
+      "agenda": "\\Notices\\4088\\2024\\508127.pdf"
+     },
+     "1068142": {
+      "date": "2025-01-16",
+      "off": false,
+      "minutes": "\\Minutes\\4088\\2026\\548491.pdf",
+      "agenda": "\\Notices\\4088\\2024\\513394.pdf"
+     },
+     "1068817": {
+      "date": "2025-01-16",
+      "off": false,
+      "minutes": "\\Minutes\\4088\\2025\\525175.pdf",
+      "agenda": "\\Notices\\4088\\2025\\514675.pdf"
+     },
+     "1070117": {
+      "date": "2025-02-20",
+      "off": false,
+      "minutes": "\\Minutes\\4088\\2026\\548493.pdf",
+      "agenda": "\\Notices\\4088\\2025\\517309.pdf"
+     },
+     "1063726": {
+      "date": "2025-03-04",
+      "off": false,
+      "minutes": "\\Minutes\\4088\\2025\\519808.pdf",
+      "agenda": "\\Notices\\4088\\2024\\504884.pdf"
+     },
+     "1071730": {
+      "date": "2025-03-20",
+      "off": false,
+      "minutes": "\\Minutes\\4088\\2026\\548494.pdf",
+      "agenda": "\\Notices\\4088\\2025\\520666.pdf"
+     },
+     "1071733": {
+      "date": "2025-03-20",
+      "off": false,
+      "minutes": "\\Minutes\\4088\\2025\\536920.pdf",
+      "agenda": "\\Notices\\4088\\2025\\520670.pdf"
+     },
+     "1073220": {
+      "date": "2025-04-17",
+      "off": false,
+      "minutes": "\\Minutes\\4088\\2026\\548498.pdf",
+      "agenda": "\\Notices\\4088\\2025\\523809.pdf"
+     },
+     "1064746": {
+      "date": "2025-05-01",
+      "off": false,
+      "minutes": "\\Minutes\\4088\\2025\\525137.pdf",
+      "agenda": "\\Notices\\4088\\2024\\507930.pdf"
+     },
+     "1066386": {
+      "date": "2025-05-01",
+      "off": false,
+      "minutes": "\\Minutes\\4088\\2025\\525142.pdf",
+      "agenda": "\\Notices\\4088\\2024\\511448.pdf"
+     },
+     "1072323": {
+      "date": "2025-05-15",
+      "off": false,
+      "minutes": "\\Minutes\\4088\\2026\\548515.pdf",
+      "agenda": "\\Notices\\4088\\2025\\525652.pdf"
+     },
+     "1073042": {
+      "date": "2025-05-15",
+      "off": false,
+      "minutes": "\\Minutes\\4088\\2025\\534085.pdf",
+      "agenda": "\\Notices\\4088\\2025\\523437.pdf"
+     },
+     "1074572": {
+      "date": "2025-06-12",
+      "off": false,
+      "minutes": "\\Minutes\\4088\\2025\\532423.pdf",
+      "agenda": "\\Notices\\4088\\2025\\528380.pdf"
+     },
+     "1076043": {
+      "date": "2025-07-17",
+      "off": false,
+      "minutes": "\\Minutes\\4088\\2025\\534082.pdf",
+      "agenda": "\\Notices\\4088\\2025\\531104.pdf"
+     },
+     "1077160": {
+      "date": "2025-08-21",
+      "off": false,
+      "minutes": "\\Minutes\\4088\\2025\\537737.pdf",
+      "agenda": "\\Notices\\4088\\2025\\533408.pdf"
+     },
+     "1077939": {
+      "date": "2025-09-18",
+      "off": false,
+      "minutes": "\\Minutes\\4088\\2025\\542222.pdf",
+      "agenda": "\\Notices\\4088\\2025\\534583.pdf"
+     },
+     "1079258": {
+      "date": "2025-10-15",
+      "off": false,
+      "minutes": "\\Minutes\\4088\\2026\\548489.pdf",
+      "agenda": "\\Notices\\4088\\2025\\536706.pdf"
+     },
+     "1079099": {
+      "date": "2025-10-16",
+      "off": false,
+      "minutes": "\\Minutes\\4088\\2025\\542225.pdf",
+      "agenda": "\\Notices\\4088\\2025\\536343.pdf"
+     },
+     "1081447": {
+      "date": "2025-11-19",
+      "off": false,
+      "minutes": "\\Minutes\\4088\\2026\\548490.pdf",
+      "agenda": "\\Notices\\4088\\2025\\541314.pdf"
+     },
+     "1080470": {
+      "date": "2025-11-20",
+      "off": false,
+      "minutes": "\\Minutes\\4088\\2026\\548527.pdf",
+      "agenda": "\\Notices\\4088\\2025\\539343.pdf"
+     },
+     "1081669": {
+      "date": "2025-12-18",
+      "off": false,
+      "minutes": "\\Minutes\\4088\\2026\\558506.pdf",
+      "agenda": "\\Notices\\4088\\2025\\541827.pdf"
+     },
+     "1082488": {
+      "date": "2025-12-31",
+      "off": true,
+      "minutes": null,
+      "agenda": "\\Notices\\4088\\2025\\543508.pdf"
+     },
+     "1082907": {
+      "date": "2026-01-15",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4088\\2025\\544355.pdf"
+     },
+     "1084354": {
+      "date": "2026-02-19",
+      "off": false,
+      "minutes": "\\Minutes\\4088\\2026\\558511.pdf",
+      "agenda": "\\Notices\\4088\\2026\\546939.pdf"
+     },
+     "1085626": {
+      "date": "2026-03-19",
+      "off": false,
+      "minutes": "\\Minutes\\4088\\2026\\558513.pdf",
+      "agenda": "\\Notices\\4088\\2026\\549469.pdf"
+     },
+     "1086949": {
+      "date": "2026-04-16",
+      "off": false,
+      "minutes": "\\Minutes\\4088\\2026\\558514.pdf",
+      "agenda": "\\Notices\\4088\\2026\\552271.pdf"
+     },
+     "1088707": {
+      "date": "2026-05-11",
+      "off": false,
+      "minutes": "\\Minutes\\4088\\2026\\558515.pdf",
+      "agenda": "\\Notices\\4088\\2026\\555981.pdf"
+     },
+     "1088512": {
+      "date": "2026-05-12",
+      "off": false,
+      "minutes": "\\Minutes\\4088\\2026\\558516.pdf",
+      "agenda": "\\Notices\\4088\\2026\\555604.pdf"
+     },
+     "1088373": {
+      "date": "2026-05-21",
+      "off": false,
+      "minutes": "\\Minutes\\4088\\2026\\560364.pdf",
+      "agenda": "\\Notices\\4088\\2026\\555238.pdf"
+     },
+     "1089734": {
+      "date": "2026-06-18",
+      "off": false,
+      "minutes": "\\Minutes\\4088\\2026\\564471.pdf",
+      "agenda": "\\Notices\\4088\\2026\\558096.pdf"
+     },
+     "1090936": {
+      "date": "2026-07-16",
+      "off": false,
+      "minutes": "\\Minutes\\4088\\2026\\564472.pdf",
+      "agenda": "\\Notices\\4088\\2026\\560670.pdf"
+     },
+     "1091584": {
+      "date": "2026-08-20",
+      "off": false,
+      "minutes": "\\Minutes\\4088\\2026\\567011.pdf",
+      "agenda": "\\Notices\\4088\\2026\\562054.pdf"
+     },
+     "1092679": {
+      "date": "2026-09-17",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4088\\2026\\564460.pdf"
+     },
+     "1094445": {
+      "date": "2026-10-15",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4088\\2026\\568349.pdf"
+     },
+     "1094681": {
+      "date": "2026-10-19",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4088\\2026\\568771.pdf"
+     },
+     "1095403": {
+      "date": "2026-11-05",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4088\\2026\\570403.pdf"
+     },
+     "1095310": {
+      "date": "2026-11-19",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4088\\2026\\570221.pdf"
+     },
+     "1096267": {
+      "date": "2026-12-17",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4088\\2026\\572092.pdf"
+     },
+     "1096542": {
+      "date": "2027-01-01",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4088\\2026\\572697.pdf"
+     },
+     "1097529": {
+      "date": "2027-01-21",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4088\\2026\\574695.pdf"
+     },
+     "1069338": {
+      "date": "2025-01-22",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4090\\2025\\515720.pdf"
+     },
+     "1072341": {
+      "date": "2025-04-02",
+      "off": false,
+      "minutes": "\\Minutes\\4090\\2025\\542059.pdf",
+      "agenda": "\\Notices\\4090\\2025\\521995.pdf"
+     },
+     "1074101": {
+      "date": "2025-05-15",
+      "off": false,
+      "minutes": "\\Minutes\\4090\\2025\\542060.pdf",
+      "agenda": "\\Notices\\4090\\2025\\525666.pdf"
+     },
+     "1079259": {
+      "date": "2025-10-15",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4090\\2025\\536707.pdf"
+     },
+     "1081451": {
+      "date": "2025-11-19",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4090\\2025\\541319.pdf"
+     },
+     "1081452": {
+      "date": "2025-11-24",
+      "off": false,
+      "minutes": "\\Minutes\\4090\\2026\\546966.pdf",
+      "agenda": "\\Notices\\4090\\2025\\541320.pdf"
+     },
+     "1083670": {
+      "date": "2026-01-15",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4090\\2026\\545623.pdf"
+     },
+     "1088706": {
+      "date": "2026-05-11",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4090\\2026\\555980.pdf"
+     },
+     "1088514": {
+      "date": "2026-05-12",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4090\\2026\\555606.pdf"
+     },
+     "1094044": {
+      "date": "2026-10-06",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4090\\2026\\567557.pdf"
+     },
+     "1094679": {
+      "date": "2026-10-19",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4090\\2026\\568769.pdf"
+     },
+     "1095407": {
+      "date": "2026-11-05",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4090\\2026\\570408.pdf"
+     },
+     "1096675": {
+      "date": "2026-12-09",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4090\\2026\\572887.pdf"
+     },
+     "1067655": {
+      "date": "2025-01-28",
+      "off": true,
+      "minutes": null,
+      "agenda": "\\Notices\\4078\\2024\\512250.pdf"
+     },
+     "1069277": {
+      "date": "2025-01-28",
+      "off": false,
+      "minutes": "\\Minutes\\4078\\2025\\520764.pdf",
+      "agenda": "\\Notices\\4078\\2025\\515594.pdf"
+     },
+     "1071120": {
+      "date": "2025-02-27",
+      "off": true,
+      "minutes": null,
+      "agenda": "\\Notices\\4078\\2025\\519410.pdf"
+     },
+     "1071016": {
+      "date": "2025-03-04",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4078\\2025\\519167.pdf"
+     },
+     "1071289": {
+      "date": "2025-03-11",
+      "off": false,
+      "minutes": "\\Minutes\\4078\\2025\\522825.pdf",
+      "agenda": "\\Notices\\4078\\2025\\519737.pdf"
+     },
+     "1059326": {
+      "date": "2025-03-13",
+      "off": false,
+      "minutes": "\\Minutes\\4078\\2025\\520761.pdf",
+      "agenda": "\\Notices\\4078\\2024\\494286.pdf"
+     },
+     "1071695": {
+      "date": "2025-03-18",
+      "off": false,
+      "minutes": "\\Minutes\\4078\\2025\\527381.pdf",
+      "agenda": "\\Notices\\4078\\2025\\520580.pdf"
+     },
+     "1072042": {
+      "date": "2025-03-25",
+      "off": false,
+      "minutes": "\\Minutes\\4078\\2025\\527586.pdf",
+      "agenda": "\\Notices\\4078\\2025\\521303.pdf"
+     },
+     "1072347": {
+      "date": "2025-04-01",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4078\\2025\\522009.pdf"
+     },
+     "1072561": {
+      "date": "2025-04-08",
+      "off": false,
+      "minutes": "\\Minutes\\4078\\2025\\527382.pdf",
+      "agenda": "\\Notices\\4078\\2025\\522429.pdf"
+     },
+     "1073262": {
+      "date": "2025-04-22",
+      "off": false,
+      "minutes": "\\Minutes\\4078\\2025\\527585.pdf",
+      "agenda": "\\Notices\\4078\\2025\\523912.pdf"
+     },
+     "1073820": {
+      "date": "2025-05-14",
+      "off": false,
+      "minutes": "\\Minutes\\4078\\2026\\569371.pdf",
+      "agenda": "\\Notices\\4078\\2025\\525132.pdf"
+     },
+     "1074829": {
+      "date": "2025-05-28",
+      "off": false,
+      "minutes": "\\Minutes\\4078\\2025\\530395.pdf",
+      "agenda": "\\Notices\\4078\\2025\\527114.pdf"
+     },
+     "1075028": {
+      "date": "2025-06-03",
+      "off": false,
+      "minutes": "\\Minutes\\4078\\2026\\550758.pdf",
+      "agenda": "\\Notices\\4078\\2025\\527536.pdf"
+     },
+     "1083112": {
+      "date": "2026-01-02",
+      "off": true,
+      "minutes": null,
+      "agenda": "\\Notices\\4078\\2025\\544729.pdf"
+     },
+     "1084211": {
+      "date": "2026-01-27",
+      "off": false,
+      "minutes": "\\Minutes\\4078\\2026\\551322.pdf",
+      "agenda": "\\Notices\\4078\\2026\\546705.pdf"
+     },
+     "1085781": {
+      "date": "2026-02-25",
+      "off": true,
+      "minutes": null,
+      "agenda": "\\Notices\\4078\\2026\\549760.pdf"
+     },
+     "1085770": {
+      "date": "2026-03-03",
+      "off": false,
+      "minutes": "\\Minutes\\4078\\2026\\551320.pdf",
+      "agenda": "\\Notices\\4078\\2026\\549759.pdf"
+     },
+     "1085863": {
+      "date": "2026-03-04",
+      "off": false,
+      "minutes": "\\Minutes\\4078\\2026\\551321.pdf",
+      "agenda": "\\Notices\\4078\\2026\\549894.pdf"
+     },
+     "1086162": {
+      "date": "2026-03-10",
+      "off": false,
+      "minutes": "\\Minutes\\4078\\2026\\551316.pdf",
+      "agenda": "\\Notices\\4078\\2026\\550575.pdf"
+     },
+     "1086391": {
+      "date": "2026-03-12",
+      "off": false,
+      "minutes": "\\Minutes\\4078\\2026\\551934.pdf",
+      "agenda": "\\Notices\\4078\\2026\\551063.pdf"
+     },
+     "1086605": {
+      "date": "2026-03-17",
+      "off": false,
+      "minutes": "\\Minutes\\4078\\2026\\551972.pdf",
+      "agenda": "\\Notices\\4078\\2026\\551315.pdf"
+     },
+     "1086946": {
+      "date": "2026-03-24",
+      "off": false,
+      "minutes": "\\Minutes\\4078\\2026\\557374.pdf",
+      "agenda": "\\Notices\\4078\\2026\\552051.pdf"
+     },
+     "1087052": {
+      "date": "2026-03-30",
+      "off": false,
+      "minutes": "\\Minutes\\4078\\2026\\557379.pdf",
+      "agenda": "\\Notices\\4078\\2026\\552902.pdf"
+     },
+     "1087105": {
+      "date": "2026-04-08",
+      "off": false,
+      "minutes": "\\Minutes\\4078\\2026\\557376.pdf",
+      "agenda": "\\Notices\\4078\\2026\\553346.pdf"
+     },
+     "1087296": {
+      "date": "2026-04-09",
+      "off": false,
+      "minutes": "\\Minutes\\4078\\2026\\557377.pdf",
+      "agenda": "\\Notices\\4078\\2026\\552971.pdf"
+     },
+     "1087832": {
+      "date": "2026-04-15",
+      "off": false,
+      "minutes": "\\Minutes\\4078\\2026\\557378.pdf",
+      "agenda": "\\Notices\\4078\\2026\\554031.pdf"
+     },
+     "1089408": {
+      "date": "2026-06-02",
+      "off": false,
+      "minutes": "\\Minutes\\4078\\2026\\569374.pdf",
+      "agenda": "\\Notices\\4078\\2026\\558285.pdf"
+     },
+     "1097397": {
+      "date": "2027-01-04",
+      "off": true,
+      "minutes": null,
+      "agenda": "\\Notices\\4078\\2026\\574373.pdf"
+     }
+    }
+   },
+   "seen": {
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2025\\521762.pdf": "2025-01-07",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2025\\523427.pdf": "2025-02-04",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2025\\521764.pdf": "2025-02-18",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2025\\526064.pdf": "2025-03-04",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2025\\526065.pdf": "2025-04-08",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2025\\530551.pdf": "2025-05-06",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2025\\526074.pdf": "2025-05-12",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2025\\530552.pdf": "2025-06-03",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2025\\535955.pdf": "2025-07-01",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2025\\535956.pdf": "2025-07-31",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2026\\548487.pdf": "2026-02-10",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2026\\548488.pdf": "2026-02-10",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2025\\541183.pdf": "2025-10-07",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2025\\544432.pdf": "2025-10-15",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2026\\548486.pdf": "2026-02-10",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2025\\544431.pdf": "2025-11-04",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2026\\548485.pdf": "2026-02-10",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2026\\548474.pdf": "2026-02-10",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2026\\570480.pdf": "2026-11-02",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2026\\551510.pdf": "2026-01-06",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2026\\551079.pdf": "2026-02-03",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2026\\553808.pdf": "2026-03-03",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2026\\558892.pdf": "2026-03-31",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2026\\555911.pdf": "2026-04-07",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2026\\558893.pdf": "2026-04-28",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2026\\558894.pdf": "2026-05-05",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2026\\558896.pdf": "2026-05-11",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2026\\568604.pdf": "2026-05-12",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2026\\562781.pdf": "2026-06-02",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2026\\570477.pdf": "2026-07-28",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2026\\570478.pdf": "2026-08-12",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2026\\568603.pdf": "2026-09-01",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2026\\568602.pdf": "2026-09-01",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2026\\574823.pdf": "2026-10-06",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2026\\570479.pdf": "2026-10-19",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2026\\574825.pdf": "2026-11-03",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4087\\2026\\574824.pdf": "2026-11-05",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4088\\2026\\548491.pdf": "2026-02-10",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4088\\2025\\525175.pdf": "2025-01-16",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4088\\2026\\548493.pdf": "2026-02-10",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4088\\2025\\519808.pdf": "2025-03-04",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4088\\2026\\548494.pdf": "2026-02-10",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4088\\2025\\536920.pdf": "2025-03-20",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4088\\2026\\548498.pdf": "2026-02-10",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4088\\2025\\525137.pdf": "2025-05-01",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4088\\2025\\525142.pdf": "2025-05-01",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4088\\2026\\548515.pdf": "2026-02-10",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4088\\2025\\534085.pdf": "2025-05-15",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4088\\2025\\532423.pdf": "2025-06-12",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4088\\2025\\534082.pdf": "2025-07-17",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4088\\2025\\537737.pdf": "2025-08-21",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4088\\2025\\542222.pdf": "2025-09-18",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4088\\2026\\548489.pdf": "2026-02-10",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4088\\2025\\542225.pdf": "2025-10-16",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4088\\2026\\548490.pdf": "2026-02-10",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4088\\2026\\548527.pdf": "2026-02-10",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4088\\2026\\558506.pdf": "2026-06-02",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4088\\2026\\558511.pdf": "2026-02-19",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4088\\2026\\558513.pdf": "2026-03-19",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4088\\2026\\558514.pdf": "2026-04-16",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4088\\2026\\558515.pdf": "2026-05-11",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4088\\2026\\558516.pdf": "2026-05-12",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4088\\2026\\560364.pdf": "2026-05-21",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4088\\2026\\564471.pdf": "2026-06-18",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4088\\2026\\564472.pdf": "2026-07-16",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4088\\2026\\567011.pdf": "2026-08-20",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\notices\\4088\\2026\\572092.pdf": "2026-12-17",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\notices\\4088\\2026\\572697.pdf": "2027-01-01",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\notices\\4088\\2026\\574695.pdf": "2027-01-21",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4090\\2025\\542059.pdf": "2025-04-02",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4090\\2025\\542060.pdf": "2025-05-15",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4090\\2026\\546966.pdf": "2026-01-23",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4078\\2025\\520764.pdf": "2025-01-28",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4078\\2025\\522825.pdf": "2025-03-11",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4078\\2025\\520761.pdf": "2025-03-13",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4078\\2025\\527381.pdf": "2025-03-18",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4078\\2025\\527586.pdf": "2025-03-25",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4078\\2025\\527382.pdf": "2025-04-08",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4078\\2025\\527585.pdf": "2025-04-22",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4078\\2026\\569371.pdf": "2026-10-20",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4078\\2025\\530395.pdf": "2025-05-28",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4078\\2026\\550758.pdf": "2026-03-08",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4078\\2026\\551322.pdf": "2026-01-27",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4078\\2026\\551320.pdf": "2026-03-03",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4078\\2026\\551321.pdf": "2026-03-04",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4078\\2026\\551316.pdf": "2026-03-10",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4078\\2026\\551934.pdf": "2026-03-12",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4078\\2026\\551972.pdf": "2026-03-17",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4078\\2026\\557374.pdf": "2026-03-24",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4078\\2026\\557379.pdf": "2026-03-30",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4078\\2026\\557376.pdf": "2026-04-08",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4078\\2026\\557377.pdf": "2026-04-09",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4078\\2026\\557378.pdf": "2026-04-15",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\minutes\\4078\\2026\\569374.pdf": "2026-06-02",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\notices\\4087\\2026\\572343.pdf": "2026-12-01",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\notices\\4088\\2026\\570221.pdf": "2026-11-19",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\notices\\4090\\2026\\572887.pdf": "2026-12-09"
+   },
+   "feeds": []
+  },
+  "council-agendas": {
+   "ok": "2026-12-26",
+   "via": "built-in",
+   "learned": {
+    "entities": {
+     "Barrington Town Council": 227
+    },
+    "meetings": {
+     "1068636": {
+      "date": "2025-01-13",
+      "off": true,
+      "minutes": null,
+      "agenda": "\\Notices\\4128\\2025\\514269.pdf"
+     },
+     "1068891": {
+      "date": "2025-01-13",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2025\\524479.pdf",
+      "agenda": "\\Notices\\4128\\2025\\514812.pdf"
+     },
+     "1067653": {
+      "date": "2025-01-13",
+      "off": true,
+      "minutes": null,
+      "agenda": "\\Notices\\4128\\2024\\512247.pdf"
+     },
+     "1065822": {
+      "date": "2025-01-14",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2025\\515324.pdf",
+      "agenda": "\\Notices\\4128\\2024\\511011.pdf"
+     },
+     "1064718": {
+      "date": "2025-01-14",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2025\\515321.pdf",
+      "agenda": "\\Notices\\4128\\2024\\507909.pdf"
+     },
+     "1065786": {
+      "date": "2025-01-14",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2025\\515323.pdf",
+      "agenda": "\\Notices\\4128\\2024\\510529.pdf"
+     },
+     "1066497": {
+      "date": "2025-01-14",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2025\\515325.pdf",
+      "agenda": "\\Notices\\4128\\2024\\511672.pdf"
+     },
+     "1065034": {
+      "date": "2025-01-14",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2025\\515322.pdf",
+      "agenda": "\\Notices\\4128\\2024\\508629.pdf"
+     },
+     "1069279": {
+      "date": "2025-01-28",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2025\\524482.pdf",
+      "agenda": "\\Notices\\4128\\2025\\515596.pdf"
+     },
+     "1069866": {
+      "date": "2025-02-03",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2025\\524484.pdf",
+      "agenda": "\\Notices\\4128\\2025\\516826.pdf"
+     },
+     "1070780": {
+      "date": "2025-02-26",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2025\\524488.pdf",
+      "agenda": "\\Notices\\4128\\2025\\518687.pdf"
+     },
+     "1071113": {
+      "date": "2025-03-03",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2025\\524490.pdf",
+      "agenda": "\\Notices\\4128\\2025\\519401.pdf"
+     },
+     "1071290": {
+      "date": "2025-03-11",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2025\\525556.pdf",
+      "agenda": "\\Notices\\4128\\2025\\519738.pdf"
+     },
+     "1072741": {
+      "date": "2025-04-07",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2025\\525554.pdf",
+      "agenda": "\\Notices\\4128\\2025\\522758.pdf"
+     },
+     "1072961": {
+      "date": "2025-04-11",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2025\\525555.pdf",
+      "agenda": "\\Notices\\4128\\2025\\523250.pdf"
+     },
+     "1058851": {
+      "date": "2025-04-22",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2025\\524477.pdf",
+      "agenda": "\\Notices\\4128\\2024\\493365.pdf"
+     },
+     "1073874": {
+      "date": "2025-05-05",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2025\\530397.pdf",
+      "agenda": "\\Notices\\4128\\2025\\525213.pdf"
+     },
+     "1073821": {
+      "date": "2025-05-14",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4128\\2025\\525133.pdf"
+     },
+     "1074625": {
+      "date": "2025-05-20",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2025\\530401.pdf",
+      "agenda": "\\Notices\\4128\\2025\\526672.pdf"
+     },
+     "1074830": {
+      "date": "2025-05-28",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2025\\530396.pdf",
+      "agenda": "\\Notices\\4128\\2025\\527115.pdf"
+     },
+     "1075140": {
+      "date": "2025-06-02",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2025\\532397.pdf",
+      "agenda": "\\Notices\\4128\\2025\\527797.pdf"
+     },
+     "1075417": {
+      "date": "2025-06-10",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2025\\532398.pdf",
+      "agenda": "\\Notices\\4128\\2025\\528433.pdf"
+     },
+     "1077132": {
+      "date": "2025-07-28",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2025\\535847.pdf",
+      "agenda": "\\Notices\\4128\\2025\\532174.pdf"
+     },
+     "1077987": {
+      "date": "2025-08-25",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2025\\537651.pdf",
+      "agenda": "\\Notices\\4128\\2025\\533990.pdf"
+     },
+     "1078427": {
+      "date": "2025-09-08",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2025\\537653.pdf",
+      "agenda": "\\Notices\\4128\\2025\\534894.pdf"
+     },
+     "1078769": {
+      "date": "2025-09-15",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4128\\2025\\535596.pdf"
+     },
+     "1079223": {
+      "date": "2025-09-30",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2025\\539052.pdf",
+      "agenda": "\\Notices\\4128\\2025\\536638.pdf"
+     },
+     "1079553": {
+      "date": "2025-10-06",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\553363.pdf",
+      "agenda": "\\Notices\\4128\\2025\\537327.pdf"
+     },
+     "1079554": {
+      "date": "2025-10-06",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2025\\540284.pdf",
+      "agenda": "\\Notices\\4128\\2025\\537328.pdf"
+     },
+     "1079261": {
+      "date": "2025-10-15",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\553362.pdf",
+      "agenda": "\\Notices\\4128\\2025\\536711.pdf"
+     },
+     "1080662": {
+      "date": "2025-11-03",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\556108.pdf",
+      "agenda": "\\Notices\\4128\\2025\\539767.pdf"
+     },
+     "1080654": {
+      "date": "2025-11-03",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2025\\542470.pdf",
+      "agenda": "\\Notices\\4128\\2025\\539743.pdf"
+     },
+     "1081453": {
+      "date": "2025-11-19",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\553361.pdf",
+      "agenda": "\\Notices\\4128\\2025\\541321.pdf"
+     },
+     "1081868": {
+      "date": "2025-12-01",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\546949.pdf",
+      "agenda": "\\Notices\\4128\\2025\\542234.pdf"
+     },
+     "1081440": {
+      "date": "2025-12-05",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\545005.pdf",
+      "agenda": "\\Notices\\4128\\2025\\541976.pdf"
+     },
+     "1082015": {
+      "date": "2025-12-05",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\546950.pdf",
+      "agenda": "\\Notices\\4128\\2025\\542516.pdf"
+     },
+     "1083111": {
+      "date": "2026-01-02",
+      "off": true,
+      "minutes": null,
+      "agenda": "\\Notices\\4128\\2025\\544728.pdf"
+     },
+     "1083183": {
+      "date": "2026-01-05",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\547902.pdf",
+      "agenda": "\\Notices\\4128\\2025\\544829.pdf"
+     },
+     "1084063": {
+      "date": "2026-01-22",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\547903.pdf",
+      "agenda": "\\Notices\\4128\\2026\\546373.pdf"
+     },
+     "1084220": {
+      "date": "2026-01-27",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\550650.pdf",
+      "agenda": "\\Notices\\4128\\2026\\546707.pdf"
+     },
+     "1084584": {
+      "date": "2026-02-02",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\550019.pdf",
+      "agenda": "\\Notices\\4128\\2026\\547457.pdf"
+     },
+     "1085467": {
+      "date": "2026-02-23",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4128\\2026\\549145.pdf"
+     },
+     "1085684": {
+      "date": "2026-03-02",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\553354.pdf",
+      "agenda": "\\Notices\\4128\\2026\\549686.pdf"
+     },
+     "1086186": {
+      "date": "2026-03-09",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\553355.pdf",
+      "agenda": "\\Notices\\4128\\2026\\550532.pdf"
+     },
+     "1086165": {
+      "date": "2026-03-10",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\553356.pdf",
+      "agenda": "\\Notices\\4128\\2026\\550576.pdf"
+     },
+     "1086392": {
+      "date": "2026-03-12",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\553357.pdf",
+      "agenda": "\\Notices\\4128\\2026\\551064.pdf"
+     },
+     "1087421": {
+      "date": "2026-04-06",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\556107.pdf",
+      "agenda": "\\Notices\\4128\\2026\\553265.pdf"
+     },
+     "1087106": {
+      "date": "2026-04-08",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\559102.pdf",
+      "agenda": "\\Notices\\4128\\2026\\553348.pdf"
+     },
+     "1087833": {
+      "date": "2026-04-15",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\559103.pdf",
+      "agenda": "\\Notices\\4128\\2026\\554032.pdf"
+     },
+     "1088196": {
+      "date": "2026-04-23",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\558547.pdf",
+      "agenda": "\\Notices\\4128\\2026\\554870.pdf"
+     },
+     "1088552": {
+      "date": "2026-05-04",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\558548.pdf",
+      "agenda": "\\Notices\\4128\\2026\\555721.pdf"
+     },
+     "1088772": {
+      "date": "2026-05-08",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\558550.pdf",
+      "agenda": "\\Notices\\4128\\2026\\556135.pdf"
+     },
+     "1088752": {
+      "date": "2026-05-11",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\558551.pdf",
+      "agenda": "\\Notices\\4128\\2026\\556059.pdf"
+     },
+     "1088521": {
+      "date": "2026-05-12",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4128\\2026\\555620.pdf"
+     },
+     "1089808": {
+      "date": "2026-06-01",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\562644.pdf",
+      "agenda": "\\Notices\\4128\\2026\\558229.pdf"
+     },
+     "1090449": {
+      "date": "2026-06-16",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\562643.pdf",
+      "agenda": "\\Notices\\4128\\2026\\559618.pdf"
+     },
+     "1090580": {
+      "date": "2026-06-22",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4128\\2026\\559800.pdf"
+     },
+     "1090940": {
+      "date": "2026-06-30",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\562642.pdf",
+      "agenda": "\\Notices\\4128\\2026\\560714.pdf"
+     },
+     "1091730": {
+      "date": "2026-07-27",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\565188.pdf",
+      "agenda": "\\Notices\\4128\\2026\\562404.pdf"
+     },
+     "1092984": {
+      "date": "2026-09-10",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\568169.pdf",
+      "agenda": "\\Notices\\4128\\2026\\565401.pdf"
+     },
+     "1093373": {
+      "date": "2026-09-14",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\568170.pdf",
+      "agenda": "\\Notices\\4128\\2026\\566001.pdf"
+     },
+     "1094157": {
+      "date": "2026-10-05",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\570550.pdf",
+      "agenda": "\\Notices\\4128\\2026\\567871.pdf"
+     },
+     "1094650": {
+      "date": "2026-10-19",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\570551.pdf",
+      "agenda": "\\Notices\\4128\\2026\\568874.pdf"
+     },
+     "1095279": {
+      "date": "2026-11-02",
+      "off": false,
+      "minutes": "\\Minutes\\4128\\2026\\573342.pdf",
+      "agenda": "\\Notices\\4128\\2026\\570230.pdf"
+     },
+     "1095435": {
+      "date": "2026-11-05",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4128\\2026\\570456.pdf"
+     },
+     "1096537": {
+      "date": "2026-12-07",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4128\\2026\\572650.pdf"
+     },
+     "1096536": {
+      "date": "2026-12-07",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4128\\2026\\572649.pdf"
+     },
+     "1097396": {
+      "date": "2027-01-04",
+      "off": true,
+      "minutes": null,
+      "agenda": "\\Notices\\4128\\2026\\574374.pdf"
+     },
+     "1097528": {
+      "date": "2027-01-08",
+      "off": false,
+      "minutes": null,
+      "agenda": "\\Notices\\4128\\2026\\574694.pdf"
+     }
+    }
+   },
+   "seen": {
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\notices\\4128\\2026\\574694.pdf": "2027-01-08",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\notices\\4128\\2026\\572649.pdf": "2026-12-07",
+    "opengov.sos.ri.gov/common/downloadmeetingfiles?filepath=\\notices\\4128\\2026\\572650.pdf": "2026-12-07"
+   },
+   "feeds": []
+  },
+  "taxes": {
+   "ok": "2026-12-26",
+   "via": "built-in",
+   "learned": {},
+   "seen": {},
+   "feeds": [
+    "s-tax-rate",
+    "s-levy-total"
+   ]
+  },
+  "schools": {
+   "ok": "2026-12-26",
+   "via": "built-in",
+   "learned": {},
+   "seen": {},
+   "feeds": [
+    "s-school-students",
+    "s-school-spend",
+    "s-school-cost",
+    "s-school-cost-state"
+   ]
+  },
+  "home-sales": {
+   "ok": "2026-12-26",
+   "via": "built-in",
+   "learned": {},
+   "seen": {},
+   "feeds": [
+    "s-home-sales",
+    "s-home-price",
+    "s-home-price-state",
+    "s-home-price-quarter",
+    "s-home-sales-quarter"
+   ]
+  }
+ }
+}
