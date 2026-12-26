@@ -3375,5 +3375,14 @@
   "date": "2026-03-31",
   "pages": 46,
   "figs": true
+ },
+ {
+  "id": "fbi-police",
+  "status": "figures",
+  "url": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/explorer/crime/crime-trend",
+  "title": "FBI Crime Data Explorer: Barrington Police Department, 2015 to 2025",
+  "type": "statistics",
+  "note": "Copied from the FBI's data service, which has no page per town.",
+  "pages": 1
  }
 ]

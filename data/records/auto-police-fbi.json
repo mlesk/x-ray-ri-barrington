@@ -1,0 +1,358 @@
+{
+ "series": [
+  {
+   "id": "s-fbi-property",
+   "name": "Property crimes reported",
+   "topic": "police-activity",
+   "unit": "count",
+   "plain": "Burglaries, thefts and car thefts reported in the calendar year, counted the FBI's way so that towns can be compared.",
+   "chart": "columns",
+   "points": [
+    {
+     "year": "2015",
+     "value": 177,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 119,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 129,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 114,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 93,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 121,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 125,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 98,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 73,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 121,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 76,
+     "sources": [
+      "fbi-police"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "fbi-police"
+    }
+   ]
+  },
+  {
+   "id": "s-fbi-violent",
+   "name": "Violent crimes reported",
+   "topic": "police-activity",
+   "unit": "count",
+   "plain": "Murders, rapes, robberies and serious assaults reported in the calendar year, counted the FBI's way. In a small town a few cases make a large change.",
+   "chart": "columns",
+   "points": [
+    {
+     "year": "2015",
+     "value": 7,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 4,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 11,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 8,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 5,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 3,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 10,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 9,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 2,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 12,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 6,
+     "sources": [
+      "fbi-police"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "fbi-police"
+    }
+   ]
+  },
+  {
+   "id": "s-fbi-arrests",
+   "name": "Arrests, as the FBI counts them",
+   "topic": "police-activity",
+   "unit": "count",
+   "plain": "Arrests, citations and court summonses in the calendar year, so it can differ from the town's own count. An arrest is not a conviction.",
+   "chart": "columns",
+   "points": [
+    {
+     "year": "2015",
+     "value": 191,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 154,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 172,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 150,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 203,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 133,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 138,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 115,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 138,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 116,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 94,
+     "sources": [
+      "fbi-police"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "fbi-police"
+    }
+   ]
+  },
+  {
+   "id": "s-fbi-officers",
+   "name": "Police officers",
+   "topic": "police-activity",
+   "unit": "count",
+   "plain": "Sworn officers on October 31, as reported to the FBI. Dispatchers and office staff are not counted.",
+   "chart": "columns",
+   "points": [
+    {
+     "year": "2015",
+     "value": 23,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 23,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 26,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 24,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 26,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 25,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 23,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 25,
+     "sources": [
+      "fbi-police"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 24,
+     "sources": [
+      "fbi-police"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "fbi-police"
+    }
+   ]
+  }
+ ]
+}

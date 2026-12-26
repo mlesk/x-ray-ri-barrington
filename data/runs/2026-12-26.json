@@ -32,6 +32,16 @@
    "notes": [],
    "changes": [],
    "new": 0
+  },
+  "police-fbi": {
+   "notes": [],
+   "changes": [
+    "s-fbi-property: new, 11 points, 2015 to 2025",
+    "s-fbi-violent: new, 11 points, 2015 to 2025",
+    "s-fbi-arrests: new, 11 points, 2015 to 2025",
+    "s-fbi-officers: new, 9 points, 2015 to 2023"
+   ],
+   "new": 0
   }
  },
  "new": [],
