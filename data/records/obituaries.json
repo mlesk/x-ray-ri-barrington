@@ -8,7 +8,8 @@
    "url": "https://www.wjsmithfh.com/obituaries/charles-jefferds",
    "publisher": "Smith Funeral & Memorial Services",
    "residence": "of Barrington, RI",
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "inline": false
   },
   {
    "id": "o-maureen-ann-neubauer",
@@ -17,7 +18,8 @@
    "url": "https://www.legacy.com/us/obituaries/eastbayri/name/maureen-neubauer-obituary?id=63090926",
    "publisher": "East Bay RI newspapers",
    "residence": "of Barrington, Rhode Island",
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "inline": false
   },
   {
    "id": "o-rocco-f-andreozzi",
@@ -26,7 +28,8 @@
    "url": "https://www.legacy.com/us/obituaries/eastbayri/name/rocco-andreozzi-obituary?id=62985814",
    "publisher": "East Bay RI newspapers",
    "residence": "Barrington",
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "inline": false
   },
   {
    "id": "o-marlene-m-manchester",
@@ -35,7 +38,8 @@
    "url": "https://www.legacy.com/us/obituaries/eastbayri/name/marlene-manchester-obituary?id=62833701",
    "publisher": "East Bay RI newspapers",
    "residence": "of Barrington, RI",
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "inline": false
   }
  ]
 }
