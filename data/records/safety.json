@@ -1,0 +1,873 @@
+{
+ "date": "2025-06-30",
+ "series": [
+  {
+   "id": "s-police-calls",
+   "name": "Service calls to police",
+   "topic": "police-activity",
+   "unit": "count",
+   "chart": "columns",
+   "plain": "Service calls counted in the year to June 30. The report does not say what is included.",
+   "points": [
+    {
+     "year": "2010",
+     "value": 28891,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2011",
+     "value": 31867,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 28781,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 29293,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 33401,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 26878,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 24450,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 26187,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 24543,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 21942,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 24633,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 37327,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 23946,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 24479,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 30120,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 33290,
+     "sources": [
+      "annual-report-2025"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "annual-report-2025"
+    }
+   ]
+  },
+  {
+   "id": "s-police-incidents",
+   "name": "Incidents reported",
+   "topic": "police-activity",
+   "unit": "count",
+   "chart": "columns",
+   "plain": "Incidents counted in the year to June 30. The report does not say how they differ from service calls.",
+   "points": [
+    {
+     "year": "2007",
+     "value": 1175,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2008",
+     "value": 1410,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2009",
+     "value": 1508,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2010",
+     "value": 1509,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2011",
+     "value": 1678,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 1364,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 1511,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 1458,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 1482,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 1426,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 1603,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 1344,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 1660,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 1608,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 2310,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 1542,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 1498,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 1535,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 1425,
+     "sources": [
+      "annual-report-2025"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "annual-report-2025"
+    }
+   ]
+  },
+  {
+   "id": "s-police-arrests",
+   "name": "Arrests",
+   "topic": "police-activity",
+   "unit": "count",
+   "chart": "columns",
+   "plain": "Arrests in the year to June 30. An arrest is not a conviction.",
+   "points": [
+    {
+     "year": "2007",
+     "value": 298,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2008",
+     "value": 392,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2009",
+     "value": 422,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2010",
+     "value": 352,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2011",
+     "value": 388,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 417,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 331,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 326,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 301,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 264,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 364,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 380,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 403,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 318,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 327,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 243,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 167,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 158,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 100,
+     "sources": [
+      "annual-report-2025"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "annual-report-2025"
+    }
+   ]
+  },
+  {
+   "id": "s-police-accidents",
+   "name": "Traffic accidents",
+   "topic": "police-activity",
+   "unit": "count",
+   "chart": "columns",
+   "plain": "Accidents recorded in the year to June 30.",
+   "points": [
+    {
+     "year": "2007",
+     "value": 416,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2008",
+     "value": 400,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2009",
+     "value": 459,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2010",
+     "value": 392,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2011",
+     "value": 399,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 359,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 390,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 406,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 425,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 376,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 392,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 362,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 385,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 296,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 359,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 310,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 273,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 309,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 297,
+     "sources": [
+      "annual-report-2025"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "annual-report-2025"
+    }
+   ]
+  },
+  {
+   "id": "s-police-citations",
+   "name": "Citations issued",
+   "topic": "police-activity",
+   "unit": "count",
+   "chart": "columns",
+   "plain": "Citations in the year to June 30. The report does not say what they were for.",
+   "points": [
+    {
+     "year": "2007",
+     "value": 1226,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2008",
+     "value": 1341,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2009",
+     "value": 1558,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2010",
+     "value": 1332,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2011",
+     "value": 1567,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 1547,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 1398,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 1324,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 1314,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 935,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 1344,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 873,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 1445,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 1168,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 3227,
+     "sources": [
+      "annual-report-2025"
+     ],
+     "note": "The report does not explain the change."
+    },
+    {
+     "year": "2022",
+     "value": 2453,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 3558,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 2888,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 2842,
+     "sources": [
+      "annual-report-2025"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "annual-report-2025"
+    }
+   ]
+  },
+  {
+   "id": "s-ems-responses",
+   "name": "Emergency medical responses",
+   "topic": "fire-activity",
+   "unit": "count",
+   "chart": "columns",
+   "plain": "Emergency medical responses counted in the year to June 30.",
+   "points": [
+    {
+     "year": "2007",
+     "value": 1295,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2008",
+     "value": 1320,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2009",
+     "value": 1322,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2010",
+     "value": 1428,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2011",
+     "value": 1891,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 1600,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 2062,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 1389,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 1594,
+     "sources": [
+      "annual-report-2016"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 1981,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 1905,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 1826,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 1716,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 1464,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 1588,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 1568,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 1728,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 1638,
+     "sources": [
+      "annual-report-2025"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 2270,
+     "sources": [
+      "annual-report-2025"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "annual-report-2025"
+    }
+   ]
+  }
+ ]
+}

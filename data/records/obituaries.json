@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-25",
+ "obituaries": [
+  {
+   "id": "o-charles-r-jefferds",
+   "name": "Charles R. Jefferds",
+   "date": "2026-11-30",
+   "url": "https://www.wjsmithfh.com/obituaries/charles-jefferds",
+   "publisher": "Smith Funeral & Memorial Services",
+   "residence": "of Barrington, RI",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "o-maureen-ann-neubauer",
+   "name": "Maureen Ann Neubauer",
+   "date": "2026-11-28",
+   "url": "https://www.legacy.com/us/obituaries/eastbayri/name/maureen-neubauer-obituary?id=63090926",
+   "publisher": "East Bay RI newspapers",
+   "residence": "of Barrington, Rhode Island",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "o-rocco-f-andreozzi",
+   "name": "Rocco F. Andreozzi",
+   "date": "2026-11-14",
+   "url": "https://www.legacy.com/us/obituaries/eastbayri/name/rocco-andreozzi-obituary?id=62985814",
+   "publisher": "East Bay RI newspapers",
+   "residence": "Barrington",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "o-marlene-m-manchester",
+   "name": "Marlene M. Manchester",
+   "date": "2026-08-16",
+   "url": "https://www.legacy.com/us/obituaries/eastbayri/name/marlene-manchester-obituary?id=62833701",
+   "publisher": "East Bay RI newspapers",
+   "residence": "of Barrington, RI",
+   "checked": "2026-12-26"
+  }
+ ]
+}
